@@ -1,0 +1,33 @@
+Source: https://github.com/wxkj99/calabi-yau
+Commit: 91b1ddf000c7028bc42ae6102eba0e2042eb37ff
+Pinned tree: https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff
+License: Apache-2.0 (LICENSE and NOTICE)
+Upstream toolchain: leanprover/lean4:v4.34.1
+Upstream mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612
+Downstream toolchain: leanprover/lean4:v4.37.1
+Downstream mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+This project includes 832 CalabiYau modules and Comparator.Assembly.
+The local Assembly excerpt retains the existence and uniqueness proofs
+for the complex Monge–Ampère equation. Its imports omit the separate
+Ricci-flat metric construction and the compact dd-bar lemma.
+
+The module paths are relative to vendor/. In sources.json, path and
+sha256 denote the source at the given revision. The downstream digest
+is modified_sha256 if present and sha256 otherwise. The file map records
+610 unchanged files and 223 ports. Multiple destinations may point to
+one source. See also NOTICE and licenses/ for the intermediate
+differential-geometry and DeGiorgi attributions and notices.
+
+The port adapts imports, visibility, definitions, proofs and tactics
+to Lean 4.37.1.
+Analysis/Parabolic/Euclidean/HeatPotential/Schauder.lean was split into
+Schauder/Space.lean, Schauder/Time.lean and Schauder.lean.
+In MongeAmpere/Continuity/Openness/LaplacianInverse/GlobalSchauder/
+LocalEstimate.lean three local results became public for Green estimates.
+Six files use Matrix.cyRealify for the product-indexed realification
+to avoid name clashes with other matrix operations.
+
+Elliptic/Coefficients and the Euclidean Sobolev modules Ball,
+GagliardoNirenberg and WeakDerivative import the required Mathlib
+modules explicitly to keep the private proof environment smaller.

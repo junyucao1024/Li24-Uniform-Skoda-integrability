@@ -1,0 +1,30 @@
+Knudsen–Mumford–Waterman triangulation for strict semistability
+Source: https://github.com/CBirkbeck/resolutionOfSingularities
+Commit: 35194a3ea0eb25d45fab281b61c0c5dab68ecfb7
+https://www.math.ias.edu/~bhatt/resolutions/index.html
+
+The mirror identifies the source as the anonymous submission described
+in the IAS announcement. We use the dependency closure of the theorem
+in Desingularization/SemistableReduction/StrictSemistability/KnudsenMumfordWaterman.lean.
+The original Lean version was 4.37.0-rc1, with mathlib revision
+31ce06eaadf4a200c0e1407c5f10953cf606b8f8.
+
+All 68 modules have been adapted for the module system, with imported
+Mathlib modules selected for the 4.37.1 version. In RelativeIndex.lean
+the simplification at the unequal indices uses Ne.symm hab.
+The port uses current names for conditional simplification and
+not_le_iff_exists_mem_notMem, omits unused decidable equality arguments
+in five lemmas, and retains the upstream repeated namespace on the
+statement by a local naming-linter exception.
+The original SHA-256 digests are listed in upstream.json, the adapted
+digests in ../ports.json. The proofs are local and checked by Lean.
+
+The 68 adapted sources are included in vendor/Desingularization.
+Building the solution requires no separate triangulation checkout.
+Run python3 scripts/sources.py to check the included files. Optionally
+pass --kmw PATH to verify an original checkout at the pinned revision.
+
+The IAS announcement reports that the sender authorized the hosts to
+share the material with the mathematical community. The mirror asserts
+no new license. We found no explicit license for redistribution of the
+adapted sources. This project's Apache-2.0 license does not cover them.

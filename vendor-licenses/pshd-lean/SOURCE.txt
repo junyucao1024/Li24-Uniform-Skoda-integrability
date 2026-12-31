@@ -1,0 +1,15 @@
+Source: https://github.com/MingchenXia/pshd-lean
+Commit: 0f659d78f788b34592f4df1d951174ecdc3d88e4
+Upstream license: Apache-2.0 (see LICENSE)
+Upstream toolchain: leanprover/lean4:v4.33.1
+Upstream mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Downstream toolchain: leanprover/lean4:v4.37.1
+Downstream mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+The included modules support UniformSkoda.Skoda.Classical.
+The original source hashes appear in ../upstream.json. This port adapts
+the module headers, visibility, imports and proofs to the pinned toolchain.
+
+UniformSkoda/Skoda/LogKernel.lean adapts radial integrability and translation
+from PshLines/PSHD/EuclideanEnergy.lean at the revision above. The header
+of that file describes the specialization to the complex plane.

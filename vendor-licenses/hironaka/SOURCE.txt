@@ -1,0 +1,17 @@
+resolutionorg/hironaka
+Source: https://github.com/resolutionorg/hironaka
+Commit: 044d89c9455859446fc5e986667319f910e15f4b
+License Apache-2.0 (see LICENSE).
+The original copyright and author notices are retained in the modules.
+The files in vendor/Hironaka are the project import closure of the following roots.
+Hironaka.Manifold.Snc.Monomial
+Hironaka.Resolution.Analytic.Wlo09.EmbeddedDesingularization
+Hironaka.Resolution.Analytic.Wlo09.FunctorialPrincipalization
+
+upstream.json records SHA-256 hashes of the original UTF-8 source files
+and marks changes for Lean and Mathlib 4.37.1. Build with the enclosing project's Lake configuration.
+
+Hironaka/Scheme/Resolution/Defs.lean omits two unused algebraic
+resolution predicates and their projective bundle import. AxiomMath/Stacks
+supplies the projectivity predicate for the punctured family. This avoids
+duplicate declarations of IsProjective and symmetric algebra operations.

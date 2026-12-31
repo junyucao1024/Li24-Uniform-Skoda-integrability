@@ -1,0 +1,4134 @@
+{
+  "Hironaka/Algebra/ColonPow.lean": {
+    "sha256": "807a7214f84675461fad122cf8e4d7d06fd4bacb5b42b8b19ec89ef3e8d0b2f3",
+    "changed": false
+  },
+  "Hironaka/Algebra/DerivationLocalization.lean": {
+    "sha256": "c59c98231fb3cbfb17c2de842ad1faed67d5218692bf6a65072cf3eaf3218aff",
+    "changed": true
+  },
+  "Hironaka/Algebra/Derivative/Basic.lean": {
+    "sha256": "50107debdf1e33283b583f52b6fa9b232bc5d83656c438988f73e7cab09f1d57",
+    "changed": true
+  },
+  "Hironaka/Algebra/Derivative/Equiv.lean": {
+    "sha256": "d2803b0829eae9585dc78c270ced48eea0c703aee63be45fb50c090c6e943c30",
+    "changed": true
+  },
+  "Hironaka/Algebra/Derivative/Extension.lean": {
+    "sha256": "f99e5a2c0ba6195f0e0ee9039b5fb1db11fb63bd341fe72c0be31044a0ca42e1",
+    "changed": true
+  },
+  "Hironaka/Algebra/Derivative/Localization.lean": {
+    "sha256": "0370b8c92bfbdbb78216467a1b09ce96f172a621a2424970f4ac43a3744c83a5",
+    "changed": true
+  },
+  "Hironaka/Algebra/InvertibleSpan.lean": {
+    "sha256": "2899a6da684f154d2665f3b4cf6618d7eab522dfdc05688d8afb3746bf51bdbe",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/Balanced.lean": {
+    "sha256": "a34bfd35ef07855e4163b008a8c0057347ea40c2ce9efca8e9e0334577b8035e",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/BirationalTransform.lean": {
+    "sha256": "c4ad5191de1aa294dd4dad56ad740c12516d7f663c0ae6cebc3f82b04fa2145a",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/BlowUpLift.lean": {
+    "sha256": "6bfc68e7405e1f4c014f0dbb0a745dc9abe96f894ecefec9efc543ebe94b27e5",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/BlowUpLiftLog.lean": {
+    "sha256": "d6b7c8724b81559a7ee98a60d4ed7d23879531a9c533a040276293f3bd172e72",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/BlowUpLiftTransform.lean": {
+    "sha256": "ca303120a971b20b00af0459e0fc2dbe4f7d7991c7e84086d540edbfd7e236ba",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/Chart.lean": {
+    "sha256": "463ca56fea75170f0ddca475b9b3e8253c703573faffd52ac97c6f6401a6e530",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/ChartCompletion.lean": {
+    "sha256": "db30204df3179d23a35ef360120da15ddcbe5c777d04517ff50b5d2e45a8eb5a",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/ChartCompletionHom.lean": {
+    "sha256": "11d6de2ec1487e049c7589a27e42454fe9479b725507f90c0ba878f5240d8a06",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/ChartCoords.lean": {
+    "sha256": "7c59c80954c6881a04bf98d3b499de8d4d97dd52dac1bb76fe8745099372b0a7",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/ChartFibre.lean": {
+    "sha256": "eb9283c5dcb92914731e73d70da9869b2755ab3ec69b5737ebea1fdcd23b5ffd",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/ChartGenericFibre.lean": {
+    "sha256": "a496e2cee5c50c9a7988110d47727db08a311287c8d2cdbb950618c4d1c4353c",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/ChartHom.lean": {
+    "sha256": "bc1f0f56b927f9e848af186e8dfba91712b61634120b362e4ee8c2ec50ce6ebc",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/ChartLocal.lean": {
+    "sha256": "53cd938571d0e75f79d3bdf0b09f0d714047a30bab8b66dd87ef219690a6b61f",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/ChartLogDerivations.lean": {
+    "sha256": "dfd4a651c824457736e9e9f5c3680ed2600412009f3fd5ef90b8cf236231b4fb",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/ChartOrderFaithful.lean": {
+    "sha256": "19e73586c321e0d2e0c7621b17699d9a6a673ebe1874a75157ae58f687ff5b84",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/ChartPresentation.lean": {
+    "sha256": "d6081379c00e0bee8b286055464078b64aa55f4d846fb85a3385b154bcd7cf1e",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/ChartRing.lean": {
+    "sha256": "cd861b0571557492a8c935d5f41e55160505104760dc94804903c9250b500ef9",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/ChartSaturation.lean": {
+    "sha256": "a78a3ff928ee7be80e28340ad35ecca2c19283cfdf2c96142de5d44dd8ea05f5",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/ChartShift.lean": {
+    "sha256": "1d503eba883e31a46553360eae39ea516f43d1dec84631eec007f4ec0d8a9c8c",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/ChartSubst.lean": {
+    "sha256": "abd9da7cb39964a52742d9b6bb0ba10c2e6ddcf0bc88bfda4ef8f198e1ce9fd2",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/ChartSubstTrunc.lean": {
+    "sha256": "b7d757bd89ccacd7db8d1d030521863394e034f728a59d8241cbd240a73f2f46",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/CoefficientField.lean": {
+    "sha256": "2a2cfb682a0635a0d3a4a2a472470518e07e926c078eef1c58bbec11098cc8e5",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/CoefficientFieldOver.lean": {
+    "sha256": "0a0dc01d56e72ad06275427a322cfe0c206b44600f580e655bc0d1194581ed38",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Cohen.lean": {
+    "sha256": "b1d06ef3efd1da7e0715a550b16b6fae2269f67326ecd2f959226c39d9c62d8c",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/CohenDerivation.lean": {
+    "sha256": "72b88a012470fa17e871df333c2c037f1d01d53ceb25afc2e4fe3b653fea0acd",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/CohenIso.lean": {
+    "sha256": "fc11ce775660254c693c2c8c2b8bab2b21c28b85bd0cc966b25742f1ce48c5fb",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/CohenMap.lean": {
+    "sha256": "ae10d2f47f731146510593b579c50c1e5e37b4415a924420fab50752980eb484",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Completion.lean": {
+    "sha256": "2c55e4e163c1f0921bae3f5cfad5d979d9cb9b428799b29d512b44b07dbff913",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/CompletionCoords.lean": {
+    "sha256": "a85485e1dfc51fdf7e15c6b17bb0213a3d2c23c7fedfcfb1a60ffd5ace7863bc",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/CompletionMap.lean": {
+    "sha256": "3d290554cb060de690bd2fe08a16d5fd564e746d7725d03292b3d84068932dfb",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Coords.lean": {
+    "sha256": "5589fa67dd83ea9297b17bd0e633e262d4dfaff24ef100c60752ebb15e2f5034",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/CoordsOver.lean": {
+    "sha256": "c4245b2503a68928f4dc705e847b85ae47867ae39cf24856e6c678ccbfaf1e7d",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Defs.lean": {
+    "sha256": "b1c9fec9952e8eeaa0e989dc4d77a922cd331c2140e431c8e89cf557940c84c8",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/Derivative.lean": {
+    "sha256": "97de3715c3c8a5d53939a71a1555917af86d3ddaac11f16642f44220873f3def",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/DerivativeCompletion.lean": {
+    "sha256": "199c7d44ad9d8fd5db160651f9213ac92a29f9a5997091c1f24eb691766bed7c",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/FormalAut.lean": {
+    "sha256": "460154df0478171bc8b0426389ce862ac0594f7e240efded4c03b2549d8b84f5",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/IntegralKrullDim.lean": {
+    "sha256": "49cd3b32160c54da3c82792ab82b568fa2e41ae3dca67bacbf20f936087073c5",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/Lemma61.lean": {
+    "sha256": "7af5ccccb8e85f9a87f9a15dc6fb1101e4876a4b32e7956acbaedde1e126c6b9",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/LogDeriv.lean": {
+    "sha256": "1d28caaafee2514598434d4ff7eca2ee22823c57377e3d3cf1a34831e8ef6be5",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/LogDerivCoords.lean": {
+    "sha256": "2f79faad056708597d84c22cf711b2a3349e822e4294133a6cf6bad924a60778",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Marked.lean": {
+    "sha256": "4f3cc10df23c5fa76f916eca0f647a32fcce260e0b782c266cc91c3f34e309f1",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/MaximalContact.lean": {
+    "sha256": "376c78f0e0a732ad1d047b2812787bb2a65a34082f4005b8a8306f62de63f88b",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Order.lean": {
+    "sha256": "b468c0804196d9c51b7e37037ede903eb0b3d02c9a1212ea79a4707877d413aa",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/OrderFlat.lean": {
+    "sha256": "1368fa203bbb2d684159bd7ed30e5072cea5f7c894a6edb0853c1d6bac608315",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/OrderPolynomial.lean": {
+    "sha256": "91011b29c92201501cf777cab1a1cb9ddf7c1987e4d81f44d60de468eec6c075",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/OrderSmooth.lean": {
+    "sha256": "4f10ff9ede9ab9a6b91e38ba48b75b70e404962dc0f23cb9f3714c77ba861734",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/PartialEuler.lean": {
+    "sha256": "0b81b35342947674faf368f15f938f1cd743287a46ade68a7d2712d070c9def2",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/PolynomialOrder.lean": {
+    "sha256": "1117ab7b77608ecb67bcba7e55d78556e4ef4370cb99c0edb79e41a3ac812b91",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/PowerSeries.lean": {
+    "sha256": "44817d425a8e0d628646fc67e7757c0b789fee91134d0c083e691dc925908e37",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/PowerSeriesEndomorphism.lean": {
+    "sha256": "3b99901a9c7b91c01f0fe29b4380ddf43f740e4c271a86d32c3db96f72d0f3ac",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/PowerSeriesRegular.lean": {
+    "sha256": "5f32d87f24ef69eed662ee059308108f00008f926e82690085f369364adbbffa",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/PrimeProducts.lean": {
+    "sha256": "57fbc3fa6d0af8f5f297b44837e9dab4f15639a3c96a22c307b5b647d50326bb",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/Prop94.lean": {
+    "sha256": "c8b6a5e4cca80cbec69b99db906f410154b5dde8a3a4e40eb9fc813e8114f945",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/QuotientCoords.lean": {
+    "sha256": "ba437b9486d3fb1641d589080e664849d5fbbd69e4f3c0bcc21e9058cf40eb57",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/QuotientParameters.lean": {
+    "sha256": "286d422f5eeaf51f7ef886fb468b3dde0dc19febb7e7df67ce161757578990c4",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/Regular.lean": {
+    "sha256": "fba8eba866f1444e0b80dc18c0b5f68e3b51662e45025dc73d23e66b366e07ba",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/RegularQuotientDim.lean": {
+    "sha256": "e148b38df374ef243bed715bfcbb78e7d9b0276a4d94b37cd3c733064914b6fa",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/RegularSystem.lean": {
+    "sha256": "6365891ceab8a57b4adced693bc24430c86dc5a5be7c41f14d1f49fd4c5bdda0",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/SymbolicPower.lean": {
+    "sha256": "1aba5e9eff7a1b25a21dbb53f41cc0715dfe8a87899c40324638042c677e4bec",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Taylor.lean": {
+    "sha256": "3caa91b45f91453ad98cab08ecb180428048235f213b5b786a5a06536db23daf",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Transform.lean": {
+    "sha256": "e573af49cd5c8864bf8be6cf68760e3803b7e486034dfb7f858a047b20008d27",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/TransformDeriv.lean": {
+    "sha256": "21b53a6af50025e7b58ada631997c57591b3eaa040ce5ec1847225134b3d5e66",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/TransformDerivIter.lean": {
+    "sha256": "3609aa492a8dfbcb922dcfd3bf265535fc689410fbb17a04251b04f6e24d5520",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/TransformDerivMap.lean": {
+    "sha256": "42acd2d670f8e7374804028fa15364db063a6d769e49034e40e1ff0546ff470d",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/TransformDerivNormalForm.lean": {
+    "sha256": "dde69f721a70a2c1700629fb6113549b248099112da2f10ec68eb127c83d812e",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/TransformLogDeriv.lean": {
+    "sha256": "ddb7222cfe3d8549736f4bf37d6eb74e574825de98d376309107c4ea8b85c98e",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/TransformLogDerivMap.lean": {
+    "sha256": "c90357f9f473a9519988fd94a23a503e9fff236dd457d5df23f572db1cc21608",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/TransformOrder.lean": {
+    "sha256": "94eb80d9117221102a85c51dc9d61266940cd186034cda521ebe9d7a4fffe025",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/Tuning.lean": {
+    "sha256": "9b4314b62a239e9715cb9280bb223d9658f64a64dd96e4142cc6b734c37a4e97",
+    "changed": true
+  },
+  "Hironaka/Algebra/Local/TuningFinite.lean": {
+    "sha256": "e1f94cab76e16de686e7f2f14279658bdb5c36b9fc3d1ba0769c911713f9baeb",
+    "changed": false
+  },
+  "Hironaka/Algebra/Local/TuningParam.lean": {
+    "sha256": "25a794e00856e0667c0bd6daf12717385d7d86d2a4210b8e48e7f5faa740bbfe",
+    "changed": false
+  },
+  "Hironaka/Algebra/Order/Cosupport.lean": {
+    "sha256": "3f6516a5e1b8da64c0d4a0cc9b1ae908199e591a51254856feb2731355ddb94e",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/Cotangent.lean": {
+    "sha256": "f1720011aab105e4581c29a24e7c309592690b37586976f37cc3ee68d9d13b50",
+    "changed": true
+  },
+  "Hironaka/Algebra/RegularSmooth/Defs.lean": {
+    "sha256": "285f6c593b881fc5258b142a6635b325d1d069b1508eadbe16d7f0acf7e7212f",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/Dimension.lean": {
+    "sha256": "13bd183f3e6abb97eb71a6ceffc891ed39509c63816c1adf527e462796617804",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/ParameterCount.lean": {
+    "sha256": "ba6ce7d5a9feae2d51916fa58089fe1b109803923d80d0d3204842ddb1dffafa",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/Polynomial.lean": {
+    "sha256": "b01325724e33d4f67a46f740ecf9c2e1fcf14f4b8077b9c93479a0c35637611a",
+    "changed": true
+  },
+  "Hironaka/Algebra/RegularSmooth/Presentation.lean": {
+    "sha256": "f6c8fac8293f32d66aaaf6280147672a59f6f3894a5c0cb31edad38a337f7f9f",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/QuotientRegular.lean": {
+    "sha256": "399ea2f56f425046a1db36551fa2249a5a78d117844868a2b02aa7cab1da8b4f",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/Regular.lean": {
+    "sha256": "a713176aea98eb64f447b1055e8ca2adb689e5fb94118a6c35269b3b295853ce",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/RegularImpliesSmooth.lean": {
+    "sha256": "9be195cdd42b554a3abcb5bb54d4ec688675c657a276593cc3b1179edbdc68c1",
+    "changed": true
+  },
+  "Hironaka/Algebra/RegularSmooth/RegularSmoothEquiv.lean": {
+    "sha256": "61dc302cc6d1bc77e67cd3f20068e6ee33f6effa4c7ae9e7831a036ff1f37dc2",
+    "changed": true
+  },
+  "Hironaka/Algebra/RegularSmooth/SchemeForms.lean": {
+    "sha256": "256916c9b7037259f2d67024076f84b95ba6d1b39fdefdcff0af0b399f26f39a",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/SmoothAt.lean": {
+    "sha256": "078d52379d98188888f6605c3be1c444df4d9d0ad19b73c173541aae57e483eb",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/SmoothImpliesRegular.lean": {
+    "sha256": "4842a0debb0d4f5bd0d9f1a4824d2e2d0e1f37ac8d3aa4f943ef05a83e9e9acc",
+    "changed": true
+  },
+  "Hironaka/Algebra/RegularSmooth/Stalk.lean": {
+    "sha256": "07e223c88e5db52624d89c0ebe2bfe80ccfc34ae6505baab8d45e2385e73f44d",
+    "changed": false
+  },
+  "Hironaka/Algebra/RegularSmooth/Trdeg.lean": {
+    "sha256": "214d27f7316a1bd0c65cac18dcc50b8fab5683a4c738849669b82f57fee3f589",
+    "changed": false
+  },
+  "Hironaka/Algebra/SaturationDescent.lean": {
+    "sha256": "eaec4adc02a4f23061bcff808fb8cba5f4aa4c537cc6443ba7d73c89846d404c",
+    "changed": false
+  },
+  "Hironaka/Algebra/Smooth/EtaleCriterion.lean": {
+    "sha256": "3609725b87ab7439eda361cb4870efe34f1a22364d65429eed3620e928dc1aaf",
+    "changed": false
+  },
+  "Hironaka/Algebra/Smooth/SpreadOut.lean": {
+    "sha256": "78766e96a87e888e116f3b09e615903be061fb4d4ba709fa3bb7120d85715f42",
+    "changed": false
+  },
+  "Hironaka/Analytic/Calculus/Det.lean": {
+    "sha256": "f0d3838dab691b0ecdc309083d158dcfdbff371091d06f758f6d2e05d2904329",
+    "changed": false
+  },
+  "Hironaka/Analytic/ConvSeries/Banach.lean": {
+    "sha256": "8785a52166d5d20a9e45d1a92fa51d3d9111f76b622f8f92726488c561049a36",
+    "changed": true
+  },
+  "Hironaka/Analytic/ConvSeries/Bridge.lean": {
+    "sha256": "b1fee7c23ba08243c0af5c89d1766b0bbdec9b1bee75e22fac346a5e88ec720d",
+    "changed": true
+  },
+  "Hironaka/Analytic/ConvSeries/ConvNorm.lean": {
+    "sha256": "02182c1e2e79fdb1f3e2218f2aea5598a504e87915536bfb0c702c52ca753210",
+    "changed": true
+  },
+  "Hironaka/Analytic/ConvSeries/CoordDivision.lean": {
+    "sha256": "dc1cfa7640c5a33a59a3e93ba1675dfaa4d59426668a818ba4bc36e2a74dd12f",
+    "changed": true
+  },
+  "Hironaka/Analytic/ConvSeries/Eval.lean": {
+    "sha256": "64c19659c0ea059bb5198596104e5ee27bebd9c8bbbbf877b6a6c472e10457f0",
+    "changed": true
+  },
+  "Hironaka/Analytic/ConvSeries/Mul.lean": {
+    "sha256": "3d5d8bce69ba1ffcad4abfd5d5e05d991eda78ac6f1af5bea626606eb903ac4e",
+    "changed": false
+  },
+  "Hironaka/Analytic/ConvSeries/Order.lean": {
+    "sha256": "f1967b54e3a61fa84b293badf6cfa89ab5bcda519f702497781075bdf832d0fd",
+    "changed": false
+  },
+  "Hironaka/Analytic/ConvSeries/Radius.lean": {
+    "sha256": "0cec26e351cb1afdebbdc297fbbdfd857cc46f714d2dae8860bb58a77a140622",
+    "changed": true
+  },
+  "Hironaka/Analytic/ConvSeries/Rescale.lean": {
+    "sha256": "b62a807464fa755ad88951ab2f04ca40a4066adf36cf992609211394af370fbe",
+    "changed": true
+  },
+  "Hironaka/Analytic/ConvSeries/Units.lean": {
+    "sha256": "69f598672463eeeb9551f287636b664dbe967253a13e1e5813107a932633ddd5",
+    "changed": false
+  },
+  "Hironaka/Analytic/Germ/Axis.lean": {
+    "sha256": "52b3f0c4b15b386116edca00dabefa6bd8ad5b17684521f43ad8aa3e8640175c",
+    "changed": true
+  },
+  "Hironaka/Analytic/Germ/Base.lean": {
+    "sha256": "93662c277f482df37fe7d9ebda790eebfce9da1643212aa26bb3c6aef6b9864c",
+    "changed": true
+  },
+  "Hironaka/Analytic/Germ/CoordDiv.lean": {
+    "sha256": "12edb6559266a2e61e046cdc7ffb402397175d761fbfcf8de2e45916df302397",
+    "changed": true
+  },
+  "Hironaka/Analytic/Germ/Coordinate.lean": {
+    "sha256": "7137db91c261fe2de09bd4698551fe38d84316c5e4bf4cf223da67ecfc287b92",
+    "changed": true
+  },
+  "Hironaka/Analytic/Germ/Prime.lean": {
+    "sha256": "66927e6e3d552c6c9f13441c73014fdb80f0005cd5bdb59f08ac766aaf9b48de",
+    "changed": false
+  },
+  "Hironaka/Analytic/Oka/DegLt.lean": {
+    "sha256": "4485b39c294cd239889c8762b070acb133aa7e5e9992cf876ab82cbd2e639e3e",
+    "changed": false
+  },
+  "Hironaka/Analytic/Oka/Lemma.lean": {
+    "sha256": "7716cc0fb27f06ed8e664061507711a64c4b9e18b6d936ee36dc8c2a89efaa3c",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Basic.lean": {
+    "sha256": "01827fdc46d223a3f28726a2378ebb1b52a9e66a8c5029f0a1e6d25746a37580",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Embed.lean": {
+    "sha256": "f62dffd154d283d9b7010edb02cc45d3eea8c61688a44953f9b7e04f4c9a004c",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/EvalRename.lean": {
+    "sha256": "164c4af341baf84e072768de7ea80c6aed7008d5a3adb83c3d03f1a7a0bb0e06",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/EvalTools.lean": {
+    "sha256": "72710c6b5f0ae090348d2b0e47dbcc12e51f4e2f7c40fb09aca9d9ad47fb148d",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Hypersurface.lean": {
+    "sha256": "71bb20fdf22990420076ef80da874471f5feabd6f96d67c6feabf19524eb8c23",
+    "changed": true
+  },
+  "Hironaka/Analytic/Rueckert/Irreducible.lean": {
+    "sha256": "4dadc33fa6331a23d591de3924d2d9dd4eb2f4a84bdf34892ffe4c9f07186451",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/MonicDivisor.lean": {
+    "sha256": "2119395ab38274517cbf9eca553af232740db4ce39c243d20655921174ee2912",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/NoetherNormalization.lean": {
+    "sha256": "91414f0f19999d324c1d0f6acdcb8ef429b7faaf165feefd29202633e0979c18",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Noetherian.lean": {
+    "sha256": "f8d28fb462ae8bc3c5dbea96251d0713828abd827f785e4fc90cb261e6aced34",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Nullstellensatz.lean": {
+    "sha256": "60a7cfcfa999c8fa03df595784c18dac40511e2b2dd3e4f15da9df2b7f17be12",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/NullstellensatzReduction.lean": {
+    "sha256": "874e18d691c6c9505ef1d3ca805a528319e3139bf8bd663879e7ef087f798ac2",
+    "changed": true
+  },
+  "Hironaka/Analytic/Rueckert/Parameters.lean": {
+    "sha256": "ffda8449c794b33dba478a07f8ac45cb39ab86410d55d4ce417c912d8811e58b",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Parametrization.lean": {
+    "sha256": "80018c63cbd4f3c96b5254a1855faccfdb90aacb063b9077cc4b053df318d26d",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Quotient.lean": {
+    "sha256": "0458f7dc4e6cfa0800af177456a25ccf35b7782b851b553f60eedc2915cfb4e3",
+    "changed": true
+  },
+  "Hironaka/Analytic/Rueckert/Reexpansion.lean": {
+    "sha256": "19abda4235d0c182813ab30d6a9bca8935c5d4ff2ec00d87dc161d66c0bfa4af",
+    "changed": true
+  },
+  "Hironaka/Analytic/Rueckert/Slices.lean": {
+    "sha256": "e3f9866d9cc06429da3d149202cec0aeac37c6ec04d7b0d6369d812b40b6e2f9",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Specialize.lean": {
+    "sha256": "1e7b42a96f1d275be7d2fc83fa00265df8fe3c25ca97b817a4f4cda87c68b5c4",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/Subst.lean": {
+    "sha256": "342a918dc8e114166d656d1f52f26382e5fa234bf5f744aa0dbbccdbfac0b607",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/UFD.lean": {
+    "sha256": "dbdc8dc777618ec4ab1a3600f5a184ca97df67cbfcdffd586ee3db8969cc40c4",
+    "changed": false
+  },
+  "Hironaka/Analytic/Rueckert/WeierstrassPolynomial.lean": {
+    "sha256": "f43a995e59dfdedb0ce9a19d69b9d44983963db2237596f9e07fb99841b3781d",
+    "changed": true
+  },
+  "Hironaka/Analytic/Rueckert/ZeroSet.lean": {
+    "sha256": "6e96d43b75181ea0feaff2d6d6c9754249f6e0b2d07b9b1487ca728f20421b3f",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/AdicComplete.lean": {
+    "sha256": "00bfa7a54a788802e21a9631a040dc475b6a41b7d84978703c7eedfb1debe422",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Axis.lean": {
+    "sha256": "bbeecd48604304313b6ee136961f34978b483f6a32d072588fc69677ac8d62f7",
+    "changed": true
+  },
+  "Hironaka/Analytic/Weierstrass/Basic.lean": {
+    "sha256": "f2ada4ed2416e46c89e978568fc1e2653e2933dc0705dcffeda2d1a25c5026a2",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Contraction.lean": {
+    "sha256": "dbc3b35b55c2cd6f8f4eb945a1027779e739cafa59558442c7b1e0cb69f7f192",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Division.lean": {
+    "sha256": "8849c476f5261a1789d3bfe92b01b7de588646ff3c70bcb0d2171507354d679c",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Exponents.lean": {
+    "sha256": "3dfa9cfa5e58818ce9cc2a8d77e56723c0aea61425b895779deafa528f272ffa",
+    "changed": true
+  },
+  "Hironaka/Analytic/Weierstrass/FunctionLevel.lean": {
+    "sha256": "528c866fe18570b590d583b21725ba93152667dfde2703622e0d549d2861eba5",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Normalize.lean": {
+    "sha256": "cebe3cad70177452e39e35b91e024b16b015dbad2f1762493b70139a85ce811b",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Poly.lean": {
+    "sha256": "fd5b29df183bc3bf3628a215d7df89857c33e5435e0ff9dfb6a6ea983cda6ba2",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Preparation.lean": {
+    "sha256": "a5ec88cc62d663ff022d1f1255af08fb5f1d07245c8d08f63e1b43d49ef21b89",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Regular.lean": {
+    "sha256": "fb34fa3fd524acd5a99c68151f3e44edd73344fa8a35842de06ec0adfac4f969",
+    "changed": false
+  },
+  "Hironaka/Analytic/Weierstrass/Splitting.lean": {
+    "sha256": "e883357f36af730dc4d9b64840c7ed89176189b07b784fc4413715065b07c519",
+    "changed": true
+  },
+  "Hironaka/Analytic/Weierstrass/Tail.lean": {
+    "sha256": "f2dacfbea30094c134a5208754e1944ee352cd8b450a502e2aff9ba7dccb58a6",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/ChartLift.lean": {
+    "sha256": "cb4a2282b9887b739c27b000aa7692ca4d304eeb8ae62a2f6c084d69c155b027",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/ClosedSubspace.lean": {
+    "sha256": "0ef51ad2a7143c7ca97658c1a4640e5758613e721b10492e761cf983c437b199",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/ClosedSubspace/Defs.lean": {
+    "sha256": "f722b69e44f9e75f7b5686c687b674c2fb5cbf44c2dc867c494e45bf920854fa",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/ClosedSubspaceAnalytic.lean": {
+    "sha256": "deafb1124b672bb2a4dfc4a86591e74adfa66b67e1c1e33e52d625cf9fbe907c",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/ClosedSubspaceLemmas.lean": {
+    "sha256": "15fdcde9f4449069a3fe8818e56927bdd801428784c15fdccfdd07382cb4efde",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Coherent.lean": {
+    "sha256": "91f27a9d18bffed46035d4c91c7438a7ca41e5f8be51755bb468c1e2868e4416",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/CoherentAnalytic.lean": {
+    "sha256": "732d83e1516290232c21cfef284b502101817201ca692cda6958926bd8181ce3",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/CoherentColon.lean": {
+    "sha256": "1a0f979ec71185453a563bc1974601cf9654ed2f6a1b6e7d87b9b2ca4dafda3f",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/CoherentLemmas.lean": {
+    "sha256": "4815d6fd45b24e74534c0863ce2142612216531f88470241122ebc7fee15a350",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/CoherentQuotient.lean": {
+    "sha256": "7333ce2fe0519183ac095f72483cb8a34a94d44b1c42201f730c0b9407a1466b",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/CoherentTransport.lean": {
+    "sha256": "fc2835520882b3115a3bec4f1e8a5900b682b16c0fa7cbfe49582ad73da64624",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Complexification.lean": {
+    "sha256": "ca03b9b167bb53095b875682c40559c412f6e6bc3392636b071915dfe4794076",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Complexified.lean": {
+    "sha256": "d254cfc64edf9ba5f5797e0d824dbeeea44f919b5cd7f10ae8aea38c0651c00e",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Complexify.lean": {
+    "sha256": "b57a2f11c66f7a5f521e679437eb6b35cb9a0079c004536393ffb585c66e48c2",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/ConvDimension.lean": {
+    "sha256": "075b5898ca5c90a6584fb4809aacfb34242880920f84fa7a44010495c31d20e9",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/CoverLemmas.lean": {
+    "sha256": "6184b370898d64b719a515fd2dc8b6a3612755d8e25a777d9e63901c8dabe5c6",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Defs.lean": {
+    "sha256": "0c4cabce53ae4d75aca4804d04793934b192fc54d97dd7188a9556093b0d2071",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Differential.lean": {
+    "sha256": "c27e9288c431e064ae0a8552d61126c4059ec3307616a531e87525a05640b899",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Dimension.lean": {
+    "sha256": "d2af1bbdd31c28b96e6f9e3f55022277929f11ef4b0a35d9653477c3d75beed0",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/DimensionLemmas.lean": {
+    "sha256": "157bbee2ad80620d1abbc44e13a9f16f52aa8a89bf0640d44ed9759e273589cb",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Glue.lean": {
+    "sha256": "9d64bf594d252a998533f65a7c3c3edbc8506be515a9c14485a002c3bd95beba",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Glue/Data.lean": {
+    "sha256": "1d333e9dd76ef0312d5c4883e56402f3dfe67d23084e1b9b773f746c5a85045f",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Glue/Incl.lean": {
+    "sha256": "f401cc75aa2f49745daad1b8b3a7f48ccb2c48968d9a16b272108af4e2a7f406",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Glue/Normalize.lean": {
+    "sha256": "04e60f7632cdfe3e05ee56a20e5a68358eb5ea9ae2dbfb52b93cc59411b5615b",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Glue/Restrict.lean": {
+    "sha256": "6c2415e059bde12697533ec04ab8c5d7266397be84a72ec0dc3d243d6c2b7a5b",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/GlueHomAffine.lean": {
+    "sha256": "f6d35e23b1d043839bdf42584c6198dbf617c943020000e15c434efcde62ab6c",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/HomExt.lean": {
+    "sha256": "3a7379f860f484136524f286430f77f4f23a4224ccdd11aa94db4ec5b5fd4853",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/HomOfSections.lean": {
+    "sha256": "306c2109f9b87812d344d5857c2d4e86945eea263e781bbbca8d8f7b6914eca2",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/HomOfSectionsAffine.lean": {
+    "sha256": "9bd8ca5d8f172388358f6c0108d10c3a781ac963982afb569189df6e6ca0d007",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/HomOfSectionsCompat.lean": {
+    "sha256": "a093e879c2e3a9a96a5f1ba49cd34587da5bd517d6b24ecba9fbc7330b1953de",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/HomOfSectionsModel.lean": {
+    "sha256": "9c14d00b7b484a6b4658ef0747210930488f1c803480a642d98d6eb9a6941eba",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/IsoCriterion.lean": {
+    "sha256": "832c339195c1ccba35c2f3481c09c1ddfcd39d662ff0ed7d44406c57521300a3",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/IsoOverOpen.lean": {
+    "sha256": "bb25b8bd98252509ad7cfe302e4be3fd8f758251b8d91207a08057f2cbdb5ba3",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Jacobian.lean": {
+    "sha256": "68d52c32eba2c2ca81d283b893a45add33f6f1420351493cbb2e697db2c074db",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/KSpace.lean": {
+    "sha256": "169d89178d3d4a4b87576514514f8c399c9fbc7f3c124fdd3cc0bf0fee03b733",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/KSpace/Defs.lean": {
+    "sha256": "e3bf738de95585f79baaf18765d0c985ffc92927a829134ae34f4a18d364debf",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Lemmas.lean": {
+    "sha256": "8dc5da33cdfd974007e11635c074899614e1725c4a01260d89f532275c771b4e",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/LiftRestrictStalk.lean": {
+    "sha256": "2446493825f075394bee1d6b61bcdb1fec59f904db977490408e2f84355aaa59",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/LocalIso.lean": {
+    "sha256": "537d9aa92d8240dea29963e5cfb762a37ddcae6a547c3867bf968db67d34c6d0",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/LocalModelRestrict.lean": {
+    "sha256": "84f71ed0808e79fea85c2b4ad503b1d8c08d63b41a17754eb79798fa6ca9c0b8",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Manifold/Chart.lean": {
+    "sha256": "a196de2bfa1391961c7453b83de3d26b12411220290e59a03a8dc4c93bcde553",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Manifold/ClosedSub.lean": {
+    "sha256": "f1647fa779e12d9af66b6c12fd87b06ed75b634016e4e20fa741d82290e4105d",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Manifold/Comap.lean": {
+    "sha256": "ed5e2b9cedc0e89e9c67a7bbbd73e656550ccf29a84eb323f7506890e33150a5",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Manifold/Defs.lean": {
+    "sha256": "88351a13500672b815d207efe9af29b4c2393b94de73aaa3d41cac2819ab80a3",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Manifold/FullyFaithful.lean": {
+    "sha256": "c4cd04b0d8be60c02e4a28717594eb483aa01ba36731ad9a71ff8f71cac27675",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Manifold/Restrict.lean": {
+    "sha256": "ec8fa27fbf4acd5521c23341c6565653e77a0f0b49ef53aa10fb396e5496bfae",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Manifold/Sigma.lean": {
+    "sha256": "1147c1a0c24348ee4ced03aa09c17aee9be37ca2c282e0aea41c4b920e6730b1",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Model.lean": {
+    "sha256": "241df5ec766295f5c16fdc01612a00a9ddc8c7affe5c4d10a08b2a9080f52ecf",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/ModelChart.lean": {
+    "sha256": "3c3725bbff03bddf07465ec89050a754f86a0282fab14b5809a8d26ff8d8b8ed",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/ModelIso.lean": {
+    "sha256": "10c4988d5d2faa1d03f18cfcbaebe957dccfd02eb9365a67882f451010a6fccd",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/ModelSupport.lean": {
+    "sha256": "06e44ea3d82a4ab4d2886c1fb4a033d465f6f44e761266d4c03be935c4257dbc",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/ModelTransport.lean": {
+    "sha256": "ac091b8c7cb3fbf3609e10e890784274657f9023af95dc68909c61ac17398d42",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/MonoidalUnique.lean": {
+    "sha256": "86d8afc6bbb4174dfca367c250e62a19247a71eea379815ec06f2fb00040899b",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Noether/Saturation.lean": {
+    "sha256": "dfd45ffb9adbf194abdf84ebc52e9f804dbba315bb7561d0fce4c708e0b8829a",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/NoetherDerived.lean": {
+    "sha256": "7b9359e5ac1ea112445554d2f3415972235ba08927b2e6065d8bb38cc562a3e7",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Nullstellensatz.lean": {
+    "sha256": "f977e08f98d5da44b33d8b11cec834db0eb16b639598b7e3b7c65710e4616284",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Oka/Coeff.lean": {
+    "sha256": "e7909326aae005b70b9411648a3cfba9da65ff9b11462f23d4b3f9055363ebaf",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Oka/Core.lean": {
+    "sha256": "2b97dad97a7df816cc2b6f0fea378e315f1bc0da97c84590e14c38e64bb4730e",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Oka/Main.lean": {
+    "sha256": "48a10fbaa5d69d31b76d81d3b5c7fdae6d25a1f4acb9f3607a26525d0cdd419a",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Oka/MainAux.lean": {
+    "sha256": "e8c158e1f44f1a53f374f3f290a1594e4628e29673567ec42a5cd9e0571ba2ef",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Oka/Model.lean": {
+    "sha256": "52f4eaaea4d91e51de9bf8cf78d67c9dca5cf526ce474d1e888b213b9d677883",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Oka/PolySection.lean": {
+    "sha256": "39e713906f4d13126be79d18fd688e845fb1a3b1c12d0a8ca33e09e0203018b1",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Oka/Stalk.lean": {
+    "sha256": "fc5c612c0b6d6afb361d2486493cdfc71eff34e3b0600df18964f2afedff04df",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Oka/Transport.lean": {
+    "sha256": "8cc68f96dfa945013fe905d1088bf910788be28fcbb6bcc0cafef9a4deb98e66",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/OpenSubspaceLemmas.lean": {
+    "sha256": "0a7b19d7d7609f3e1d2df3210c093cbb986ab7e763960c8c0046df7e9985853b",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Propagation.lean": {
+    "sha256": "1b6ef7d042069f1f3bbadb93a959d4d07a1788291c8a74719c79b68be7253e1c",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Quotient.lean": {
+    "sha256": "d9d2f040fc42f1fe05604ba8b06f22caa963f2f24b065ca6699a81a3ba22904b",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Quotient/Defs.lean": {
+    "sha256": "c7c9dbc534688a9313aff24d41ff5afa0ac24316ac6305c43f42ff0d965f0d3c",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/QuotientBot.lean": {
+    "sha256": "5e072a90fa01581cf479e08d61a029c6ac15cf45f87a992f321870d18a1d2306",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/QuotientLift.lean": {
+    "sha256": "233a434c5ce2ae1caed028af973596ca1a6df302f2562db3d734da1bd9306a77",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/QuotientMap.lean": {
+    "sha256": "7cecb995e38fbb4aee8a0a0550ee5a681b068d358e1f2d835c0fe82a6a967ed3",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/RegDensityLemmas.lean": {
+    "sha256": "4b316be52f6bfa3a33ce9022261dcb30b30cb460ee03c2c2e3d0a36a002b815b",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/RegPoints.lean": {
+    "sha256": "8f789da6b5f60ffba5444a60c15ae6f1f4934ae41963a18da2ce4a3ee9d0f236",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/RegularParameters.lean": {
+    "sha256": "970da6958571cfa9dad4a84452e8c35888d1d1ad5f3dabd578b5e7a59ee02161",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/RegularStalk.lean": {
+    "sha256": "1ced753ca81df9ffe8e4137d2351e090078accfe55f5d47fa1933043b50ece8f",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/Restrict/Defs.lean": {
+    "sha256": "9171e9bc8a0e3eeb323861c32a843dc3c8bd4df1b28bdb92df4e77fea53d5fc8",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/RestrictToIso.lean": {
+    "sha256": "baf4b7b389f94fa3ab2f391aa07b5a5113bf7d32a1d070a74f4a4894d9dac8cd",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Semicontinuity.lean": {
+    "sha256": "8579f1778cc142503e3fa936ad90baf2f89edd31ca99b26e3baa31f89a38120a",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/Sigma.lean": {
+    "sha256": "40ca4a5c80e1756bbe2a7e873bd90381edb2ab585c95daeab4fa7e550ffcc26d",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/SigmaLemmas.lean": {
+    "sha256": "1dbcaff59e2d5df8c2c31c109978c749998a5d4d7a8ae28b6ad8d6226f22b3b7",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/SncDivisorSetLocal.lean": {
+    "sha256": "d8ddec7394d315a1d9bf2ca94d9ee064afcf85e0d8b8945b1e00e053b1f0676c",
+    "changed": true
+  },
+  "Hironaka/AnalyticSpace/StalkMapLemmas.lean": {
+    "sha256": "308e323b3f3eb246d35b091883e62948c6e8d479ec5c304040a0affdfba2e231",
+    "changed": false
+  },
+  "Hironaka/AnalyticSpace/VanishingIdeal.lean": {
+    "sha256": "58981fba17b26f42efed89a4aff79d93534e2c52244034d55c886961a372adf3",
+    "changed": false
+  },
+  "Hironaka/Manifold/AdaptedChart.lean": {
+    "sha256": "98df2145a149bf6ab0a76ee2937ebf4e0437ba9d488fdfffaf123fc66ed01c1e",
+    "changed": true
+  },
+  "Hironaka/Manifold/AnalyticManifold/Defs.lean": {
+    "sha256": "0607969213b8a32353d66af79c1046255bf3a868cca63193a2e2e6e59f812237",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Atlas.lean": {
+    "sha256": "388ad0c484530f1b48d694845254f12174fd13ebcbe41e0bc2f971d90c56b3f7",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Charts.lean": {
+    "sha256": "5d99d20f36224b75691448f80eba13c1f40819553da543064785ccf51037f3f0",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/CoordGerm.lean": {
+    "sha256": "3a06c0ea2123cdcc0492fed2961d2bbc7effb43976861d9d3d43f7715a42f70c",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Defs.lean": {
+    "sha256": "65908e71b01bc7729e28953322049288f0a3f67131e8e79255163af64fc4d4e3",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Divisor.lean": {
+    "sha256": "66e6588b46fb69f19e095a5c7114d60509050f15ff7c04e6be2334a8b50b4682",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Exists.lean": {
+    "sha256": "c8c3cdd86937c7d59a2724b4ecee53ec44b96564a3a7e4b2e83b62c1cb918d91",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Functor.lean": {
+    "sha256": "ffc0894ea25f89a4043bd593b6f682acd32041d8a60a304f1dbefd7b1b5c68b4",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Glue.lean": {
+    "sha256": "78798a262ed5b50ee30dda41144ccff9c790d5fdec4f73ead9358a99025c4ba5",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Glued.lean": {
+    "sha256": "e90cf97e43a6b8c3ff48285aa977fdfaf3aae4c13f2345f94f91886325d6b878",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/GluedBlowDown.lean": {
+    "sha256": "18e2a9a126d117945e5fc21f503cbeb07056c5b335714dbe32de28eae9050aee",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/GluedCharts.lean": {
+    "sha256": "f84d9c4919c5de62f0f229f76c10feb23e0caf9ed62b41a56cf1e1b2846af97e",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/GluedOffCenter.lean": {
+    "sha256": "7e130ecd40eb21ddf60b02fce9c99ca993df647c74c0dba4581dfc2ad61c1ade",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/GluedTopology.lean": {
+    "sha256": "846031fe3472ac7833d35f3c0bd34178df52d4bbf65f57a9c4e3cf135d3599a3",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Jacobian.lean": {
+    "sha256": "7d1a8afcebea3c5539895805c98c773ba63fc0651fa71c6990a1fb1dc98df276",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Lift.lean": {
+    "sha256": "050cbc3a1638c94b86dffd8fb15146a3315befeeb0bdf5bcb49eca4f40a44757",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Quadratic.lean": {
+    "sha256": "4df330e6c7bae3c551192936cad850cb1f373b58612ccfc1f2a5d9fdd319e579",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Restrict.lean": {
+    "sha256": "038675e45212775b358070902771b335725a70171b8a1c357e2e22d997a1a8bb",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Basic.lean": {
+    "sha256": "197e0899b69573672f42b1164f72e269717828a41d8edf4ad119e6a646990138",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Bundled.lean": {
+    "sha256": "32f4edb5b1649dbf48312164ca0d24a470f1455480cac6d1a0f2a55727c168f1",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Colon.lean": {
+    "sha256": "a213a7820486eaaad589a9e402b6c0377e63df4991caf635803e19f917416dba",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Defs.lean": {
+    "sha256": "548a786c5b77ea40e5c3a76578a832e917b26c82199f37a2372321d4e2d5cf27",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/DerivChart.lean": {
+    "sha256": "247c43183243dd886cd832356f6d669ab94d449d9302c29063d40a56fe7dbdab",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/DerivTransform.lean": {
+    "sha256": "0659d15c44150c81614c8183273bb4465f1999a37d5ce14b864ef9d1218a1f5a",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Division.lean": {
+    "sha256": "e3fe70060192d753bdc54fa3ddf7be053e3948abe819c7a72f7ca06d07616f63",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/GermIso.lean": {
+    "sha256": "1d56c3ce22a9c6c1f2641bab9205c981e1338758d0138ada477470ca8aba9057",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/IdealSheafCongr.lean": {
+    "sha256": "8883a5722e9a684fb04ecfc18fb95853db49287084b5a003f7b767de9544db7c",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/KollarChart.lean": {
+    "sha256": "955b9708fd2352501ebe14db7959e66939433a9980e7576badda9fb627302b26",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/KollarPerm.lean": {
+    "sha256": "b9e705d3bd08d8b864b2c6fdecf946a61c1462613c22bac7539469fed901759a",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/LogDerivBlowUp.lean": {
+    "sha256": "c0284ecde03b0fb04f23f5dbe086d0709dd4a3a4d35c929c602a56fb9afbcfac",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/LogDerivTransform.lean": {
+    "sha256": "2c9a93fb753d5d017bcfa1cc2a3267dd346394b7d42981258f7d2eb349a56dfe",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/MarkedAlgebra.lean": {
+    "sha256": "8c452f63719caaec3dc725485dca7aa374d5a3502a0b5d837b051e4ebd647a85",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/MarkedWeak.lean": {
+    "sha256": "c20cb055f050b5e68b86489814b29b63e3c8c40cc11661adee1cb418ca0da891",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Object.lean": {
+    "sha256": "f4638a1adbc1e8c7c4ba89a702d595797de6a813ece8addbac39b8a89e69c335",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/OrderAlong.lean": {
+    "sha256": "e4b4f977da7c0e0764c4a1246ee17e74049566b00553d607bf4e26c234858c05",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/RadicalSubspace.lean": {
+    "sha256": "8580d9296424d0875f155d729d30e815a4d125bc62bb2e5b1e80a8dd07425cb4",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Reduced/ModelComplex.lean": {
+    "sha256": "932498a50eecb3fc76dc74ea37ae76b4441343afc8f3750bbe54f98db4833b95",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Reduced/StdModel.lean": {
+    "sha256": "534fdb1a81c1d0d18f2f2a8e19418bcf37686b684c994e07c6422ee0df64a7c4",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/SaturationFiniteType.lean": {
+    "sha256": "8a6d88e86cbb7b9188153ca4744bb9ec1f2d1238a6b6e1bc05a7abbfa48fb2f6",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Strict.lean": {
+    "sha256": "fae6d6191afe15dd67df69eb34d40a16f4d2c838fdaa1f01434dd7b71be8eba2",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictCharts.lean": {
+    "sha256": "b8ce6c4e97ba478546e4c9a7b52c2817837b9d23e6b9bfdac87fd58a50070094",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictClopen.lean": {
+    "sha256": "615d2f2f6ddfbf4686a4f43fe8fbdb6ca7813eb224e97dcf451e2e4be970120a",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictFlag.lean": {
+    "sha256": "31a4b5a658ac61062567a0c7e6876eba245ab69ea9b586d484cef6660f03517d",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictIdeal.lean": {
+    "sha256": "779d54036c4ad72aab2361e9ae122d41e0c51ece80eb5a9bb5acc3c38ac34f68",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictSmooth.lean": {
+    "sha256": "d9296585c1c7a25ddc34174f1384d2c9f225c385109a49f889ddea6dd38db682",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictSubspace.lean": {
+    "sha256": "e1608b55cf581acda5ddf382b45fc6f0a7327814a252ed89d46c27912a7d6986",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictSubspaceBasic.lean": {
+    "sha256": "d3ca794eb35d7260ff61ee6f993cf33f1b0e6262799e1fefd72f24978dfe10d4",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictSubspaceClosure.lean": {
+    "sha256": "24b9b63154a2dfb4e270781a41ac15f3ca824139d39cd76587a022eb29691902",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictSubspaceCompletion.lean": {
+    "sha256": "fc9e4c98e6d5f6efe92231c1681b36bb336d756244359d303deb24d6a0403932",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictSubspaceProp313.lean": {
+    "sha256": "a81af4afd515ca8ba0544ab69cf3900f7239575be1e33a2d53ed59d9ff8304d5",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/StrictSubspaceReduced.lean": {
+    "sha256": "31a8a759023c6f3d89cc7487c4cf987480abc8615ec15e5010965dac44551981",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transform/TuningTransform.lean": {
+    "sha256": "e929d74a81da3f75882e622bb84ab90567f0848ee7566aa13ed7efab2804c539",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Transform/Weak.lean": {
+    "sha256": "5effdaf153c24090655865d61197943808c31f4b0d7654d6e7921322f859f216",
+    "changed": true
+  },
+  "Hironaka/Manifold/BlowUp/Transition.lean": {
+    "sha256": "27015c575aafad11283160e0d7f1ab1abc1ea11279e72db48765415e11a7c0b1",
+    "changed": false
+  },
+  "Hironaka/Manifold/BlowUp/Unique.lean": {
+    "sha256": "ba7ffe8622eca7699dc5397b7951f75a5de4d8e3e84432ba401db5e5d3482eab",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/Adapted.lean": {
+    "sha256": "040d858e7ccb212ac266b1bfc538be08e270d58574ca8148ffa8fa6f6d36baf4",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/Atlas.lean": {
+    "sha256": "7c116d4ac3f5a7b8968dc7cf33ae9aff58b6866c5884e14f4ae8a61223e98558",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/Basic.lean": {
+    "sha256": "f9550653b99006ad55724af482f2d4435f17ef5c8d4f5f6287a30f4df485b1f0",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/Cotangent.lean": {
+    "sha256": "2f67381d84b249e43c80598ecf6e6268b13eb93d8ee50ae722424c9d009a7189",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/Independence.lean": {
+    "sha256": "21f33dd5702960eac4fe4eb42c5e20569773339389920489b873821daab610c7",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/MaximalContact.lean": {
+    "sha256": "5619630aa0e05d830cdf050ba781d7a3fa03a2bbdb70991f8f8575d8fa6fe59d",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/Order.lean": {
+    "sha256": "c47c53bd7e9829bd99ee40907a8e495628a14dcecf1fbdbb1ebd2d64f66b35d7",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/Swap.lean": {
+    "sha256": "0a82eb9bffbfa77326492f26aa6540a0c4769496de45fe29d115f344841c674f",
+    "changed": false
+  },
+  "Hironaka/Manifold/Chart/Transport.lean": {
+    "sha256": "8c3f4a0edba45e28d32c684fd0a19b740afad1c9237de306eadf9e7878db6450",
+    "changed": false
+  },
+  "Hironaka/Manifold/Completion.lean": {
+    "sha256": "f70cc77a96cc34a903c1c8df7b85d933ec1c3b151c5cb4eda8c0167f9770230e",
+    "changed": false
+  },
+  "Hironaka/Manifold/DirectLimit/Chain.lean": {
+    "sha256": "6bf36983833716268c461a400b3a48032c3e83725534161995277c368030c589",
+    "changed": true
+  },
+  "Hironaka/Manifold/DirectLimit/Cocone.lean": {
+    "sha256": "42a0277c3a61eb6b691ad9d8675d0de0e23233c4727344363f723ce1777b6c9c",
+    "changed": false
+  },
+  "Hironaka/Manifold/DirectLimit/Manifold.lean": {
+    "sha256": "228f5d32c66dff7638af65c3a3156a996d1d3787120650f527b95dc351b448f5",
+    "changed": true
+  },
+  "Hironaka/Manifold/DirectLimit/SncFamily.lean": {
+    "sha256": "8dfb364fb5c5204f17d8f0dbebd7bf05ebe9e3652622b9fc779d21b17c62bc44",
+    "changed": true
+  },
+  "Hironaka/Manifold/DisjointUnion/Defs.lean": {
+    "sha256": "f53a567a0e68165030d20a798f06a20243f374f90df622ce550370c36aef26a3",
+    "changed": true
+  },
+  "Hironaka/Manifold/Exhaustion.lean": {
+    "sha256": "c62a3ca32ad60def8f6699584af447d6f2542fcc9731c3701d991e1c153bd441",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Basic.lean": {
+    "sha256": "96b14a53d32a605c10281e0f25064ca6441250d4858202ea75e04d37565f6c9a",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/BoundaryFamily.lean": {
+    "sha256": "302af4c24a4ccfca4411f2a79def9e4c0266052059c28ded73f98311251d301c",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/CenterList.lean": {
+    "sha256": "a422d27f90f5e7e71a21bae9b865cc6689755902732e95ae688164ae4c1bc913",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/CompatibleFamily/Defs.lean": {
+    "sha256": "e2118306aefa8fadce50fbd8404504ab028bf4405cab6c6e08542fd4d701b3cd",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/CompatibleFamily/ExceptionalDense.lean": {
+    "sha256": "e04fee3aabafe5963e8dc7682123dc13a457a3604817ca14c626611cd0f19be3",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/CompatibleFamily/Hom.lean": {
+    "sha256": "e760442372424499617d8fdef663d939aa159024d0f6a30678685a15b6c81bf9",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Cons.lean": {
+    "sha256": "77f3606efdfc1d20e83872ffe8e0a9ebb1f45264aa04a197a0bfdf4c84eee664",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Defs.lean": {
+    "sha256": "72b29c5c205a0ea6bcef09c922b73dc8466cdded82defda46985d25333cfa663",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/DerivTransform.lean": {
+    "sha256": "87e8d73a0df249d9bf0cd792a5c7190ea2166d36c1a8a7044bbecf6f26ea9288",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/Basic.lean": {
+    "sha256": "7571cd31a07787d1ad196d29b95bf8f100b4be03d0d4a76a13069abd4825a643",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/CoverData.lean": {
+    "sha256": "cc49fee0da9ac5bd4d1d339fe047d99e0914823b2d6dfd84a48099780afff628",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/Descent.lean": {
+    "sha256": "40ef49062d24f71fd9e3e95712f0fb0e6aa1c75352a06daf73c25213d7e88858",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/EraseEmpty.lean": {
+    "sha256": "45e6eb4e9306e940c7f4843ef76675b7c03d95dd2b34a505d67f8ecedcdb05e1",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/EraseEmptyCard.lean": {
+    "sha256": "7d399231c119349ae111236684490525b2af18d796fefa74059c4a84eb34e085",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/EraseEmptyCommute.lean": {
+    "sha256": "3b7879b769203805e46b9c8ae9cd37e1971a2b217883da9dfa7256e508f16eed",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/EraseEmptyLemmas.lean": {
+    "sha256": "80da79807c318703366da0dc90f3db7ac41dc7a7380a31301ef3765525cbeda7",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/EraseEmptyPullback.lean": {
+    "sha256": "e8a4de2c4b60dee5764f7ae14890f90f886b344300b8edd0c885d54abee5dac3",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/FibreProduct.lean": {
+    "sha256": "7e0d8bc9389bad0f7acf11b1cd1a8993b4e85e9d6fdb7e9d2522ab9c6d495821",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/LiftedFibre.lean": {
+    "sha256": "7e76688e69e84eb3c65c2396f3c20a9d4cdfb140c40203c7b733a75d27d36494",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/LocalCover.lean": {
+    "sha256": "261fcb16b9f62e051a327fba54df0e6721af62c3e6ec008cdc5431bdc17a225b",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/LocalTriples.lean": {
+    "sha256": "447d36e9bf7d91247b66d131d27cb4eb3127afb6d5affd5f20430d2556928058",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/Pullback.lean": {
+    "sha256": "c37575b0391d92369f3e41e34b05741b37100c25580a2adc9a4878e8f8c1b67c",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/PullbackCover.lean": {
+    "sha256": "a07d21c07d53dbf7915aebf699bece1abf2114c66155324357493ee0942fe729",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/PullbackInj.lean": {
+    "sha256": "226223000232c2105fffc5d39ae54382f9fb655325ce3b74e47bfab5c192014f",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/PullbackLemmas.lean": {
+    "sha256": "ee7bd0fc4fbe82a8f39afcbc8a6fdf23926bedf4c2e7a34cb98a68e05109fbfd",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/PullbackTriple.lean": {
+    "sha256": "b5caaf90add944be1d4192a7bd9a04d4829b0cf566f720515981709e89f9f010",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/Pushforward.lean": {
+    "sha256": "1d5df46356a6877db4b082512346c243020ffb94b3e5a69ea08a7462d067085f",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/PushforwardOfStageIncl.lean": {
+    "sha256": "47947e73169cc6a78d0e298ec72cd445dcd4ab8a6fcc4ae7086b3f11f4597ede",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/PushforwardPullback.lean": {
+    "sha256": "9888e9f0f693107af873f23455d7dcfaf6b607f3921293b0c267403e3c69ebae",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/RestrictInj.lean": {
+    "sha256": "867bc315a787fc50a78f22479985e0e9a50058490d63d94550b46df3e6b64f4b",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/Saturation.lean": {
+    "sha256": "3f35818a87df2bac567fe9f8166b624413a13ac994b86ff955c0308e19d03ff2",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/SigmaDesc.lean": {
+    "sha256": "b399ce62a12851ec008b0b7860f91acc83bbb8c944e9e8c90bb996fbf71220e3",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/SigmaLocalDiffeo.lean": {
+    "sha256": "1c1fbf948c1b0097f25a521951245e08e2ad9935cd6406b824e563a0e28ea0e8",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/SigmaTriple.lean": {
+    "sha256": "51dc699d7ae5d40b1a8094d7c15c4f918029861e04a2afb4379a28223c13d165",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/ToSuccessionPushforward.lean": {
+    "sha256": "ce78ce1de4ff58a0f7623fff4fef9c982b382765fe06519f91ba8e353cb6d83d",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/Functor/Triple.lean": {
+    "sha256": "44f7c9f669b9589c63a773e47a47656076ade9a3868ccbe20304e48ca0831002",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Lemmas.lean": {
+    "sha256": "85b93641d15dd64952cde233515d7b8cf28544a08e5deb018282c0bc836305e3",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Lift.lean": {
+    "sha256": "ae3a894e4f098d07f217fb4b9dbfcb16aee8934efc1edfd00a35889ab5d6754c",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Order.lean": {
+    "sha256": "a800a560183d00356f0a83b8285e06f014dc7a6b9146f1ca6af59edd29bcf965",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/OrderLemmas.lean": {
+    "sha256": "7ad0bd78684e2dac65e3f978b367af783554b959160cfbcc094c39a3714d4fb5",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/PullbackIdealSheaf.lean": {
+    "sha256": "f6d6a0375b45a5527f37db5b7e8cf74cba18edfcff5a82490cd07c3cd385e412",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/BaseTransport.lean": {
+    "sha256": "c6e66d45817002ee69cb7907b410dc98197413c45fea5085e7a00f4441d92e1b",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/BlowUpChart.lean": {
+    "sha256": "e4be0189be00fd2c885b33a2d9215e52af0d841406dd6f78e6411822b6d2e842",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/Bundle.lean": {
+    "sha256": "930aff43cf31fe99e5e9d9f97231f249e8a1796ac4c9025a75b9296ffa2b5d07",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/CenterComponents.lean": {
+    "sha256": "1ff17c01befe597f752b2da65b626586d1c098deae4fa1081b8b998009b4ba67",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/CongrChart.lean": {
+    "sha256": "26379990dde16324752e49568aa1119c54a963c7267fbf624272ff529c74a708",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/Fields.lean": {
+    "sha256": "45fd0de1f868869c6ecb112272b51a4a2b2447c23a0e22bf3ea4bb69428dd90b",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/GermRestrict.lean": {
+    "sha256": "5891bb770ed7af06e862b2b022fa1867267617207e6f0fb577c116b58dc204de",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/ImageVal.lean": {
+    "sha256": "76bf9ab8e686581f0fb9c4b7c19149a2eb82183a7c7a33122b72aafd4be0430d",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/Lift.lean": {
+    "sha256": "ff80005fc7217a09fe6e2908c3fe1f2e0ae5f0132b5d3bba0e24cd4c234719dc",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/Model.lean": {
+    "sha256": "19b6ae3c08543ec4c072bb7bd54db8dd6cf5b4ba45dfacb82e055b072492d26d",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/Nested.lean": {
+    "sha256": "5f9c2c7ea0abc5a5cf6022dc8fc0afbb0cfaf20af30b2a111db41fc6cf137422",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/Pushforward.lean": {
+    "sha256": "933aacca22784a061ce184809b3f50be9365a6c3454b8f7679ef7e449b85335e",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/RegSetBasic.lean": {
+    "sha256": "8076df69c83df2370439ff54c1bf0c11d572927c40525272df8f0c9d8aae5a37",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/Restrict.lean": {
+    "sha256": "c9c394b436b3d49114968826f3fdd8530109438be66e148f6a937e3299ca7fc0",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/RestrictBundle.lean": {
+    "sha256": "8114de39289b354dc78598656e1d757cbc7a25b2c8797c4b658d70a44d5abd51",
+    "changed": true
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/StrictSubmanifold.lean": {
+    "sha256": "10effdf9645fb729804b8dfd3829e6a5ac2b3120528c402e251e606c50e7a8b6",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/StrictSubspaceSeq.lean": {
+    "sha256": "e62903b44bbc2ea6c2a86c84eb3a1c1df88409208cda0aca2c229534a75d9e23",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/StrictSubspaceSeqCompat.lean": {
+    "sha256": "de6388f1fad3d2a6da22068c40c3bb4a6fea7e8fd61175a0c0a981e6650e6145",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/StrictTransformSeq.lean": {
+    "sha256": "ad6a5755333efe0331262eeaa792a92fe30d3959b1d1c28fe0c8cbb6ec8c0ab3",
+    "changed": false
+  },
+  "Hironaka/Manifold/FiniteSuccession/Restrict/Transport.lean": {
+    "sha256": "1dc3294b4790859cf45badeaf399ba853f479f25e128ddca7cf4783c3921e235",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/ChartTransport.lean": {
+    "sha256": "17f5faff10afd0af86c29464b460983c00bce181d5213c31b00fabe71e4bbb3d",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/CoordDeriv.lean": {
+    "sha256": "31fafc901318945e55769bdab6bde938a5950114af0de58e3409f2906b64d7fc",
+    "changed": true
+  },
+  "Hironaka/Manifold/Germ/CoordDerivChart.lean": {
+    "sha256": "a3c255a4adb72b2a9bbe427bfa2156616494cd67a31e493f52a829d3305368b0",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/CoordDerivCoords.lean": {
+    "sha256": "9cb86e4587c45d1394b9ef3cee11bcd4ae050d861c68692d0840ac077f9be0b0",
+    "changed": true
+  },
+  "Hironaka/Manifold/Germ/PDeriv.lean": {
+    "sha256": "3cf0fe634036a11a2035a3e95f4526c4344a2e8f678c4a33a7dcb1add96f1201",
+    "changed": true
+  },
+  "Hironaka/Manifold/Germ/ResidueCompletion.lean": {
+    "sha256": "bc7c6cc9382e76a22ca3f77895e55b912b64998c0516f3b78126f80459337416",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/StalkFactorial.lean": {
+    "sha256": "fdb27070870c4d51179ec0ef9727926bcfb5b1e98a2d54ec5dd95f73c406df82",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/StalkMap.lean": {
+    "sha256": "d5d75077b28f6add272c0a06bd89ce0df7fe1c8027fdd0d780b13087721ec50d",
+    "changed": true
+  },
+  "Hironaka/Manifold/Germ/StalkNoetherian.lean": {
+    "sha256": "3c5be557b22dfe087746c100be2baf3a2e0f2950bbf1dd2de8d0ebeb991a9a6e",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/Taylor.lean": {
+    "sha256": "353432f17d5029a890098a4f107cb34297ebbbf2581105a31175c4f1cb79eea4",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/TaylorCompletion.lean": {
+    "sha256": "9ff141dcb2f94991d6ba5539493d12d0573f7ef4cd75a5958a83715720df55d2",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/TaylorHom.lean": {
+    "sha256": "3dd0e3b0a93fe47f3f0fdc22f85a2368c1e5a09ea85bf28b79c993c7653f2611",
+    "changed": false
+  },
+  "Hironaka/Manifold/Germ/TaylorIdeal.lean": {
+    "sha256": "2e8007edbdd9733c7351bb1d6ba9ce8bb37c5940475fbe4a869807fbe2cb8b42",
+    "changed": true
+  },
+  "Hironaka/Manifold/IdealSheaf/Basic.lean": {
+    "sha256": "12a34d2a20ab999cb9b0c2e358b67afc5da7f17cb306a50558f5f04ecf234990",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/CosupportDeriv.lean": {
+    "sha256": "9364e48e2a64d6bb32ce2028d750e8a6c740cb2e2d45029052eb138933f0fab1",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/Defs.lean": {
+    "sha256": "d1c64d70a7a549edf5abd1638b1b2b91e9222c949e47589432c4f3f1b0c62b8b",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/Deriv.lean": {
+    "sha256": "49c2b5c3fd61da536b48a1a434c5480d045ace6d929794e513e146d77bb260b8",
+    "changed": true
+  },
+  "Hironaka/Manifold/IdealSheaf/DerivLemmas.lean": {
+    "sha256": "c3a900f023d31d9e3212f5b2ad0ed5990976f8ee765a1e56704f7770ff37d92d",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/DerivLocality.lean": {
+    "sha256": "e6df6571b837b20614f27990505e3dca3ef2a41c6c54d89044903412b13fa39a",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/GermMapChainRule.lean": {
+    "sha256": "f35765efb290f662cf185f2e5fee57f7f1baac15aec565fed45f43d64c341311",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/Identity.lean": {
+    "sha256": "314ec68d72168d55aa80ad2eebafe03b5010ee36d7a2d9a418c4f8b22ff40138",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/LogDeriv.lean": {
+    "sha256": "bb4324966220bdf5c66036b13413649e3b914e6f568dfb9c73b8df6046abda01",
+    "changed": true
+  },
+  "Hironaka/Manifold/IdealSheaf/LogDerivLemmas.lean": {
+    "sha256": "4abd584aefd948d24549734fdd83d0d2ab3de03ea9710a8c73508a884ccca21c",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/LogDerivRestrict.lean": {
+    "sha256": "0f852526fd3ec50b73e542f6420cbe25601a6c9e4e380075a6f5dfc1df2566a0",
+    "changed": true
+  },
+  "Hironaka/Manifold/IdealSheaf/Monoid.lean": {
+    "sha256": "eade1baf84ae29e459397212f00d1dfd8b573fd7ad1aa445da90c426b7753072",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/Order.lean": {
+    "sha256": "b7caebb73d3c9502dbc63515b1ac5c3f4eceedb96667e11b788e3c1fd2a634b3",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/Pullback.lean": {
+    "sha256": "636ba4174d1efc74fc5a5b933a1de60c095821269f6535dfa7a6a544e133ab6a",
+    "changed": true
+  },
+  "Hironaka/Manifold/IdealSheaf/ReducedPullback.lean": {
+    "sha256": "8ebd875e4c3f995af089cb9aa8277d026b9165139c4bdf602e3d0a1c1d5b8130",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/Tuning.lean": {
+    "sha256": "5343b32a3bd6b349281a4752de742eb42520e565884188eb5f26fff8f9c45901",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/TuningLemmas.lean": {
+    "sha256": "61e0228cc4ce0bdada9f808cf4fbc8694a99c5928fc27cbff768775fac107662",
+    "changed": false
+  },
+  "Hironaka/Manifold/IdealSheaf/Vanishing.lean": {
+    "sha256": "502f97b843206726596d1d1a7c5c3e647be249b8c03a73c5c883c820cbfe4c41",
+    "changed": false
+  },
+  "Hironaka/Manifold/Jacobian/Analytic.lean": {
+    "sha256": "ad4ed80c3dad1826a57b210deab000fcc0f6b80cf540438a46521149d5591428",
+    "changed": false
+  },
+  "Hironaka/Manifold/Jacobian/BlowUp.lean": {
+    "sha256": "7d2048076859a4ee5da498f8eff8309a8db54a49654daa8e0c4e9082dce893a6",
+    "changed": false
+  },
+  "Hironaka/Manifold/Jacobian/Bundled.lean": {
+    "sha256": "ef233e716d212423ecc4b00f202079c7ba04eaa5c3f09c730d40aabfd615af31",
+    "changed": false
+  },
+  "Hironaka/Manifold/Jacobian/Defs.lean": {
+    "sha256": "bf6c22da613b535d1189c0cebeb03ca0dcde931635a52cd0ce2c3bf6e36b00e4",
+    "changed": false
+  },
+  "Hironaka/Manifold/Jacobian/Units.lean": {
+    "sha256": "2e5d88952bb98de7170ea4427533c5d2485fc374b1b36b49a1df7abbf30835fb",
+    "changed": false
+  },
+  "Hironaka/Manifold/LocalDiffeomorph.lean": {
+    "sha256": "b377c5451e11b0d558904f00cbec752b87ddc0462c604b2615f369e51298177c",
+    "changed": false
+  },
+  "Hironaka/Manifold/Resolution/Defs.lean": {
+    "sha256": "01a47bbaa8c3b5b6855eafddf1d6d675d6b42d11409f21d43179e06190c8acc7",
+    "changed": false
+  },
+  "Hironaka/Manifold/Sheaf/ContMDiff.lean": {
+    "sha256": "074cad6128177ff3d0cdd849bf339a08fa085c397b4501611b5f4c1f656a931e",
+    "changed": true
+  },
+  "Hironaka/Manifold/Sheaf/LocalRing.lean": {
+    "sha256": "b28a0afd0fa028af077c1011269ace83fa1205c443197b0725fc128937327267",
+    "changed": true
+  },
+  "Hironaka/Manifold/SigmaManifold.lean": {
+    "sha256": "4b4d6f09e4f423dca9c622c1b68b39e1a5819d310e4657a85c48c73796649f72",
+    "changed": true
+  },
+  "Hironaka/Manifold/Snc/Basic.lean": {
+    "sha256": "6349161c3f99ac0f067ff39959aa22e04128c96e6f4d01e6eb7b957e93f1755c",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/Bundled.lean": {
+    "sha256": "60e5d591d2dd6f80739388617f70d7917e45141f0d7dfe23821aeb7ad1f03b0d",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/Coherence.lean": {
+    "sha256": "82c937f28ba8835db98717ab471ac93d85ce5561b8c30e5501e74282aabb9d82",
+    "changed": true
+  },
+  "Hironaka/Manifold/Snc/Defs.lean": {
+    "sha256": "02e946a25104f732ba024b1b3b613a6491dfa1769ae8ca65bbe3510871aa12ec",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/Dense.lean": {
+    "sha256": "0744369422c8955c0f65a5e4afda412b16df0f08f6b0eb9fef48f02c2fc73d60",
+    "changed": true
+  },
+  "Hironaka/Manifold/Snc/Dictionary.lean": {
+    "sha256": "dd81b1ac1a8e0d750e2c1bc49494d544500e695fbe76ae3ea2fa6e90af386ddd",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/FlagProtected.lean": {
+    "sha256": "495581c888c5620446151c28bd28c5c6ffc6fd536c6cf334f820f1cef95a30a8",
+    "changed": true
+  },
+  "Hironaka/Manifold/Snc/Monomial.lean": {
+    "sha256": "804c3b26182d7b71386c234153fdac936137bc7ff5d0edb0dfbe0b48ffcdca0c",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/NonSingular.lean": {
+    "sha256": "6e829338ed8a88aeb767c5626989871e60c12b3895c103e2716ebb4be7fb89e6",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/NormalCrossings.lean": {
+    "sha256": "824001c23303ea706a2d028fcd0e63fcd16d2b35f7590bfd82915a99f5328c42",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/Proper.lean": {
+    "sha256": "60814a20e68f42a9240f44fbf4c243537b5d0b91374799604f2294b618f743f7",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/Restrict.lean": {
+    "sha256": "df2d5777a1ccc3883897a0054ff22257e66e54c0e8c93bd27d55150714d830dc",
+    "changed": true
+  },
+  "Hironaka/Manifold/Snc/Sing.lean": {
+    "sha256": "30beb7a2bc3a64a5a799d57545805aa14eed833e5f6d270a499c20ce675a4700",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/Spreading.lean": {
+    "sha256": "6fab973446439b88b2abeb25af4ac3b2e8c0f5aeb1e5b6b69b072603f0cf2af5",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/TotalTransform.lean": {
+    "sha256": "5aaca84caf860e2a670ad1949f2cdab6350e692b4b20c73d7e4f4abf1e77d3e2",
+    "changed": false
+  },
+  "Hironaka/Manifold/Snc/Trace.lean": {
+    "sha256": "5917b91a822cdeef0296ed584bb51d89ad31aefd2e3a5431af705555ee04cd3e",
+    "changed": true
+  },
+  "Hironaka/Manifold/StructureSheaf.lean": {
+    "sha256": "7ebc168eda46c8ecd8e4e31ba6f51f7c5689c914c58b15b945635cabee63f0bb",
+    "changed": false
+  },
+  "Hironaka/Manifold/StructureSheaf/Defs.lean": {
+    "sha256": "8552d4202c0731953407c24f5fffac91d5c3f2c892e32c6fac539acc57fa8d48",
+    "changed": true
+  },
+  "Hironaka/Manifold/Submanifold.lean": {
+    "sha256": "c799c20fb205e6c09d2dbb9c93958f6714dd25fc30d9eeeecb9430f76bbfac0b",
+    "changed": true
+  },
+  "Hironaka/Manifold/Submanifold/Charts.lean": {
+    "sha256": "33439badbef2138e31e53cee5d59daafe05070c2d28991d65459f68cceb7e59c",
+    "changed": true
+  },
+  "Hironaka/Manifold/Submanifold/Clopen.lean": {
+    "sha256": "0cbaadb3c15c6f255be4c7d7702e1abf1b49fc8a8129e54959db9b413792f214",
+    "changed": false
+  },
+  "Hironaka/Manifold/Submanifold/CodimUnique.lean": {
+    "sha256": "8ca861f00b6fc020c2db55b77b89198acdbeffe4ef05d524c2d961f0931fe50f",
+    "changed": true
+  },
+  "Hironaka/Manifold/Submanifold/Components.lean": {
+    "sha256": "35dab15518f831a5180403e30ef52968b392f4955b7eeccdba830a238ed7cc9d",
+    "changed": true
+  },
+  "Hironaka/Manifold/Submanifold/Defs.lean": {
+    "sha256": "b7d74cb3fbf1603300c3955f01d6f0f0074b75fad17d8fc4d436b4a4a8538ca6",
+    "changed": false
+  },
+  "Hironaka/Manifold/Submanifold/DisjointUnion.lean": {
+    "sha256": "e7ac00f7d3f71a726eb22f071515d2398ce513cb2a19439e862b96be3ba37810",
+    "changed": false
+  },
+  "Hironaka/Manifold/Submanifold/Generators.lean": {
+    "sha256": "6a46836eb2f5ad849f2dfc05c596fae09c63816647da086764412b247cf608ca",
+    "changed": false
+  },
+  "Hironaka/Manifold/Submanifold/Ideal.lean": {
+    "sha256": "0c78c3dee20118d6cd28924ae59283c32aee94281b67b1fb14a2e4f701d5af99",
+    "changed": false
+  },
+  "Hironaka/Manifold/Submanifold/Manifold.lean": {
+    "sha256": "fa4630a4e15e0cf272e170e8d856c1749cbdee0580124bb3e6bea9919b0f5472",
+    "changed": false
+  },
+  "Hironaka/Manifold/Submanifold/Restrict.lean": {
+    "sha256": "8afa982ba5a790457ab3cc7495cd9dd344d295a61259acb976cd4bd1c9824a2d",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Balanced/Basic.lean": {
+    "sha256": "fadb2ab2d47cc0083f026c5a610834f604655b2534a94eb9973ceb57eecee6b2",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Balanced/GoingUpChain.lean": {
+    "sha256": "418ce40661a360e392e2aa52d4b2fea75377cb9b27fd51c08b5dd3b64d1fc642",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Balanced/Order.lean": {
+    "sha256": "f8b3ee186f56d1966d8abe289a48f6211f1656a89eb4ebea0ca9742a1399400c",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/BoundaryClearing/Data.lean": {
+    "sha256": "d1abeaae43907cd69b2b28dcdf98940dccaad0bf571696f7fffe3f78ffaa1f9c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/BoundaryClearing/Tuned.lean": {
+    "sha256": "d2f8243278d45c8c20d00f50b2afe463308607ad15095858a205f9605ea387e5",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/AppendLast.lean": {
+    "sha256": "3fe0ade6bd3b68564fd06b55aec464b112a1e37204af5d816251dcfe8a09ff1e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Componentwise.lean": {
+    "sha256": "fcda8990ed7e663bf0c45633343b0925958fb13a7a7f9bb15cfe58978c3d25fd",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/ComponentwiseBlowUp.lean": {
+    "sha256": "8c694cbea0e8468d11e1b4cb8df4990df51b1ebcd4ce1965e7b21b87e3adb357",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/ComponentwiseTransforms.lean": {
+    "sha256": "2caf1c42787afc612be649f94062b207b6878e48acb2633f65d226d7b5a1b9ed",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/ComponentwiseTransport.lean": {
+    "sha256": "a87fcd1d04ce7ff75cbc01dd2857ddc3bda1641fcea01f71f3c82d4e11430fb4",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Corollary89.lean": {
+    "sha256": "d981585b097a8e48c09588231a22c6ec99dd993d068d290f7cc7d494b2655a1e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/EraseEmptyEmbedding.lean": {
+    "sha256": "97a883e430b58e09d201abfb16cfddc6c4030dd0a35539cf8052963ab293c772",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/EraseEmptyInduced.lean": {
+    "sha256": "832bec3f09dcbd6620a324820e16680891bfbb7576d7885f520fac20ba4d17d2",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/GoingUp.lean": {
+    "sha256": "0488a7f5ea3ffa171b20e763683875417a98dc389bb750ad78f3cd3e0471ff2e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/MaximalContactClasses.lean": {
+    "sha256": "a66825b582c38e2ef5f3194c01339b54486fd8b7f2670bd6fc267a724e148439",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Prop37/Prop37Descent.lean": {
+    "sha256": "90398b009afa49bf66c04030fce77e5779890c5a3e23be7cf93d409e3c4b5a7b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Prop37/Prop37Local.lean": {
+    "sha256": "97bfe372d9ece49a3bf63599a1fe6e1a8788870121192b3dbd0aa7df0de666cf",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Prop37/Prop37Setting.lean": {
+    "sha256": "4357a7dddc7e05f6f004d5f082dc1cf1d878bbffc9c67eaeeae610ea96240ee8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/RefineFamily.lean": {
+    "sha256": "7676c9f3ffa86e03fbabacf9f0e39ab76ec2968914fe13e0a2f1a255823541bb",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/RefineIrreducible.lean": {
+    "sha256": "304de31d3f53f80be50d49640135e1d2243f2643d8911c8252b6c6b489b7ddf2",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Remark33Warning63.lean": {
+    "sha256": "27e1e04c548c40fe4357c8fced471fb3b5eaa2b9517fb89c6415190ee8eae11f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/SncGlobalSubfamily.lean": {
+    "sha256": "2b0e0643152b3af360d5531651f07c0f0561e9a512dbbae9a8db93c8351b4d4e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Theorem88BlowUp.lean": {
+    "sha256": "0f418d787912df610025ba08b2a21570a976e5b2f6b3f715217c1f1d945c5feb",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Theorem88Chart.lean": {
+    "sha256": "470d6d11f0ebdf8cf7fd328d9cebd3dad52c1902215aa4ea737619b5d8b05b12",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Theorem88Sequence.lean": {
+    "sha256": "a8d33b81cb30dea72a3e9b67cd4493516018d2376d7ad7727f25b313a9e83155",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Thm35/Disjoin.lean": {
+    "sha256": "29cee2aba08fb756f1aa011d00accba89087b4e031f80c742adadee20297aefa",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Thm35/Disjoin/Bookkeeping.lean": {
+    "sha256": "ece738f262a3c990d1f32c7cb5570eec4c4e1e669163f2e1cbce00e56b43bce1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Thm35/Disjoin/Center.lean": {
+    "sha256": "1cc4bd6e2ebc10e14daf546db557a702f639275de4f93bd83c7d71dc68bfeb0b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Thm35/Disjoin/Collapse.lean": {
+    "sha256": "dd7d975a0d072540a02af95a388373d5cd458f14483ed59d0b076730d30751bf",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Thm35/Disjoin/MeetLocus.lean": {
+    "sha256": "5c4aac46e9a11220762b67b9ff0ee433d8c813e5fd1ae4e17f1f5e89657454ba",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Thm35/Disjoin/Sequence.lean": {
+    "sha256": "8b755e45883767b677507d467e946d023f4b0c31811e8bd2004ad19a91a4d6c4",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Thm35/Disjoin/Step.lean": {
+    "sha256": "88ec6502e01c250eec8972cb888b64bc3aaa3ed2f3b656666cc2297037fa16e8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Thm35/Disjoin/Triple.lean": {
+    "sha256": "a89100a63130d3dbe071181d095841a131b8dc7c9e176c695272d0bf7a805a47",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/TotalTransformPositions.lean": {
+    "sha256": "911b19d3517a84d8b0fa11360e8c9f258862cb65ac18b64a3b54d8686d96c0d4",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Kol07/Tuning.lean": {
+    "sha256": "12dc7999a28228c51c0ac4ccc1c729a35fc0f8c33e6ad35855ef1860e3ccf383",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/Basic.lean": {
+    "sha256": "fb9f167c30ea9d0fe4337f20669ea171fb9ced1ac2a76ebb08a3edeba097dc97",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/FormalEquiv.lean": {
+    "sha256": "3e8c6f207df4ace8a6e0e664bed46d07aab5a87e6e7c7fa636a1eac2ac3457c0",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/FormalEquivBridge.lean": {
+    "sha256": "506d0872a6f1385a0513473027ea2378e24febfcf06af5becb385d164d26e6e5",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/GoingDown.lean": {
+    "sha256": "16dcdeebef80674642bef8566f6847a75d98470f3529bc8af753bcb6bb773739",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/GoingUpDown.lean": {
+    "sha256": "c4b639496fee6f142044d4943730ea5b7abdff768a441f0a280b64ed24644e76",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/Invariant.lean": {
+    "sha256": "874f49fa3b1707bcf7bc5f8a102131ab3c6ea493198a6767767c4a5dd9eb7d03",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/Restrict.lean": {
+    "sha256": "8d2058e3cd3cdef9bc5703505627d0c58fab2bd01b9a8f9312a604ca2ef4b800",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/Sequence.lean": {
+    "sha256": "24bd7a6af4a640e11116ce948cf17d46ccffd22657e3dacfd3ccd1f8b99b43db",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/MaximalContact/Transform.lean": {
+    "sha256": "0adbdf2b80c8a2671c24287a6490aadf5f01cbc2aad4cc3ac0c615f673eba631",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Geometric/ChainRunErase.lean": {
+    "sha256": "10c654f4cd04462ea22f0ba6b31e56acab026987d80809189a05ed64fb82d18d",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Measure.lean": {
+    "sha256": "6fbc5d5cc6fc4fda7dd808043dd5f5a45d4c35ea0ceb00c2fc60979a59933e48",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Restrict.lean": {
+    "sha256": "e492dd6b56bed045fa1427b1cbc5cc0ffc53077b66457a51dcfc980fd1dff2d6",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Restrict/Extend.lean": {
+    "sha256": "d37c46137f00fdf1ab7ef9d3c9705ce47bcbc743599cdd093af6b25afb64ae1c",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Restrict/Invariant.lean": {
+    "sha256": "dc492e458e026bc4d5f209164a38112be2cbfd16736e9afff9642fb78145111e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Restrict/Phase.lean": {
+    "sha256": "0c27855d28d9aff75b95f32c19284fa5244f98531ef5f272d51ec205d0cb66cc",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Restrict/Refine.lean": {
+    "sha256": "ca66dfa3a791f04f37e1dbff7bb993c54801e0fcfa602c384f2972f99f7ca775",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Restrict/RefinePhase.lean": {
+    "sha256": "e14a9fa2848da9451066a691aa55e3ec4781585d96cba660a97233d62bcf84a5",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Restrict/Rename.lean": {
+    "sha256": "28d30b2c026e50a13a5561484cd9f87dfab3cbf07ffaf5317080dd83f0d55b2a",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/State.lean": {
+    "sha256": "9944e1a817a812fdf936ac42acfcc409ab03a0fbb169e41e92d1fd2bf837f8d0",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/Monomial/Step3Phases.lean": {
+    "sha256": "b15eb1a9bb828bc7b6cae44c880b27bbd5feea2be667448764b82b6449b9a76d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/OrderReduction/Basic.lean": {
+    "sha256": "a8abf2e9b896548d5ac6515e0aa7d47d6d951de39c216b5a3a687db465812b61",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/OrderReduction/Functorial.lean": {
+    "sha256": "82329d5a7b34f93b2726508d0709ea87cca5b852d2c8b35048c4118cae4f6136",
+    "changed": true
+  },
+  "Hironaka/Resolution/Algebraic/OrderReduction/Step21BoundaryClearing.lean": {
+    "sha256": "48fd2cf1af91d7de76b63e607557de2cf2fe5a26abe57970bd0a856fd21d2c18",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/OrderReduction/Tuned.lean": {
+    "sha256": "bf34a8d39bec957fa408e5f19fde16169e6cdccc9cb454f9b0f2be99fd082bd9",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Snc/DictionaryBoundary.lean": {
+    "sha256": "cb1e107e7557b913cd0df5afc8d394353e8a85d0dbb81b4c404cb6d190384de4",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Snc/DictionaryComponents.lean": {
+    "sha256": "3f6b34a55a2cce37dd4f2f03b9cbfa62eef4e919face917625ee0871ab4bfd23",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Snc/SncOnTransport.lean": {
+    "sha256": "769747b848e9dc10f6ade5b22fed4c078f27e26bf3605e67457f879aaee8f88e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Tuning/Assemble.lean": {
+    "sha256": "affed587fb2a52de734261af655da63b5660be356244dc56f6aacabef784576c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Tuning/Corollary101.lean": {
+    "sha256": "6ebcbe5de622362ff2dce82baa0f8b19be4a44fdcc57d539c96184e440dfe4a3",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Tuning/Parameter.lean": {
+    "sha256": "0fc9561da8d65c539f7974111e381a9f74ea8feeef8c15276fe22f7598994c3c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Tuning/Pullback.lean": {
+    "sha256": "0267e92c0c81ab8a898c8a2aefffc6b3772d34b3d99d867c4f5fea8633264bd1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Tuning/Sequence.lean": {
+    "sha256": "92f0b468a0e354ab0a7434d3f3c17767e0e037708c47e93a8e19adb0661b15b9",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Tuning/Sheaf.lean": {
+    "sha256": "f7f908cde15b23666bfbb09ded886c3531f5831895b6ad2a2eace35302a8904f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Algebraic/Tuning/Transform.lean": {
+    "sha256": "117476bd84c528b2e2fa7f02a4551f233c0a9a0a81dd3cc26b8980d2a7c05400",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/BM97/LedgerBlowUp.lean": {
+    "sha256": "1275c3182b2e3eb5dc2ee7ba126ae957b2b354696c698d148e3df48ad8395f7b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/BMOanFamOfInput.lean": {
+    "sha256": "596b342950de0ab349e2bd81ff68694e86eaaa89c8452c32913e984d46e67b41",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/ChainClosedEmbeddingChain.lean": {
+    "sha256": "81aa690947aee1c3155f797892f36cc3f5469a3e5001fd776710e3680618f11b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/ChainClosedEmbeddingCover.lean": {
+    "sha256": "ea25d98456d299358b98b1414ad653fc3ae768e26f9882b3066d5186f6f92c83",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/ChainClosedEmbeddingDegenerate.lean": {
+    "sha256": "214edf6d8950cc0319b689a041ccbee3c23ccb834b5689a3141af6d77269344d",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Functor/ChainClosedEmbeddingZero.lean": {
+    "sha256": "2b5528f06641491bc885443a54972b7abf284d0658aeba008768f6a8a0f16729",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/EmbeddedDesingFam.lean": {
+    "sha256": "ffc70af170563e9497171c55c8dc8b3a95609469051a2e3b4b980ed21d8f0604",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/EndResultEmbedding.lean": {
+    "sha256": "947100fb1a5b8017add5542c1079bc80c308412866fdb4b5f555027278437e1f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/EndResultEmbeddingLemmas.lean": {
+    "sha256": "132f0e3e06a91e6e53e0613768dd76f9d1599a65b1aae24329714e00cc6e1532",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/EraseEmptyBoundary.lean": {
+    "sha256": "9515cd462a1834e38c252c0b87127e550f6401284c5c3d73a8114de6e0b20a8c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/EraseEmptyConcat.lean": {
+    "sha256": "ac1a642e5cb722cc8f1db2acf1ca46f2aedf524c28e71d4a7499ea4ad4759cb0",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/EraseEmptyLast.lean": {
+    "sha256": "66b06c6d5e8b540850425bc74ec26df3be0f00a200a9836d33a5de71f902e097",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/EraseEmptyOrder.lean": {
+    "sha256": "adc7448cf10aeffa69ee6b584c77bc60043846dcbf43d664790351c0d1aeb46a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/ExtensionOf.lean": {
+    "sha256": "330721ae2291d11410f3c2a693c47ecdf1246bf706f4f7e8d5d5ae8ab0af8c7e",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Functor/Family.lean": {
+    "sha256": "e3c4fe61b08c0f3f248d493cab9e7036775082c4d19d4ec1c7e2aecaf46f1c57",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Functor/FamilyClosedEmbedding.lean": {
+    "sha256": "a7a062d7300ec23f2d3687c08082cd09c1668d5650a490f60809ca2ffe4f9917",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/FamilyNil.lean": {
+    "sha256": "964f7af89af4e1a4f02346ac52f5532f7bca9ef22ebd84b7ff87fa53e59aaa6d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/FibreProductRestrict.lean": {
+    "sha256": "7ffa89c539095afdda7cb9d86ab8d2ff55f7df44c7e4032a3b03e11249106c7c",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Functor/LimitFamily.lean": {
+    "sha256": "bbdef71c03daa35d02c417a040a38849e445eaa6f65b0b35d4e3738e75f812ea",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/LimitGluing.lean": {
+    "sha256": "b0783aa7286607d10f7a6a7bcf18dfae745b07f9f7416ad492c4b77c50c20dc9",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Functor/LimitProperties.lean": {
+    "sha256": "ccc25455817309b9053ba04b15a26524b300fd4b29ebd381641db6585f065228",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/LocalIsoTools.lean": {
+    "sha256": "3022fe01cd65804e3cf0064e25cab5c8b20d1c08a01dbb20078db3937755880f",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Functor/ModifiedMarkedFam.lean": {
+    "sha256": "3af8e8471813f2c7284c82b34183b5bf84accf39fbe50f47832bb16e8e3968f0",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/PullbackLiftStages.lean": {
+    "sha256": "d95f2ef78be2d28f66885799556fdbd338f91b50bbd4844ae367bf2b57847842",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/PullbackSequence.lean": {
+    "sha256": "5374af1e7f20f16391ece951d98f86dd32d7635d501a29dd443487f09b9394dc",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/PullbackTransport.lean": {
+    "sha256": "b4bb018552f9480acd094a8ddb0c6673e6189f52386eaa505a3c77210638fdc8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/PullbackUpToEmpty.lean": {
+    "sha256": "2059849abfb8b77442d43720613795c7746910a1f6ff9be6a2219b42f033a88b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Functor/ShrunkEmbeddingCover.lean": {
+    "sha256": "da0fc5dab38918b7b91e9d568a4afbddede1c9839d8084fbfd36d2163d5d1f3f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/BoundaryDrop.lean": {
+    "sha256": "94ede83f925292250792085578bc4ab4a17d3624f10765ce1754398d3202657a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/Corollary85.lean": {
+    "sha256": "124887195e756079de401eadda7d3c7810498edcbcbe8f4ec8ebd9c6d31d5760",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/Corollary89.lean": {
+    "sha256": "a2ae358977ce87bedae396d6629c694f01e7f5b3044d4a794f61538ee78d490c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/MaxOrder.lean": {
+    "sha256": "6c239270cd16a1246dd89f2d14499251edddd9991e04049f1fb292cd82aee342",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/Naturality.lean": {
+    "sha256": "4b27cde91d15ec7c387e24272a73239bef6f3bc6c5943a98864438c28bf2e77f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/NormalCrossingsTransport.lean": {
+    "sha256": "7391967bae53e3bcdf96472adfea1e4d4e1ba471054cacd3f26dcb08e62444da",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/PushforwardTransform.lean": {
+    "sha256": "2a8dfe95cc63ac4b186add13ecb934ae3d4e40213032fc91ae74640f7d0efc6b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/SncLift.lean": {
+    "sha256": "9914daad77cfed7f494b5c5b4e49487f7cc58ebf32cf058674a7091ce9d79837",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/StageIso.lean": {
+    "sha256": "7e9c21e37449ca56cfcd1662b0ddcb33a275962b3d675d3a92c30eb604eb1a94",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/Theorem84.lean": {
+    "sha256": "17e222e7659b5a9f9964f5c933996bfc2fc3bf1c4f31711828262d193680df7d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/GoingUp/Tools.lean": {
+    "sha256": "3cb4a8920b5b75860fef5fc9e24194830688d5c414930a291cedaaea9bac0684",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/AmbientTransport.lean": {
+    "sha256": "f1075bc6767a6e1c58ebe57aba19d31d2145b992a5df6d70ed5a5600cd06f897",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/ClosedSubspaceHom.lean": {
+    "sha256": "4d5281976fe36155afada7c2fdefc037ba1cbf327e68857b1c4b37474f028162",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/DimensionCast.lean": {
+    "sha256": "8953945a88bfdab777ccf6925b93ce70a770d57260779ab66645492b6fc1e898",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/ExceptionalTransitionRestrict.lean": {
+    "sha256": "d27bf5b05a11cf933897cb32984beef9967e3b0251c4e0386d8a3741fe3fb927",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/LocalResolutionPad.lean": {
+    "sha256": "c853c1709659689127c51cbcca2a9db158fe587b9cb5598a277849fc42e3d82f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/LocalResolutionRestrict.lean": {
+    "sha256": "f4d1ce2805fc678c93451828bcfbfda7e7150b62b0c4260169cea4a4fbc0a749",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/LocalResolutionShear.lean": {
+    "sha256": "fecc9eba71bf83979c55fed34d04c1b4a3a0537f77068b245dc4839a8d17f07e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/OpenEmbeddingLift.lean": {
+    "sha256": "d7070cadd0ee764647d03b123a6753d086b06601de462a2d6188547ee7374ce8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PadIdeal.lean": {
+    "sha256": "bc49429a2d665b1852fbbfa1cc5b657116e49643400d6a1db625f8040514df4c",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PadSliceDiffeomorph.lean": {
+    "sha256": "122652ea17b8640db36b111b738a92d0c4ad7797e2f7eb834ff3340d2aa829d3",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PieceEmbedding.lean": {
+    "sha256": "2157a87bcc718a1025c05d87919aeace13987dc875393886958aadba7f92a3f7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PieceIndependence.lean": {
+    "sha256": "f119d5d44d6a9d52036c3bc2d886967412434bbe8acd049ded73d5e4b6a2b00c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PieceLemma39.lean": {
+    "sha256": "a9e129af04738cdfb4bd6dcfe50cedbafe155bb52f347ec5d7570e4369506b8d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PieceLemma39Hom.lean": {
+    "sha256": "d5d9d3d63547b50014702c58d0698426cf29390c2ddee4a4b94a7ccb30b6dcce",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PieceLemma39Model.lean": {
+    "sha256": "b4f4b5533daa14d0c98a1b357a697a6f86f0f96ae6be3d9add6f1aed7b9241c3",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PieceLemma39Shear.lean": {
+    "sha256": "240a645186b079443b4712b0eaf1e910c57002104338d3484ddb2dee8523296c",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PieceResolution.lean": {
+    "sha256": "94b60d046f0c8a0a7f2297e57ba06909d9c5fedfee9c06e0f3ee0af3517f6042",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/PushforwardBoundaryTrace.lean": {
+    "sha256": "85802f703e36252562f8b40669c99b459d229c3d87360e4c28de270956a3e072",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Kol07Thm45/StrictSubspacePushforward.lean": {
+    "sha256": "7440e47ca4c825a235fde40ee9599d0134ac616779bf29915bbe92cb35b59193",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/LocalIsoEquiv.lean": {
+    "sha256": "b341a97b9441fe8b0576cf732c33b5ab0fd907160826aa6184b8347729f78bbe",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/LogDerivSequence.lean": {
+    "sha256": "26aec1be602efc344283d6d4f3b5ba90d91429e47ad5361babf69103a3d0db8a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/AgreeOnSubspaceLemmas.lean": {
+    "sha256": "a6e10e23e102123b522cfdb51c2e4f4c9270ea009d87b2495417a78d344bea50",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/BlowUpChartTransition.lean": {
+    "sha256": "df87876b67faca1dfa69cbf934c08a2f8a522b7cfd94d7a3181ccb45618aaed5",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/CommonCharts.lean": {
+    "sha256": "4a22c48d501ea3e9a8195795ad0df4ab821db6db0dc99f51ba2f89396b08995e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/CoordCriterion.lean": {
+    "sha256": "df171f1082a02774ca6d184f2525d294f0de54773b6cf30a4d320ad44a728d77",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/Covering.lean": {
+    "sha256": "d91fd4fe88332d966fb18dd654324dee4a0a4942658fe5fc307c0f2a8a09d4c1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/MarkedOneLemmas.lean": {
+    "sha256": "f48823bf0be35fb589b1d09aa4e7c458b299ee49075608a0742334d1042375f1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/OneStepDescent.lean": {
+    "sha256": "2b58e6498c70eadf0c65b8decaab1c5ca684a20e7c1f6566af92dfd1202079ed",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/OneStepDescentLemmas.lean": {
+    "sha256": "d39e155d351246d8f29db0ddc8c36d15e32a81f839a24bcabc8cd27643c61c80",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/Propagation.lean": {
+    "sha256": "6d81fff2e19fab60a9f68b46e49f5817b6cfbbd63c82635ab6813216575b00ef",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/PropagationLemmas.lean": {
+    "sha256": "b7b452bfcc3245f5ed984d2083ad070e1fb1f577438fd8a99086d49a4b9c4565",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/StalkEquiv.lean": {
+    "sha256": "12ba738fb436a61975c609e95e8d30b6c5001816f75362191ec3fcf4d99f0338",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/SwapRealizes.lean": {
+    "sha256": "8b6792b9c9b04a4cdd210266f5f37da807f41034703d93f125d7d0373ff7c014",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/TaylorTransport.lean": {
+    "sha256": "83fc7723cb56f4fada48d75153833e1b4ceb666ad304474b78b0030cec5f3629",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/Theorem97Induction.lean": {
+    "sha256": "04db7f5cb70565e5c82701c79b4a682a60b5f869568dff78002ea021006b0d4b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContact/Theorem97Star.lean": {
+    "sha256": "6abade1a0f30398c9394e60036b6775731f838aeacff42cac72857621488424a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContactLemmas.lean": {
+    "sha256": "099df91b8746538c484eaf68fda1cc88afcaafeefb07f1b56f07b3825a62738a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/MaximalContactTheorem.lean": {
+    "sha256": "5b90c58321a145f0ae51901dccdaaec21583f0acf92c6ca0a0fed0048d57838a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/Family.lean": {
+    "sha256": "66634e277d48fa0e6bfcc4c60a18e9c26e3ae8ebb0baa1c9e11276823b55ca62",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/IdealSheaf.lean": {
+    "sha256": "c6885da29c04d1c67fc731868ebbdc3cc1f730cac1500edfd5ceec08999cd118",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/Manifold.lean": {
+    "sha256": "2eca60f414eedff7bf95689ea439bacf28e37bd68f026643b0e8aceae998aa3e",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/Principalization.lean": {
+    "sha256": "f6a3c41eab0d3e04b05c5d091fcec0452f2e6c692e1d10f57804256d931cae34",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/Pushforward.lean": {
+    "sha256": "06151acb5963b9d188018e2bfd1407f4728d06d2c93267b4d6a54764b89528b8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/SncFamily.lean": {
+    "sha256": "6043cc876973b83231b8c012b4cbd8e9c788e85226f280cdce0b6040d758eb02",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/Square.lean": {
+    "sha256": "b1b291ae162cea57ef8c3d7b5a5b4fbc80cdd7f20d1720787ccc2826807582b2",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/SquareChart.lean": {
+    "sha256": "bd3a703c2e707479c95d083b0478d256a39c8e8a801e864c8da02d4245496e0a",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/Succession.lean": {
+    "sha256": "b40a924d6dadf89774cd06c68e0b3ae2657775f77b0df43270974cc1b880d9dd",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/ModelTransport/SuccessionExtension.lean": {
+    "sha256": "1903597a6f52fa14bfe581a59c7537ea98ddc4760ec24f1fc27997611b6a428d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BD.lean": {
+    "sha256": "4e2e940975e02720f482da81fdf58100ac424413d026a11ebe0a823eecfe3525",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDBridge.lean": {
+    "sha256": "df5cae7c65b79d96406ded186f756140b315182852b661440d385d5f3d850458",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDCor85.lean": {
+    "sha256": "210d3a48096973f16911784ad89ce417f3d1f871e10b6420c0a859c14feb5dae",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDCore.lean": {
+    "sha256": "7e3982975c2e8863477fbad58ce380900435ac771ca30b7d9352ba378d5d7dd7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDCosupp.lean": {
+    "sha256": "7cb31caf093012e26327833230437f7abfbce3f1b2eaece5d74624529bc30086",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDErase.lean": {
+    "sha256": "47be9c206af712ad75e054a1dfb548f89d83aee31dda011e7df7c9069d502d86",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDFam.lean": {
+    "sha256": "24183d3c8a212d4147b2a035558937119243cb37b69329026c9f8485752fe9aa",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDFamClauses.lean": {
+    "sha256": "e6d7739e63a6665ccc148468772dd234dd7481b61eb048401238c616272d87dc",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDFamComm.lean": {
+    "sha256": "c7eabaea553f3a1619dd1bc10c25c6c92b082afe245135cfdadc7f7f6cdef6a7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDFamCompat.lean": {
+    "sha256": "b9a0993aa2823bc3bbc7243786769b902345f138a2473bf6861581132982bf90",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDFamIndiff.lean": {
+    "sha256": "47372c41d1cfd29762d56e1a2a7c0a5616d1b6c5b69f89b22c79f53bee635c26",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDFamOrder.lean": {
+    "sha256": "093780b1a4b114e6348cc2310f5b48d2541f41dcb19450d5f05806c336c5a5ce",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDFamPullback.lean": {
+    "sha256": "c6b2f57bf01c3c3ad2f46c411cde844fc1684919a1342ef08dc34794e54a0eb8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDFamTransport.lean": {
+    "sha256": "ec93615ac487eb9f174872cf7f62feffb2f1b6568066acf704dbb63bd19c3708",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDIndiff.lean": {
+    "sha256": "765fe0051c6233038daba3a698b1cf7ffaf84a8836bbd15f76ae5125724060dd",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDLemmas.lean": {
+    "sha256": "56d496141d87d82c4e4d26c451eb494114a5f70c76b1e942ca946658a79c71fc",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDLift.lean": {
+    "sha256": "c8ba372af9ec8db506efc1b86a50ee312f9fafba880da6fb0a387267a70bec8f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BDOf.lean": {
+    "sha256": "65f78b1cc2e5611adea1deb27e0ef0c390aa15a90d319e8b9b0f39b84da79569",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/ColonLocalPrincipal.lean": {
+    "sha256": "a3ea34b163ff37edfa0d2490cced68c3fbf4c1e597b96239a7c0ca898d5914ce",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/LocallyFiniteProduct.lean": {
+    "sha256": "885052a372fa198e52fb6209d934f99055312946f297faa97d90bbf935c0087d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/MonomialPart.lean": {
+    "sha256": "38569de099a0512dbdeeb9fafd6c8ade4ed451cffc101bf1bbddb3dc87dc51d3",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/NonmonomialPart.lean": {
+    "sha256": "2455e71c784daf7bf2f2bebf1d9373ece801561d2f57ea203025b6ca7f921024",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/NonmonomialTriple.lean": {
+    "sha256": "d518b37af2bf04bd86d119c9680276c34c475346c9bee2e35d7c08331d89ba99",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Round.lean": {
+    "sha256": "a2fc650dabf59e71abf9adb989152a08273e6916af8fea091fb062cdb4cf2e3a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Split.lean": {
+    "sha256": "3090f1ed97d37bebc4dbc43d2ba0a1f22bc0b2c2057d6eaa0bc27b167816da43",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/SplitOrder.lean": {
+    "sha256": "0b9a9e2e2c89715e00db0b02fbb4896c174575df4289860d2ad2c1b67a6280fd",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1BlowUp.lean": {
+    "sha256": "c4157cfd74627cb44cff9a3b0cb735589a5f2a13a32a05b1d9db4bc58feeed82",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1Comap.lean": {
+    "sha256": "d61e579c092f6a80a4f2ebe5bcc3d5c1933da688f517a1a16ecaaa22d620c68d",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1ExistsComap.lean": {
+    "sha256": "cbe7e1f6d7947e264cf074333d88da69b128c1fdf8e9289f1e999c6a79bc8c28",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1IdealDecomp.lean": {
+    "sha256": "072cc6deadb393f3d6f1eed8cbfd0ea287765daed19f3197cd1a2c17c4a59d3d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1Measure.lean": {
+    "sha256": "92f78d921ca1de7c4aa878ed14d0a564cf1f9fc7e1dbb70c9152661355ddae4b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1MeasureOrder.lean": {
+    "sha256": "2b25cd6063b5a11b08dc6f5aeca1be08490be4d26f519848e42cd116fc7396d6",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1PerBlowUp.lean": {
+    "sha256": "456f37f3479fc1d8ee90d74bc00fd0e4a5a82966d38492bf269f6cf7e319d7dc",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1Purity.lean": {
+    "sha256": "99fba18012996b2b8a5ef0b2e2095afb9aedf47b4eb197b4caa200540d0b3a53",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1RoundOrder.lean": {
+    "sha256": "16ed780b64242dd798fcb473d38ee00c38c5e5fe7d11422966ed1c1860843400",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step1Transform.lean": {
+    "sha256": "863b7d519e7319e9f92cdaa225cb5b7cb75e22419fef632ee906d4e07a27b6e9",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/BlowUpPieces.lean": {
+    "sha256": "848d5fbb69a2483f7ea17c9623c36ef1478b6b92afeb8a765c6e90fdfaba41db",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Center.lean": {
+    "sha256": "5b8b31c672147231702d8253df02141ad073c30ebec408e03e3019b133784180",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Chart.lean": {
+    "sha256": "b8e4003b954520b40f3e1ee32bb8c25242b637b058c4af2a86fadd6c6ebfd62a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Functor.lean": {
+    "sha256": "d1a51c010dfeb5831c07b8a5722c245b104327cf2b6ba782c012d559a498bfe4",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Ideal.lean": {
+    "sha256": "fb5eb79fe6ebd34c6428be6a9e70a596df20b0ace0c8e402a5aa857234728f6c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Input.lean": {
+    "sha256": "c00013102bba8285f762f22d0d90ef5f20945abf0c2e0cb791dbeff34dbb1b13",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/InputMonomial.lean": {
+    "sha256": "e9c95a661830f771cd530ff3328470559599a2c4adf7263207fbadd94e47a391",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Kernel.lean": {
+    "sha256": "fa0d27ac6240662a0d0365dd97b9cb17cdc1ddc6054ec2ff6aed1c8590d5b0e7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Naturality.lean": {
+    "sha256": "848aa7db3e4adaf9f50b3ced8541f810e20e7c4c69ca606e9a1ca3d415289c57",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Pieces.lean": {
+    "sha256": "fe4fd385b103a0cd267fed1177422db6908d70b76413e1314d31cb84f452f8db",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Realize.lean": {
+    "sha256": "b111606c50701071a124ffdf5af36d883d8b6be0bda246d4da349024606f8fec",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/RealizePullback.lean": {
+    "sha256": "a84f32d4b007fdb12656f541e5a257f861d459a4e86d241b73ef0126301158b6",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/RealizesBlowUp.lean": {
+    "sha256": "746a6a099191376da6b8da3b5fdd6cbc0f3669d257429daf2ca87adc9805106c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/RefineStep.lean": {
+    "sha256": "2ca39227def2b707efcd5a15fe0ba20aa1794fc9dcc11ab022c18fef71cd17b0",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/RefinesAlong.lean": {
+    "sha256": "3b100bf28f34fcfe151f40a09f163431c307581e04db4166e0f96a3c0a142296",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Transform.lean": {
+    "sha256": "d6e0678084c6ccb18b6c9e61884d91ea0b665e5eb5208a3ea1b5abb81978342b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/TransformStalk.lean": {
+    "sha256": "aee9b529ae71a6a794713056998a6f073777c6e28eb5bb16f385b5b6e2adca6f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/Step3Monomial/Value.lean": {
+    "sha256": "f256ea0d9d96311b63ef66b957a0e19c57e3b6400aef265f7eb5ae4aae344bb3",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BMO/SupPow.lean": {
+    "sha256": "7b1a2f9e1bf640bdaeb1d0ff4f0dc8cd5fac756140cca0f23f413061b081b3f7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BOanFamOfInput.lean": {
+    "sha256": "8f8c288c2d80dfb04f00d98ac47926c6102f1e1437f1fce0f8af4679080cf62d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BaseCases.lean": {
+    "sha256": "f6f914ed7f866634200bf832bc78eebb8ec8e7bd12f1fa55bfb0802f3fb8cdc6",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Basic.lean": {
+    "sha256": "8bce908eb8bdbc22392987701a89dbfc977d456be760292e46cc2738e9e0f96a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/BoundaryEnlarge.lean": {
+    "sha256": "316dfa1bad4c636dbb7ec221ea1c3554fb86fd6f6825c510d10a6f45aa3eadee",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ChainIndep.lean": {
+    "sha256": "d1a149f3f23d017b3f387ad3f6dd9dc79eacd4de138a44a24d4cf7b5e3abe9e6",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ChainTransport.lean": {
+    "sha256": "404f2c49275f1d3bc1790c0d0bf71757c17ba5e544b5abc1396e850d2d33c770",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ChainTransportPrep.lean": {
+    "sha256": "2fcdb910103086b007034cb75b50f8e75e1b199b8a06cd05eef8c664d6250f95",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ClassPullback.lean": {
+    "sha256": "b9f05cfe65572db1892f4a83fb1781447d2f0d07ac89d09418ecd8964c5a0778",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ClosedEmbeddingFam.lean": {
+    "sha256": "d2a827153dbc1f41ed0de18ddd60aae228c2d751dca899f5679ef8cda2fabdd2",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ClosedEmbeddingPrep.lean": {
+    "sha256": "823618eb40fbe49ab19516220d9c49ff8f028fcb9bcc5a7826049ce6e1942ca4",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ColonOrder.lean": {
+    "sha256": "8519344779a3aec851c6528e4d5cbfe53dc34ac30eb3c4d710fa90e8aa80536c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Concat.lean": {
+    "sha256": "9a51144f3972464ee9042873bd4f675a7a4af38929ee2f0df468e452d823f941",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ConcatPullback.lean": {
+    "sha256": "fe37693812a8cb12503a7ccad32e2454c845fce0567fe8536e9c8dce52552b9d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/FamilyChain.lean": {
+    "sha256": "d9c3e5c175f3e41e57350343600eb0ec63f5f836222d33ae2d6309fce403b76e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/FamilyData.lean": {
+    "sha256": "8930a8179e5af535d7aa0c07c833449d4d68e28c0b200e58b855c56c7be23c96",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/FamilyIndependence.lean": {
+    "sha256": "c1eaa0bd17946e6ac48237943e7b5be63b5e65772145fd385edd896b8ad5495c",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/FamilyOrder.lean": {
+    "sha256": "8f5abfcd685e9bed8189146870d97e4eb83501032b62b307ad0db8fd5fe889f7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Finiteness.lean": {
+    "sha256": "14632b86faea1a401c2790a2a95e820a9761838aba234bcd2c75cd5af4097a1c",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/FirstStep.lean": {
+    "sha256": "6c272d610b716425fe3b7abe7df3ef2512cd2e9938bede6e77b3de72637e047f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Functoriality.lean": {
+    "sha256": "86e2a5e6c997615f22bc0568f53811d70a1e55b58ce350e28a43c83d9387ac69",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/GlobalizeCover.lean": {
+    "sha256": "3b86a1a02a286c47ced0f55ffb4471eda8931f60f2c0125ef10dd9cdb9bb9a52",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/GlobalizeFam.lean": {
+    "sha256": "f722f46127537a88b134a93152c8661c9a94101a0766b8d8154d58eddb927c26",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/GlobalizeFamClauses.lean": {
+    "sha256": "aecb2294a25ef85847ba178f75bf766628b16186daacf6561d4ac242e60986fc",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/GlobalizeFamCover.lean": {
+    "sha256": "2006e0bcebbf6ab1c131d56391f2cd7cf4c330b97c6c2646007fd951f190c04f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/GlobalizeFamDescent.lean": {
+    "sha256": "435c18ec989ffa68152ce04b19d633a7a9920e140306376fe99270b8dbc1452c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/HFamData.lean": {
+    "sha256": "319bf3fa76d8bbbc8ac4fda2348cc192ef5d0300071a735659cd5ab07446f3ea",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Induced.lean": {
+    "sha256": "4c211e9cf8420e93fe25903c7ef6e02f0a15032481400e0114db4e0c07803cfb",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/InducedValue.lean": {
+    "sha256": "fd9552e6fefa408b02dafb36158ddd74a2f839c322a703a79d3df4919a3c073f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/LiftUnique.lean": {
+    "sha256": "2e217790df812ce6c9453574dde071bc98a561a020e7b5b74df064917228ffcf",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/LocalFunctorComm.lean": {
+    "sha256": "33c36413f4d0775e2070558c63390e1d4c89f46d6902d49b6bf786bcb58d6130",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/LocalFunctorFam.lean": {
+    "sha256": "29746cb23ba817c68fdf7d6ba2c97401eed0ad5a631b28bd995ec31c9344fb1f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/LocalMaximalContact.lean": {
+    "sha256": "36d2527a515fce6ce3c29c953258db4a45991bae9f6c7cd9f0185ceb62c714a3",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/MarkedData.lean": {
+    "sha256": "2d0c66b7a27327afae00fa88ea26c6d9215580ed0e6cb9fe69f474ed5ba75112",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/BmoSeqOn.lean": {
+    "sha256": "bf6e70deb6a7027a670184db1667e24e220a698cc335c74669b7b69d9a2f21ae",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/BmoSeqOnNaturality.lean": {
+    "sha256": "58c9f1fcd50a209e3f3d518cd2c3edb17cf588219890290c38681987f0d9a08d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/BmoSeqOnOne.lean": {
+    "sha256": "4a26f0643b51dada42d19fb14a1b177f5d177d6edad1a8cec541ab923b07f357",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClauseBridge.lean": {
+    "sha256": "5d913cc0f0f7976b87ebccba427493ac1bb108b85495ca0a29e36f6015308cef",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClauseClosedEmbedding.lean": {
+    "sha256": "23acc02513bda4354753c70f477c4679c95a23189bbc809d837699eab9950ec7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClauseCompose.lean": {
+    "sha256": "72f55aa084049ca0234c11a5f2600a87eab838e3ce1d9806cfba0dddb9aa7eca",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClauseModFunctor.lean": {
+    "sha256": "0a25a45878236cd774a3ffd577efe7f855aa1317f80ba6ebf3b656b2e1c9877c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClausePhaseA.lean": {
+    "sha256": "85bb15cce4c28957d64858671675a78b938c249a0fc96fc5e9c1814e91b69c18",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClausePhaseB.lean": {
+    "sha256": "911ff1011f67e68138fd09a992c95bb2985eb747fe455b9ef7784ce5308dad51",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClausePhaseBCore.lean": {
+    "sha256": "14500331101e8ead8569ed695a1e4c1babc9ab60471ea5008d21c2bad82e2dfb",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClausePhaseC.lean": {
+    "sha256": "a2c10ad4df1c1f527100196b026ea0522fb9f382db8686b7b5f88c5111ab141a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClausePushforward.lean": {
+    "sha256": "9891409aa9c082ae444d23fcff0784f86723c449cfd0d88cd8df77c8acd25a4e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClauseStep21.lean": {
+    "sha256": "e3f0f8199c73a3b71a14562b57fbed967f14920af5ff86d1812b9a075e589874",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ClauseTools.lean": {
+    "sha256": "52969f1a6f95abd2303538ea096808d2405438f6294f01e91fbe2f4b58c3e4cd",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ColonPrincipal.lean": {
+    "sha256": "52e30699f08de663d3c88010ceb937a92cdf274475aa5540fc9472b1574799f5",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ComposeInduced.lean": {
+    "sha256": "bb40b426bebb93aed00ae91e86f449547c0726b318f4de76e9cd34559f8e1824",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ComposeInducedFunctor.lean": {
+    "sha256": "f6f82f982753547161c31604eb4ea5d65b58d6037e49595447bc63b8ae4866b5",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/InducedConcat.lean": {
+    "sha256": "8f0b714b1b82dc50795b38ce2fe0934d1cac0b59c769c9f69d5bcae7b863e392",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/InducedValueFunctor.lean": {
+    "sha256": "44a93afdbdbaba1988061fb02a52a73ec92d4566ad3e2ef8b87a2d40d367db12",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/ModifiedFam.lean": {
+    "sha256": "53c846ea4fbe2b0003135412ba3bb43dece750ae600f02a47149ee4fc7294627",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/MonomialStep3Fam.lean": {
+    "sha256": "3e72272cd0567fd6a25cffa26c9ce91e219441c7ecfac416b099d3143cf44cc7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/NonmonomialComapInhabit.lean": {
+    "sha256": "4c1e2a572a93a88836292e8294148b8d19d98ef99ff8afc50e1e442dd6494ee4",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/NonmonomialFunctor.lean": {
+    "sha256": "f2558025e2370d2b4116b8d1af482c9d93a20ee7ad5e9c61be38eb517dc97d36",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/NonmonomialIndiff.lean": {
+    "sha256": "bdc4338ea7fe7fde0f196e5b490c953e1e962936f653ba52397c6e774405478c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/NonmonomialTransformMod.lean": {
+    "sha256": "93e324e250b28bf7d2c4d30a1cadefc2372f1dc1d5516ebbc22c5171165c89d0",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step23Naturality.lean": {
+    "sha256": "fc401807c3542e6c02be0ffa5cc184bf304d5668ca7b397dbdfc5a7467bd7861",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2Chain.lean": {
+    "sha256": "5564d317df11c2b3cadee3f9ee9007baf75aa1c4e50b55bbe14c662cd3f43b2a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2Sep.lean": {
+    "sha256": "3419d9d3cb407cef2ef4ad0ca2e312b08da119a2102f0486a9a31ab9804e1e33",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bCenter.lean": {
+    "sha256": "56fc1db8e6ad46d195633ce876a284b89c22d8b21ef640f5dc717ef533710c12",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bCommute.lean": {
+    "sha256": "9f2339a012bfcef1ac61917536ff16fcc72ffebd3bf21cbf7d5df6b4927ae468",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bEmpty.lean": {
+    "sha256": "1eb980fb8e4380470fc4323ed188574eac18152281e91706d09b7aaa7380aaf9",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bExponent.lean": {
+    "sha256": "5e5074d22026121185c95788406170ffa2360e18ee9fcb6eecb5cdf486ee278c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bFamily.lean": {
+    "sha256": "4de4b74cf21954423a99704f6fc6a352ae6b5924cd1c3d719393c5caa3fb3c0f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bFunctor.lean": {
+    "sha256": "ffbd3062c49e34f99a18b7726007fdacc6043e993251b6883236e14074244c2e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bLocal.lean": {
+    "sha256": "6ae9ffaa8069cb88bcdc8d1b279ccd494cf833dd61cb3344e52366a83c294d05",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bMeasure.lean": {
+    "sha256": "98a8cece6a4ad3d90330589d0481636ab268a37e188f123bb6ffe1f845c74017",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bPhase.lean": {
+    "sha256": "456b233f388b19142382e96c6e90eb8af1c76dec76f77b9a562d06adebcf9e68",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bPullback.lean": {
+    "sha256": "e97ad793b40e188bff0cd8815dca8ac45149466f7403b3f7fc6f32c4052663f9",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bStep.lean": {
+    "sha256": "a6cd3d2f18f3038ebe72363eafa94d371ab7a41acab69191c3e51b02a3313758",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step2bTools.lean": {
+    "sha256": "76ecb4911b991a35d8e79235b58e498685549d29ec0b79fafd12dfb00cc35de5",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/Step3Link.lean": {
+    "sha256": "9d8ab2650795867ef0df85927d3a3622c6219a4183256c062503df4e7e660b50",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepAAlign.lean": {
+    "sha256": "7db8ea3114efc2c65d42ba0bdf5f96b43786a6821ba82a0e8ec5a713d95fe44e",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepAChain.lean": {
+    "sha256": "9e9c6ca2a009deda90f71e03dad858c6657d068574d8aeff5f62fafa7617a3c2",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepAComm.lean": {
+    "sha256": "718f9f653a8f2a4c39eda371bbefd81485fde01331d6d9e2fc0c7b563b7fa030",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepACompat.lean": {
+    "sha256": "366f3f98d82e64f8a20f6ca6fd5255a58584a53754dac8b58732f297879dacfb",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepAFamily.lean": {
+    "sha256": "940827fb9bc0121f7e675df55929d66c5a633a76cf07011ea5a5c0312ffcc6ec",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepAIndep.lean": {
+    "sha256": "0cfd9c77959d30668446eefe3ecb00bd2d54957d3b3dd5e06b2cd2d2931faae1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepAIndiff.lean": {
+    "sha256": "239e3909c061cbaa101aff805b7df9a5cf26a0f9fa98973b9396207e5c1434d3",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepALink.lean": {
+    "sha256": "c1415c53ac096280bd435e931600ad0af1d74d50cba2025e5b8ec1716d766bc1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepARound.lean": {
+    "sha256": "795a0ae5fe3e31f7328d9e207925d80e6f8bdbd342d9ef3843e1254172a236f9",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepATransport.lean": {
+    "sha256": "a12450fd74f02a4b53fef190ff74c57ef19a89fff3d2a03edc4c0e39872d9f9c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepBComm.lean": {
+    "sha256": "047a569a9921da4c96b5d3b2037030f42758d793781767434273a1f630378b22",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepBCore.lean": {
+    "sha256": "31caac6a93f32f56ac771f2359cb9fb45fdfe0d99adeb6fdc521cc20883513e3",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepBData.lean": {
+    "sha256": "452c5b9421d26694415f1dd2466df241c8acde3c53dc342bd240122191d31c66",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepBGlobal.lean": {
+    "sha256": "9fe3f091923bf5a88bd3532570dbb5633b7ab47cae4cd03912d42ad1859784c9",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepBIndiff.lean": {
+    "sha256": "bd584de916cc9190e9a5912ee1ffbe0db249f3e38f01677995c4efd510c45086",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepBLocal.lean": {
+    "sha256": "8d8eda644465fa79982e16b5f6bbac4ec94075f085ba9d8490679d471d519aae",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepBOrder.lean": {
+    "sha256": "cece56aa003210c6c3844e5b9d6cf392d18e4ec0a2848595adce5c6ac30afeca",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepBRestrict.lean": {
+    "sha256": "4e0019d4b6f13299610e46d513922560b5c94353c3174e428f02829355e2525e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StepCExit.lean": {
+    "sha256": "105243a031be184df972a6c6a2becd2014093e832ab23415032b9ef498b13f24",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StopPersistence.lean": {
+    "sha256": "7c96fe1b1b44f1efc6fae3e31b4c13c1a038331a3d9864e1d9e8f54ec1c1a01c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Modified/StopRestrict.lean": {
+    "sha256": "d8c40c55ca93f337f6bbce4dbf32fd9fecd8e754d639d5bb8fa9f44852f51fb3",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/SigmaContact.lean": {
+    "sha256": "7a8cf4bdb6ec7ae15fe5b4840c6cd341ffc6787df1ea9b1da282eaec89c0eff4",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Stage/AllNFam.lean": {
+    "sha256": "3dc07f2223e0fe62c3054f1bdb7d32b32b0b1ac92ad85300351a0ab12407fe07",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Stage/Concrete.lean": {
+    "sha256": "580cff43d33d34e033bc43aefbe85e64530888becd87df3b10bc4f6c366cedf7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Stage/Family.lean": {
+    "sha256": "c6fd8a5cb2b8b9961a0bf6ab9005e89c50e2ddfe8b107b03711c7e9d971e98e7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Stage/Generic.lean": {
+    "sha256": "6177d3479dabc1c4eeb595f893b7eccb95b1be64b935f1f88ed33fccd629897e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Stage/InstancesFam.lean": {
+    "sha256": "034090e85e31c08f983dfe3fe63d9f1641a133c0c7c78934ce864c398394b315",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Stage/InstancesFamTheorem107.lean": {
+    "sha256": "4535cedb67799b962c847a9d31d2ea7767793aa5e27700149ddea3d2f0a4253b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21Cosupp.lean": {
+    "sha256": "4c08ff74d8257d45b5d7bf59ca35d868e8b50c8ffcd04f4e3a59f7c5f799d12a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21Defs.lean": {
+    "sha256": "3636d842e2bc65f4239c7f3e001ace20c4056f48f783774b752c219ebf6bb00e",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21ErasePrep.lean": {
+    "sha256": "20b0ca3a2f95150f2cf0735fecec7ac9c64c3a7ce3dd49110ba79bdd35a542cb",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21Fam.lean": {
+    "sha256": "0b52fa6cfeeac52cffedc92e4e456778efafefbd0a3f8b8cf23651a07c175ab8",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21FamCosupp.lean": {
+    "sha256": "b2c3d67e83ed8f7e4abbc258aae05f43b361f41a17beaa6ef91635854fefb944",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21FamIndep.lean": {
+    "sha256": "c0581b266dfb5d61fbdbd656de8d8e1ba0d0209fcd838ea4902d7f813a5cb1ab",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21FamIndiff.lean": {
+    "sha256": "b5dba94ca7a53cd2f11102f2a6289b14485a21d5f816f98c07bfb4ca4c4fe03c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21Functoriality.lean": {
+    "sha256": "de8d23090823ed67d8d63635c3dcd0f91d18f88017fa7b0d73542752a0380d2b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step21Indiff.lean": {
+    "sha256": "affe001bbda89aa05b48831a60052ee10b1ba32aaad51ef0f4e1ec115730e70f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step22Defs.lean": {
+    "sha256": "31bba1679489487c2e1127cea1c177553d06881cbd9f012c677a7153f4d0faf3",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step22Fam.lean": {
+    "sha256": "b3716ad1409db02a8cc0835ba81571b762b8ef6be1cdf896465ae4837827bdba",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step22FamFull.lean": {
+    "sha256": "d6b5f52bf933629822c515bc95fb96e05edd2687b04839181be5a84109fd8c5c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step22FamFunctoriality.lean": {
+    "sha256": "944107b4e6f1fef0ada0f294f5a63c460b9499f14bd9e4f98ae1124c03c7ae8a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step22FamOrdLt.lean": {
+    "sha256": "7134ad88d1fd3d02c9528a4c8f771431e6c9c5fed120d8adc623ddf6d71e5771",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step22FamPersist.lean": {
+    "sha256": "95060a8e097f407048a787322434c21a40682b153a8caac961d247a2b4a3506c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step22Persist.lean": {
+    "sha256": "b8151211fa04cae1ada3ce2c63fb7026596f3b3651ed3504fd123fd8e83fa56d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step22Pullback.lean": {
+    "sha256": "ad0c19e8bba3f697c35243697639b85408c747eb73db109d91794b4decf2d66c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step2Along.lean": {
+    "sha256": "5af3442b8f6f64ff6e5140eefd56b23cff611ec23836a37339128f4810c88d8b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step2Assembly.lean": {
+    "sha256": "251dadd05fb783a9932d4db7821680c13257a53645176a3ba454939dcfea3770",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step2AssemblyComm.lean": {
+    "sha256": "455556d3a55e4dfb13e5576fbba901b1b996e749ee0c5bb99afcdd9153691829",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step2LinkPrep.lean": {
+    "sha256": "a399456e7955affdce27a04f65581b7727854155df051ccdfd073a76626c2c29",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Step2LinkTransport.lean": {
+    "sha256": "9b0a03a6daf351b9a7b168a66c026215ce7dd087f4abaab82c3fa58bf288649c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/Tuned.lean": {
+    "sha256": "c2c99d9781efbb90e5acc77cab9b140e5b5e894028d08fa4998a9075a18ff476",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/TunedLemmas.lean": {
+    "sha256": "d14af1236c7157442b49682153c1459a13cbed44b3ff1ee1f3df5790a159211d",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/OrderReduction/ValueTransport.lean": {
+    "sha256": "4516a6d5bcf8530a09e2badeafbae7440491c68d72c2941318c60b78e3d33b5f",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Principalization/Assembly.lean": {
+    "sha256": "eec213deb2b77cefa89db9e0e23f608b13d220ad61589b9e7c2c19a4ea6889a9",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Principalization/BoundaryConcat.lean": {
+    "sha256": "6d484169c3e2ee5ca20c52db3e7b6389c567ca204e059e2d03f2e4264fb45306",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/Canonicity.lean": {
+    "sha256": "2e3fc7ee39e51f86481212f0ff8ebc2ab5c76c7c1578099a0b2da03eeb56155c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/ClauseFive.lean": {
+    "sha256": "4e0f0f6b9de9a7896279c1f79d820d435664a9c43a2245114ba4e6ee7099e059",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/ClauseOne.lean": {
+    "sha256": "31bc55742e3d99d198f54c72681f7565337f6bfd7764131006411c18a66b5b37",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/ClauseThree.lean": {
+    "sha256": "81fb120062a3874cdade7903ddee046e9957d72060a5973ef1eebc436bdc37af",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/Collapse.lean": {
+    "sha256": "ebd5cd27b9a4e9c0b42333e5fff0d0b4ef2c0bd87aa7334d2b3d3cc4c12be99b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/Corr.lean": {
+    "sha256": "aff9bbdc824ea609743a0ec0aa3f77277515b73a9f05dfe2fa26e7e499453153",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/Disjoin.lean": {
+    "sha256": "e74391d2a60256276a5da27e8ff152a49818aee26b48735e9007c321a5c29369",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/DisjoinBoundary.lean": {
+    "sha256": "9272fb47f11a20437560670aa68f3b4d4072da5d23693a715e03bdef702c5575",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/DisjoinInput.lean": {
+    "sha256": "c121a20a6a2848bb30107105b2abe615d17b3d529f91531e3a03cedcd47acba0",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/DisjoinLemmas.lean": {
+    "sha256": "66776e8be2f39fdde6dce8a5d818cce8c3611452f001609d05ac7506c025ec9e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/DisjoinNatural.lean": {
+    "sha256": "852fb37cd1f1651544e5d6d1866b1795ec744476f5d60048f21a726e5cfc6486",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/DisjoinedNatural.lean": {
+    "sha256": "fc5c046bb64727db5f5301c697d446664aed469a219bf48bd8bf43eefa038e07",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/IsoOff.lean": {
+    "sha256": "a0619b7c35df3164d058c3ed02e78c509046be384f10d82492c2c10804ec8260",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/MeetLocus.lean": {
+    "sha256": "0b27013b4274da94df8db5b6eede0308c4f855af232631c87956f40531b98513",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Principalization/MeetLocusChart.lean": {
+    "sha256": "3f6bb057f1441d65c42dcd33aabc54b5ef5f0420f0f3634a534dca18f13421ae",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/MeetLocusSubfamily.lean": {
+    "sha256": "58a0a53422e9b8f330970ded555ff341e057acfbfec1c8962799f35cb71125dc",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/MonomialSeq.lean": {
+    "sha256": "34b378107ac5b5b84625b43fb6ab4e7d0f4230cc5f239175d39f5202c63b37ed",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/MonomialSeqMark.lean": {
+    "sha256": "88a4527d94820c9c338d24044f7a25690ea66225d0541c311aaa2ba8859059e4",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/MonomialStalk.lean": {
+    "sha256": "0202ca990c2bfdf2545f3a24d93a337a591c6029cbc0a459fb5ac471261c4118",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/MonomialStep.lean": {
+    "sha256": "03f19417d82de71f0c6e0525c55ec34296165a49a2fae0d157e777297bd73709",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/MonomialTransport.lean": {
+    "sha256": "eb9d7f839c70c237e2174ab8dc6a584509e80502d29b02430822d5f2c70a5cf8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/NormalCrossingsOfMonomial.lean": {
+    "sha256": "eca8542dcf16e9c780d3818536854a95a9bd29cac24469b5d5a55831285886c0",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/OriginalFinite.lean": {
+    "sha256": "d3f397c36a7184ae1da0d754e94994061728c795011703362a4e952b94ec8cdf",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/Padding.lean": {
+    "sha256": "decb59285ee59020ace699061d9661d19630d9ec235fdcfa36621f0c1c1ccb91",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/PullbackNonzero.lean": {
+    "sha256": "c861e3f9b16e885adfa8103c7304f58f2dbef629c9191c812548dcc7d2fd1c55",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/ShrinkAppendLemmas.lean": {
+    "sha256": "28a82e65a895cbee3a6a68d99820a8624e03e3a3e10d0359d5db096a1445386e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/ShrinkAppendPullback.lean": {
+    "sha256": "22e4ccff72b71db6eda475ad493f02d0abe4a35f444eb587abb6f263e6ea77b1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/SncClopen.lean": {
+    "sha256": "68378aed6c6d2fef567cef7c128ad45d5d6701d13634b7adc3f4f89edaf96084",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/StrictTransforms.lean": {
+    "sha256": "f30145760733716780a1e90b1430fbb57f9988a7141149ad25b409a62ba306aa",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/ValueNatural.lean": {
+    "sha256": "876730981b86f074b5c7c18c749532a18a250bf7b8788de1e2805a4c4939238f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Principalization/ValueRestrict.lean": {
+    "sha256": "abd703f1d01816f4411ef997cb3fa804b11e49b9da598f3724e251829a246f8e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Restrict/BoundaryTrace.lean": {
+    "sha256": "80f0f9c3bd24cb3ddfeb92d5884ce700a099b022fc2344fde5e0462d7099eebf",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Restrict/DiffeomorphTransport.lean": {
+    "sha256": "6ea572e9195d4fd47e3af43510cdec7e248c7b9c424dddc5e51ce7c4e620770b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Restrict/FlagPushforward.lean": {
+    "sha256": "34d1f9fa09233cb78a93ba0a65979d8ef3c015429fd91566edd14742def686a8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Restrict/GoingDown.lean": {
+    "sha256": "7aebd1dd94063ee783dc2339025b98b6b745edcb8e302ff20a5b7b064e78b619",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Restrict/LemmaSixtyTwo.lean": {
+    "sha256": "a5d780e54134c6821e019ee4525a248bb8ee4dfca5edc1a098d46950882a78a7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Restrict/StrictSubspaceSeqTransport.lean": {
+    "sha256": "55084ebf4e74cb07036ce29b4fa5b461f3a581f228b26285cd9f06acd587e51e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Submanifold/FlagIdeal.lean": {
+    "sha256": "f9e177b807e9c890722d0d69ff7229a414d08827d339fdea2df5f4d584c5fc5c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/TransportBase.lean": {
+    "sha256": "216ea330232c66da808f6864bad5c6f0cf3ed1273becf85141aa0381e6bf8593",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Tuning.lean": {
+    "sha256": "58bd857a2f33f621ce8db9d65d34960c83e58a2acfe0fa40fefe268cec667e56",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Assembly.lean": {
+    "sha256": "89cd3f7ddcc5c8686297a07ad2f9203e07746aad70b7d1518c0dc9d78c178bd5",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Basic.lean": {
+    "sha256": "c12fa8a30798c111eea4bd25e2f98c6ede2aaa7f7cb4116a5fdef8c401bff97a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/BoundaryBridge.lean": {
+    "sha256": "f752aff070ce5ded80652ae42bf56c6bc06309958613b77c0eb7281e03afd1a9",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Canonicity.lean": {
+    "sha256": "9ed19392fa9aa69b8761bb05e7fb03a51b08ca4f6a0158bc82f4b9de455c662c",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/CenterCodim.lean": {
+    "sha256": "1ecbb1814815663f0ef21d842f2ae9acf5c52e468dc5e34263a1bbc039a3f79d",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/CentersOver.lean": {
+    "sha256": "2a50b0826c08b8fa9eb8de66f36171aa132a6d10b767897c43f6f91bfef5553f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Clauses.lean": {
+    "sha256": "8523b49ee2231ee1c597d47f23b0051e48629d76200dc956f930510c880081da",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/ClosedEmbedding.lean": {
+    "sha256": "dc738eac947075e16d00f99abe44cbc79260b8ee0ab3872286abe6d0469b70cf",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Comp.lean": {
+    "sha256": "c81fcc30fa0cf4c86e76ae29bd55774625f3a5ca08a07523576dcfd72f069ec1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Components.lean": {
+    "sha256": "b97cfa2482c5de724ebe06fc2d36f87b537aa818b0323cfd5ae97b0c8a7647bc",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Concrete.lean": {
+    "sha256": "f55ecf321d8606fd3425d1aeaa808107b0c3ea9c6b505f26871b5dab67550a24",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/EmbeddedDesingGlobal.lean": {
+    "sha256": "32e5c80491b556680ab450e807f4885666fb53d21c3434cb358266f11ce3864c",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/EmbeddedDesingModel.lean": {
+    "sha256": "0cc4c6e351649ddab223e937ba68c79879f2ca646c2eebafbb05789ff15ce8d4",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/EmbeddedDesingPushforward.lean": {
+    "sha256": "e698164992b713034f599f31fde3009ad449fb65cd418a1930304080f759af15",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/EmbeddedDesingularization.lean": {
+    "sha256": "5b0360cdf8e07f8fe7f9622e580a135537b80d1b3acffb3ed3744e7381305b6a",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/EmptyRound.lean": {
+    "sha256": "e7b99a77b5b06f7d280549523a0960129fd6686cb998cf9da8bbca8a5fe090c7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/ExceptionalChain.lean": {
+    "sha256": "564b1a4d4daad22225de12a11a1823c600ad60b86a37a62c8ab428cc8d04669e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/FamilyCoherence.lean": {
+    "sha256": "2f3e43c1c40d3af0fd469b97ac6b4735b84d6228fc4495b0de14778ffa7fd382",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/FamilyExt.lean": {
+    "sha256": "98d521b30f7342bc528ad31ac8d523bc9df87f24fcccc5f7deb2977e583da18b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/FamilyLift.lean": {
+    "sha256": "53d5db0f4cb7c87a19460e4e652d114a242b7b432fb47c542e87b37e9de4f359",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/FamilyPushforward.lean": {
+    "sha256": "cb4e876fc68c024325b5f4b4a6715be10ac33eafaf34a131ae4b986a8100f94b",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/FunctorialPrincipalization.lean": {
+    "sha256": "29ee014f25c51e98a50e818d2a360e6b8a5281711b7f6f85f54cecd2fbc0350e",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Functoriality.lean": {
+    "sha256": "99df7a425e6a25aa9cbc52080ef0c23e188684a00b92e75829e35fcc4e402ce1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/GlobalObjects.lean": {
+    "sha256": "5b05be37abfe5ced666c2eeecc2cf5fb8c66aa2fb3e66b813af6e1e230ef0fd7",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/HadamardBare.lean": {
+    "sha256": "2c8c040e12d32952edf99a5d72684bef450175a2455a7459874080542c72f0b1",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/HironakaClauses.lean": {
+    "sha256": "69e029ce3f45256fcd8c9e10784c5ebabef18875194960856818851356e480b8",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Indiff.lean": {
+    "sha256": "9d7637764d7cef7efdd90ebf39ca53fc03e75da1c05a18c424abf698650ce46d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/IsoOverReg.lean": {
+    "sha256": "a47b480e9ef1ca75bb42a84e40fa89a4476f72c9941f62fcf271a252d2ebdc86",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Monomial.lean": {
+    "sha256": "e9de96fdd17b3315df76fb6336687e25dbd0998aa3a30e430baba31baa0592b8",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/PreimageSing.lean": {
+    "sha256": "06a0f72460c9f29ca418b4e37312232d27d7cbb048c71e9f29b9c1382af09895",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/ProperSnc.lean": {
+    "sha256": "30b23fe609448df2def9ffe674205a340de2bb87e588fc723001fea7bb6cf36d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/ProperSncOfEmbeddedDesing.lean": {
+    "sha256": "936c3852380b10aa471780403ad6d49a4e41e2286bc2a45540184719c82e0366",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/PullbackFibre.lean": {
+    "sha256": "0d3e8af28e5011d6a4622620d1fee6a9d45d19b252868922c56fc50e3f4d45d2",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/RegLocality.lean": {
+    "sha256": "22427d4da88cf8ecec8cd49de288c622d891a25cf22d7fbc3d2122ec29e72f33",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Rounds.lean": {
+    "sha256": "e75b313ea6fc2ec97bc3910148e347d772d46197937bae4c25641f5548e719d9",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Saturation.lean": {
+    "sha256": "f5ecb5f110261b065887fa48e0f5e7041a9b3f29aa90290ae51401868342034f",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/SingularHypersurface.lean": {
+    "sha256": "d6c15e698dfd51ffb33f337f0d55fd8a5cbe3180335499172243e8f304b9d71d",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/StrictTransformClauses.lean": {
+    "sha256": "2ecba998e2edd59f15644152071239fe92f689eaebe42ed56b994788b8293251",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/StrictTransformDensity.lean": {
+    "sha256": "99d74ac37cf93936ce580c6d43f59d9ebdb3052f772f52081ee8b34b3b2af580",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/TopRound.lean": {
+    "sha256": "7287695699d4b730dc0f5fb2c8371bcc78842aadab0df25502d23983fce42dd9",
+    "changed": true
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/TotalTransformClause.lean": {
+    "sha256": "04eca1bd3428f7388f5aad603e5faf0733c5c7cae101b96e4f6a7579e4046c75",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/Transport.lean": {
+    "sha256": "010a74e71beb8d10e6906fa344152e81a9e528e45c2d5226857468a2b92d81cb",
+    "changed": false
+  },
+  "Hironaka/Resolution/Analytic/Wlo09/ZeroStalks.lean": {
+    "sha256": "3f0b90197795c0dbc87dafc33b334f2315be9eca174d292cfaa398444c2f9fe6",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineAlgebra.lean": {
+    "sha256": "58a5d08c2d8692b36d5ea335125c2430d59b3c273103f9abf629c10e491dd7bc",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Basic.lean": {
+    "sha256": "fcaea7d793fe2edab79977d5803f678a6052efdd305d20835aca649421de960c",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Chart.lean": {
+    "sha256": "5f8e6974f51cada6310f3f85e06df8c4eb6056ecbcf7008214b1517e93af9c01",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Defs.lean": {
+    "sha256": "d4db5d156232e6350f8e6852918156d996b627abdda6c0d7994e889eeffe8ddc",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Exceptional.lean": {
+    "sha256": "d3dfb6b41b7b0f0e794e4259eca37160b76ddde8ea0773cef19821b9be9c889e",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Universal/Admissible.lean": {
+    "sha256": "b30b5e4a4daa6424c6d4d74dc19b650ef8835e0c036f5f2b0bc40ff12346e5d0",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Universal/Existence.lean": {
+    "sha256": "67e03a5a971af16a7e0f93596a67266f1ce9768bbc24c0eb881f8571e422b26d",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Universal/Kernel.lean": {
+    "sha256": "34a6a3e5fce5f2d00c3872c3b493b9ebe0a7164e353e34fb318cc700cef6d09d",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Universal/Membership.lean": {
+    "sha256": "cb374b909e5dac18769c22e5a49d2ab3ca0b4feb5aebb61b808df1ec8308c2f0",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Universal/Restrict.lean": {
+    "sha256": "180f9c06592b897f5d5d8ccede61a3b16f93e727d1688a5cee2c483b99365e68",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUp/Universal/Uniqueness.lean": {
+    "sha256": "2befa9abcaecf23f44adbbdf87877a5ea24bdf38cae52139a2ea8b70b9727779",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/AffineBlowUpAlgebra.lean": {
+    "sha256": "282fe703a7bd7849dfc161a63f2df8f8f02c8966ebe034486f4f501491c9a31d",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/BaseChange.lean": {
+    "sha256": "b7c3d181cf7b748258dd7b7d56e7abdf7cad8ab3e49a436dd0e581d2550699f8",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/BlowUpMap.lean": {
+    "sha256": "10eb4fd18e91c32bd916e9a8da88e7892cdabe103f86bb2f026ce5c8dbdd20b6",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/BlowUpMap/Defs.lean": {
+    "sha256": "09e41e591b8c90b9803c6d774257aec25df53328c380e83933e998afbe95d6f9",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/BlowUpMapSquare.lean": {
+    "sha256": "e4b2e51f883f22f548abae6412272ae311cb3b694fb5c45bb3362b15dfe924e4",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Cancellation.lean": {
+    "sha256": "01faaa6c06dc18ae703bb169443a1306a7305b6d682e4446caa5d355a1e9d8e4",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/ClosedImmersionLift.lean": {
+    "sha256": "56b71986145c772fa1c0be7f3b769c1e2778a2e92fcfcb4bc5b551e35bb2269d",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Composite.lean": {
+    "sha256": "e14440961a35e443f5af87f1543650847016b47e33770ec9257e555626ce991c",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Composite/ChartIdeal.lean": {
+    "sha256": "e237fc22ada31eb73d808cc470cdf1ad3195f184a6a1572efe65af86291df99c",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/Composite/Transition.lean": {
+    "sha256": "ac6e79827f69568ff2f6a7f629e377099c370a27f6e9aa7b90cfc77c00f2f46d",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/CoordinateSubspace/Charts.lean": {
+    "sha256": "ec2d3df6127a9cbd1de1fca7025b04d1f6a8dc3cbbe0c05506efe363c107fedb",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/CoordinateSubspace/Exceptional.lean": {
+    "sha256": "bd3f8de3d0baa5561f98945233c2a30508d04a0b9751c6ea7d772085063f47f1",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/CoordinateSubspace/Smooth.lean": {
+    "sha256": "32ab95f5936ca447aa4096279de14538e7048a1f9b09338905ebf24ef69665ef",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Defs.lean": {
+    "sha256": "b99420a59b411f7256bfc7e5c3530fd22b68d52b8bfbef750cb6d30a080f2c53",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Descent.lean": {
+    "sha256": "1c8b695ade50b06e4b65a7932ff542299899c70980057befa70a3b6f761ad492",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/ExceptionalSet.lean": {
+    "sha256": "5af847b72a69230290056a8eedb043759e4dc9471270d859df4234b20923bb2c",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/ExceptionalSetSmooth.lean": {
+    "sha256": "060fa4c77ffb8afe05fad4da8b2a2458b127869e0dfae5b9803bc9c798914e5a",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/FlatBaseChange.lean": {
+    "sha256": "03a05afe51ccae24a7a2e219c6d1d6911bd9462f0017e7c9f779266104a67dce",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Glue/AffineBlowUpFunctor.lean": {
+    "sha256": "ca753c50bfb6771e14eb475be0fa29f797023b40e6bf0d8e23ad956fe585ee09",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Glue/BlowUp.lean": {
+    "sha256": "bd6cc3847ccc42e0f760d9aaabb982609c36d1c21d4ac7e34167048d8c9e6a88",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Glue/Charts.lean": {
+    "sha256": "7a1b78c45a0a743362c4d2990f64fb2926fc0e4815b37f02be72a23d432d00dd",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Glue/Global.lean": {
+    "sha256": "2eebf79bf9c29f332b8e5408868d5f403b3b666ce59dcdc6ca5de811787d99f0",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Glue/GlobalCharts.lean": {
+    "sha256": "b2a8dec4f71331913457bdcdd12a051c6267f3d3ec5fd907def7fa4ecdf952cc",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Glue/Product.lean": {
+    "sha256": "d851ca7c2c6c9bb274e4a93049c0c6333057abd405555b57120dd7a15e8448fa",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Glue/RestrictOpen.lean": {
+    "sha256": "1e46edd19b6b94e940b78d82a1e83acebf7da790791524a93151472d23a3b897",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Glue/Trivial.lean": {
+    "sha256": "1265f5f7107d5873e4e12710684e5d74ddc72f2498d870f3d0fabd03bdd28b82",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/GlueIdealSheaf.lean": {
+    "sha256": "d595329279b1042b853e0f78f61f42991704360da160bba599cbe29d2abbd10e",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/InverseImage.lean": {
+    "sha256": "4d7e0eb6480cec39995d3edad7fec14518894ecc101702d0298c50bbcc98bd87",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Invertible.lean": {
+    "sha256": "71dc10eaf4ec498bc0fb449d579840f0603fb8734e61a7afcf5f79fe0e4b9e59",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/InvertibleSheaf.lean": {
+    "sha256": "afd21a6a31d625d9f8e665ae5abae188843edfaf23d3450d7ad27f9edb1cc82d",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/LinearType.lean": {
+    "sha256": "591788049b5dfcbea9e494199a693e46a879de569f539b275f97838d53ea9bf7",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/Model.lean": {
+    "sha256": "bb5c715d0b97fec1ca7b798d7f0e9f4f132ab602701e5d4dd3d96710f9f9a5d1",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Presentation.lean": {
+    "sha256": "fee3684772c3b9316c22666cb0e00278bb008e0adc2b8c8a897b1c04eac86cf1",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/ProductCenter.lean": {
+    "sha256": "2bf7e141b920efd2a2168fcfad79033c4a46451afc30e858541b93affc26a22c",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Rees/Basic.lean": {
+    "sha256": "89670a645bfd762b5eb205811981931e914b37c5fbad5dd7ca0bc4924677f6b3",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Rees/ChartRing.lean": {
+    "sha256": "1b4cebdf984dcbb15bd470076015d4852dd70dee42dc2a8e1a3f6d6b78e850d1",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Rees/Defs.lean": {
+    "sha256": "2354c9f1a85c90a0ab9017fe89d01c19dc5999a96a4d4b0b5ac6fe77599a3c11",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/Rees/DegreeZero.lean": {
+    "sha256": "f566a288312876baf13b4774dfbf67167481fcfd3a6617f95fccf80eb1951a5a",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Rees/Irrelevant.lean": {
+    "sha256": "1d14fad6355dcd21a977a63855685ecb5a2cb02629c347f0bfebd4efdfbdb9dc",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Rees/Map.lean": {
+    "sha256": "afa5e1aadbb8aac3cead499dc491b1028009b3d9064840097fd1de0f449be475",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUp/Transform.lean": {
+    "sha256": "f66fe19bfae1076fa35d5312235d016bdec848d0d0275b05f91fb5a3de8038a0",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Transform/Defs.lean": {
+    "sha256": "7683dca5cdd6eaa7f03a6658ef5ade8bfe8574d0358e52456052e629dec85fdf",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Transform/StrictTransform.lean": {
+    "sha256": "9cdeb34746afb5244c89d66c1507581fc39cd0be9a0f942032657468ffcd5e5e",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Transform/TransformIso.lean": {
+    "sha256": "b103cfb6285a0159f0c2899a3dfc99675ac514d038d2c595bf138ee00f03bb0b",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Transform/WeakTransform.lean": {
+    "sha256": "0c34a8020020d9556f5449c796e481922cfca0c442c332f52ee1ef7cb06076d5",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/Transition.lean": {
+    "sha256": "a4e922fdefe8bf7ba9980682e11297d63fd52ffff1ee3900a2cbbd409182f1f2",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUp/UniversalProperty.lean": {
+    "sha256": "5cb25770689e2a876071ea264cc7666dcd8d50292037f579acb897a4412d7ade",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Assignment.lean": {
+    "sha256": "487253c24d6bf7102e367cd295f57e0b8ed0303257b097fcc8179d40c2b33584",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/BaseChange.lean": {
+    "sha256": "9ddc7612d9708e24c3885f3ae6cbe70bc5121c6000e1b6de7f89ec6d134f0353",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/BaseChangeOrder.lean": {
+    "sha256": "bb5ad8629c1c6c88f45af11e0f9b0abd281ffae4791503d45168736c6cea80cd",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/BaseChangeParameters.lean": {
+    "sha256": "dff0bec2720af91d1c0bd77597f678cf0fd7d1272e8a4a34b144bfbc5d4f9335",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Basic.lean": {
+    "sha256": "763bd3538b2681fae815c556149b843b1443da96b4ffca5053e2fb62eab9345e",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Concat.lean": {
+    "sha256": "7dd276dd0697dbfefb520b32c133eb6b8f63703b830414cdef8f3c46b07c0314",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/ConcatApi.lean": {
+    "sha256": "f138cbfe4d64c97e139e3b64d012b908d2a06270fe3b8f5d448d87beb8389d41",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/ConcatPullback.lean": {
+    "sha256": "e3a40acb7980632401cd6adfab982640935f43ce5e1621b78551d5bfdfbda963",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/ConcatTransforms.lean": {
+    "sha256": "01d9a059c1206ebfaed7b0af52de6e1a4886b16ba5a7828d887219a72a4f6ed5",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Defs.lean": {
+    "sha256": "76a088155edf629d1b970eba1d024780671397af15e8002197d6ab1d4f71cdbb",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/DerivativeSequence.lean": {
+    "sha256": "ec85c8a1d611cb3cc078a33a7a38390ac7e43ab9723aa5dbe0f50c78953b9b76",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/DisjointUnion.lean": {
+    "sha256": "38d98ced182fb9f2ac318102f0b1cb4acf8ee384f2448d126010bba64c4a850e",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/EraseEmptyConcat.lean": {
+    "sha256": "c6e1117b2de3f35f3ad6d84f92accd7b41e62600d8913ac6538010a91555ac1e",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/EraseEmptyTransport.lean": {
+    "sha256": "1c5ff0585716da0214021238313ed7f5e9d6d1e240b64dc57f0ee66ffc2703f8",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Functor.lean": {
+    "sha256": "be88d930c6019da1aadfa958e00a8bfdc99b333fbd837d83d937980cda8863a1",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/FunctorVocabulary.lean": {
+    "sha256": "c75b25fb9a790083fb38de85d751e28e30d706962313fca583eb793e56284712",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Functoriality.lean": {
+    "sha256": "2491baec2e77aa2f3894af295c87ae00f715483639c01c325decec0b1ba1a27f",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/InducedData.lean": {
+    "sha256": "5a16b41d0e708771be5932eeec1908611f7d366a2d988df51c5d8165d6bc594a",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/LogDerivativeSequence.lean": {
+    "sha256": "329c9e532949486de3cd745e65558e7791faaa3cc15f8a4ff4a358ee7ae58bae",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/OrderAlongCenter.lean": {
+    "sha256": "b91d67193aaab17da39bd33b800dfc13bfdf169cf7996d58512408577ac414f4",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Pullback.lean": {
+    "sha256": "f46005eaa3f209a2f13f8c06f6b5f1021f085e34be063b71a8a75e94f049e949",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/PullbackEraseEmpty.lean": {
+    "sha256": "339b17941274a566ea12e0b7415245c3c1e4faa8ec80f8f064e71ea51ed07206",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUpSequence/PullbackInduced.lean": {
+    "sha256": "0bb4f538af1c424ab8aefbefca9d6f668cc231be19103b227343a625da22ac6d",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/PullbackSmooth.lean": {
+    "sha256": "4762cdb0bc8d5c939d826593c86eb427db87e525886340abb2dcbb530a6bb8b0",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/PullbackSnc.lean": {
+    "sha256": "6ea224e5fc35963eaefa57765c7ce53fa8157ae5659b95978c6c8137e7a3f2a8",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Pushforward.lean": {
+    "sha256": "45d4575b315d80bb660dd6039e41e32fea3abd7c08280e66be29fbe6e0bcc763",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Remark33Exceptional.lean": {
+    "sha256": "3125b7955c0e27eadc37fd5d4a36b9ca6b88254fe451b28c42af2be33d2059f3",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Remark33Iso.lean": {
+    "sha256": "254fb94b76b15830d900826caaaf68d654036ef50ec272860e815ec8089ee7c8",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Remark67.lean": {
+    "sha256": "92009217b29132ac50e95563e7dc0b6fc2eda70d2dce8af2a606749d7a995d00",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Restrict.lean": {
+    "sha256": "0df5c5a62ed009803fbce84ceea39b0523e9f54bd857210392f095a943bb8d59",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/RestrictDivisors.lean": {
+    "sha256": "f564a25921c318b3d24e35e217dc632ec7dc92db623fd4e1a0021842f3b4dfd5",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/RestrictDivisorsOn.lean": {
+    "sha256": "2400b507b82c13eb335a1d5e5323abea33573548487a7710cf4b039e2836282b",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/SmoothCenter.lean": {
+    "sha256": "226e89b8c2e43653935be3150f8eb1cab569f5caadfbeff4de25f1ea476adfb5",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/SmoothParameters.lean": {
+    "sha256": "17c09bf9ca218e97f084b1fa82492e507faa70386799f78ef78624b0bdaf5a0c",
+    "changed": true
+  },
+  "Hironaka/Scheme/BlowUpSequence/Theorem88Basic.lean": {
+    "sha256": "2869055d592e4fff459e53c602b400f563f3e07ffd4fb8fad1691cd6449d4421",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/TransformDerivative.lean": {
+    "sha256": "dcf83a2809723ebfcf886085d644547bc555f436346069ba4c9a2f8815501157",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/TransformLogDerivative.lean": {
+    "sha256": "da629e2fa4216ddded8af942043418dfcae2645ddc3064848904792bd65ce7b7",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Triple.lean": {
+    "sha256": "7d7dbf4229fa06ef0b40b7cfe0824931e5e6f19ce4799cc42f094ef18f8d5e5c",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/Truncate.lean": {
+    "sha256": "4c5cb245fa415426af991d68b93468614d914fd4bbb3401e758f7b78b1af7ac0",
+    "changed": false
+  },
+  "Hironaka/Scheme/BlowUpSequence/WeakTransformFlat.lean": {
+    "sha256": "de02604daeba2e07edba15f2dcb8ec652029b1d9e0649ef81a075b650d92f4ba",
+    "changed": false
+  },
+  "Hironaka/Scheme/Defs.lean": {
+    "sha256": "69b813f65f6409ab982bd926a9fa26d8dca7b121034ef73f1e69837c42ca422f",
+    "changed": false
+  },
+  "Hironaka/Scheme/FiniteType.lean": {
+    "sha256": "7b7f256cf4809d96904ab0989a1b6f2752e74acf6467223f3332ddd80de2875c",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Defs.lean": {
+    "sha256": "5afc8a20312dae963636be021e97463e15134a38403024405be646dad8c16720",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/BaseChange.lean": {
+    "sha256": "a8c7e6834223ff5674d23557def25bea9258552a1b34b460697b6eb02f8ac1b3",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/Cosupport.lean": {
+    "sha256": "00c873956f24fde5ee1155f015c88f1f264c9605f1d5ceac713e76b28d8f13d1",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/DualSpans.lean": {
+    "sha256": "2bd0fdb9923be79e8ced99785b89375de871a62aa5d24615998d8b7b26559044",
+    "changed": true
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/FlagCoords.lean": {
+    "sha256": "1b79a02aef202a50234e954df8c421fe1b4204e9beb2b82209ca93af8bb66811",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/Logarithmic.lean": {
+    "sha256": "31f245f37d61ff4912f6ab40d56462434dd8a2f252c84ba11a1138aaccb8f463",
+    "changed": true
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/LogarithmicLocalization.lean": {
+    "sha256": "c2d412f0e419394cad006154a2645d07adbfd55fe5edbda165128d37c5abcac5",
+    "changed": true
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/LogarithmicQuotient.lean": {
+    "sha256": "5c23fc3c42febab6805c810ef3f7b7a3e5181c4d05aa991c5541ee9e343bd112",
+    "changed": true
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/LogarithmicSheaf.lean": {
+    "sha256": "2f7f23d28c486ebff7fc498d920ee6accd6955e4211f4b5dc7bc68b2350cdc17",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/Properties.lean": {
+    "sha256": "35d7ea59a1438a5bf96d50e7242c4b70fd480fa18a6926437ba19de52fbd7236",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/Pullback.lean": {
+    "sha256": "e0cedb571b8054be56a760a7fca40c81d9895730c048eed7c77371160a2a9b97",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/Sheaf.lean": {
+    "sha256": "70897fe77a8e5229ebff36e24f919191398cfe1d318c34c329eec05638486464",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Derivative/StalkCoords.lean": {
+    "sha256": "40b37e0dbc48da8f08024af882aec62d074568db1032be069a5aa18389036edf",
+    "changed": true
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Along.lean": {
+    "sha256": "19501ac3880ff3fb172cef5caa9f5774569561aa516da43b5191055f1fcfd420",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Basic.lean": {
+    "sha256": "258578ca6cdbd16584153c003db2bd424a42be800a12dc825344add1e384bd94",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Constructible.lean": {
+    "sha256": "4cce992133466c3412a0322f64306b121017645f4c87c8ffe74bb9ba09cd57bd",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Exceptional.lean": {
+    "sha256": "d581e85164f23a9bf7f1c708e89248d23bc79e2a7c3e14a867d855cb2d2c8186",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/ExceptionalOrder.lean": {
+    "sha256": "24438b41e3ea155c90beda2401066d70a90a354709451efb89e269fa814d9d16",
+    "changed": true
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Invariance.lean": {
+    "sha256": "2a7b903e2fc99c830413431502373f42bc15187c736508bebca4456a54350095",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Lemma61.lean": {
+    "sha256": "a55e748e3809c34bfc6417ef24dffc77ec60e92ec15ef5eaa3ef106a657fd102",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Semicontinuity.lean": {
+    "sha256": "fe4da483ec5827eda8576d3b17ea06f29610a01733cd34d4a9ea8916f5ac1190",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Smooth.lean": {
+    "sha256": "e0e3ae062e713ab361f6589a06ed60901d1a2951faa0a4568508a6aa2b64a84c",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/Order/Specialization.lean": {
+    "sha256": "5af715568862520f0fdba020c0aeebe55c5d1e1d2612e4531cdccea9349a9a6d",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/StalkIdeal.lean": {
+    "sha256": "fde409f06bfc5802194c981624d31e2dfe5656426f5203507374dc6acb85479a",
+    "changed": false
+  },
+  "Hironaka/Scheme/IdealSheaf/StalkLe.lean": {
+    "sha256": "003891d553d4d9e4ce914daf16a6b3b7963e5cd0674af2226e419c897665916e",
+    "changed": false
+  },
+  "Hironaka/Scheme/Resolution/Basic.lean": {
+    "sha256": "ad98d9776be168159e57427489a94f7788d0d22c22ba9d871f69b5dd5e9e4f9f",
+    "changed": false
+  },
+  "Hironaka/Scheme/Resolution/Defs.lean": {
+    "sha256": "52c1e0831ea55748b6b8c3a6335bf05fdec54f9c096a0dff6ac363e1f90e2bd0",
+    "changed": true
+  },
+  "Hironaka/Scheme/Smooth/Adapted.lean": {
+    "sha256": "6f1be7431599ebf82589545f89386d2d67685c4e7853065e09e639ebf0a6d457",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/AdaptedCoordinates.lean": {
+    "sha256": "fed9389cff0e4ed774ca392e044d030bb2d68cd225753ba0962465c065f5ef19",
+    "changed": true
+  },
+  "Hironaka/Scheme/Smooth/BlowUpSmooth.lean": {
+    "sha256": "1be7748efe4fa5237fbec8754e2c40edf46bb2a3e864fba7dcb8064f4ba4e8c4",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/BlowUpSmoothChart.lean": {
+    "sha256": "b33fc956187701d6930b77ffacdff912aee63d680d80a2369c22c2c01c3b9309",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/ChartDefs.lean": {
+    "sha256": "398b753e36af47d9393e355bf311f2943bba6836e0d7f6d97e431f6437b3b2c5",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/ChartEtale.lean": {
+    "sha256": "1d89ee732299942ba9f2d9bc2649ca623b5e31c9d1c289662070a4272450e2b7",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/ChartIso.lean": {
+    "sha256": "864bc7c1095a10443bcf5bc6e43464da16c40ce9240758a484529ceae0638442",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/ChartRing.lean": {
+    "sha256": "0d3f470b0d8ad2687d6c8c91babf4cf824aa6e49fbe7d5bf3dcf92673d5a2cf2",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/DifferentialBasis.lean": {
+    "sha256": "3035349ad275096f0b197e37c09d1a9b08be4efcbf8ff97c01f2ec3db8c1fbd6",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/DifferentialBasisAny.lean": {
+    "sha256": "36501e81a5176a2095b7a65134a930315d8f75c70fd1e266556a3004c658e672",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/EtaleCoordinates.lean": {
+    "sha256": "c150e13bb1b7541d3c52c1971fab66319b65d7f949dfd5b965d4872e503390f7",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/EtaleCoordinatesAdapted.lean": {
+    "sha256": "9f410e3e65054e8c2d1d0ee576f8e43281c22568874640de4a200efb298af6bf",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/EtaleCoordinatesDefs.lean": {
+    "sha256": "c7830d34a859d6e7128d0e5dcbd7fa0d659fabc687017f58d913aa775cabcb33",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/EtaleLocal.lean": {
+    "sha256": "2b97eb5bbaa321c90c1639029a192571cb7818ccea91148f3b7d3e91f5772f91",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/ExceptionalChart.lean": {
+    "sha256": "2610e7c584ca82f19c2ea705d0135b4940d1375bd6df6276874eab5f4e58d412",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/ExceptionalDivisor.lean": {
+    "sha256": "f7d65bcb6ee3bf57d126d9e5f26d7bce4c1fb574c5d270afd1908e32ef954a3c",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/ExceptionalModel.lean": {
+    "sha256": "659b90898c9745057c5c8a3c3a0a50c316f8febfd78c1d6b6d2b5a156d018f96",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/LocalBlowUp.lean": {
+    "sha256": "d9ffaee0d2933bd4715f6eb1bfabb6b7773520da452feebbabd47bd90caf9d6b",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/LocalBlowUpChart.lean": {
+    "sha256": "88f6ab017682d7678cb16b0c9dae43894d1e3c1514121f89f5df141cdb01aa77",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/LocalBlowUpStalk.lean": {
+    "sha256": "ef482d311db19cab326360da72ac8bda81ef2f9ee58339f7d4538336baf1b8f3",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/StandardChart.lean": {
+    "sha256": "fc237ce2b114fbc668ff8c7826847eb4d3c4ead1c8124ac4499507b6fbba5d57",
+    "changed": false
+  },
+  "Hironaka/Scheme/Smooth/SubschemeStalk.lean": {
+    "sha256": "2d7452ad24856cfd6f15690425971108a4fbcc65a5fffa2a15ec1de445acfd0f",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/Basic.lean": {
+    "sha256": "ecb89460a3e575e3aa58a51fcbfa2574c8533b188f73ba36ce39ffe2d7f957cb",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/ChartDerivations.lean": {
+    "sha256": "1076fb0d9bb4e37639e51e90043b35ea87aee5d6eff4bdd75939f04515119405",
+    "changed": true
+  },
+  "Hironaka/Scheme/Snc/ChartSncData.lean": {
+    "sha256": "9aff7cb7d4402325253c505baf022122b5006b00921dd7e5f53d6dca22d45da5",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/ChartStalk.lean": {
+    "sha256": "192c4ee939a6c542e3ef8102f10089c8ec7dea2257f2386fe5cb6beda7f65a3e",
+    "changed": true
+  },
+  "Hironaka/Scheme/Snc/Coordinates.lean": {
+    "sha256": "363c810709baf8915307d656167609db96feb3f1bb3b6217f1050cee32474cfc",
+    "changed": true
+  },
+  "Hironaka/Scheme/Snc/Defs.lean": {
+    "sha256": "62fda8c1ebe5b96ab4dbb140eecc75648b5de8f215c592da010af34843e1f15e",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/Dictionary.lean": {
+    "sha256": "562c1d4fd42a62d9992b19fa7715b9b5b32144de4728ff1f65ff088a01c833e8",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/DictionaryOrder.lean": {
+    "sha256": "c21edaee7d510bf70bca1155d277b52c2e12770e39dea768b4c219ce38ec05a0",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/EtaleParameters.lean": {
+    "sha256": "3f07a85574b6387b975794e72e0a7c7196e0d97976568d021a6ef297fde7babb",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/Family.lean": {
+    "sha256": "d10ba8b6185b5e9e3bc6e1ea1b93875ce791ffaa88920d2ff764abfb5a334d9c",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/HasSncWith.lean": {
+    "sha256": "2ed728fda344c6a22bd9cdd79c1287c56cc9700e28f1610ac11d48db26111aa9",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/LiftHypersurface.lean": {
+    "sha256": "1c61f61c3058f4b6602d14087f6212ebf2b8869410d5ec4ff388d995ed6bd796",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/ParameterSubset.lean": {
+    "sha256": "8b83aa8e0f1ea6f2df11381c33bc066a5ab7e6233a4b21266333257493bfb5fc",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/RelativeDimension.lean": {
+    "sha256": "f598b2ed310d5acd7aec2e63cfc79ef93e0107dc94b97db627ebe8fa8233f6af",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/RestrictHypersurface.lean": {
+    "sha256": "44225730b3ec67c6a24595732eb854e40a007b54b663661a060e09e419ae64d8",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/SmoothDivisor.lean": {
+    "sha256": "70a7f7562f6403f79255f8dc14a23ec864df6d68110ef856ddbcff144ff02306",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/SncOn.lean": {
+    "sha256": "978debf440f33154ac7df0e394b6752b9e70414b7ce3607baebd3e885008b36d",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/SpreadSnc.lean": {
+    "sha256": "e2af1738c1ec8fb92bb8f88203012df6754b763ec94c4085ed90b3fa19e8108f",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/TotalTransformChartComputation.lean": {
+    "sha256": "f94d1b82c0dada503c18a012092fac3b52516c1deffef4e320f7febd99300f57",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/TotalTransformData.lean": {
+    "sha256": "9f3e6963a60ea3b620d629b8fbe2760703545df3232898dfaf75299ba8da39f3",
+    "changed": true
+  },
+  "Hironaka/Scheme/Snc/TotalTransformOffCentre.lean": {
+    "sha256": "8a47c0f28d74cc56e530a9eacf13726b314889a23424aeb3874b352832749731",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/TotalTransformOnCentre.lean": {
+    "sha256": "b6a2bb00166c337a65a4f751862260f2f855a3a5600f8e5a144223f4b7d4b827",
+    "changed": true
+  },
+  "Hironaka/Scheme/Snc/TotalTransformSmoothBlowUp.lean": {
+    "sha256": "c3ac52e016f1599c4ed5ca1b668853cd721320ad83b39d3b1cfcced8b9583137",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/TotalTransformSnc.lean": {
+    "sha256": "d15b2d0f0590815dc69aa3e84594d83612dd8a070782438c83f88b95874d60f0",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/TrivialSncData.lean": {
+    "sha256": "9b78cacf97f78e84cec4dcae9e0095c8cc926fe3ef60f37773dd5576fa415ec6",
+    "changed": false
+  },
+  "Hironaka/Scheme/Snc/TrivialTotalTransform.lean": {
+    "sha256": "c48d71021a3e718a3056a7a29736f67bd672a627d13667a9b2949108c60c2feb",
+    "changed": true
+  }
+}

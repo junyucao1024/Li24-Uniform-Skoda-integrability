@@ -1,0 +1,180 @@
+version: "v0.4"
+project:
+  name: "Li24-Uniform-Skoda-integrability"
+  description: >-
+    Uniform exponential integrability for normalized plurisubharmonic
+    functions on degenerating Calabi–Yau families and uniform bounds for
+    the normalized Calabi–Yau potentials. The formalization proves the
+    estimates on the original fibres and includes two approaches to the
+    local integral estimate in Lemma 2.6.
+  authors: ["Junyu Cao"]
+  responsible_maintainers: ["Junyu Cao"]
+  license: "Apache-2.0"
+repository:
+  role: "substantive-development"
+classification:
+  arxiv: ["math.DG", "math.CV"]
+  msc2020: ["32Q25", "32U15"]
+sources:
+  - title: "Uniform Skoda integrability and Calabi–Yau degeneration"
+    authors: ["Yang Li"]
+    type: "article"
+    id: "doi:10.2140/apde.2024.17.2247"
+    location: "https://doi.org/10.2140/apde.2024.17.2247"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    note: >-
+      Analysis & PDE 17 (2024), no. 7, 2247–2256. The published article
+      determines the statements and numbering, including Theorems 1.1,
+      1.3, 1.4, 2.9 and 3.1 and the local estimates of Section 2.
+  - title: "Uniform Skoda integrability and Calabi-Yau degeneration"
+    authors: ["Yang Li"]
+    type: "preprint"
+    id: "arXiv:2006.16961"
+    location: "https://arxiv.org/abs/2006.16961"
+    relationship: "background"
+    note: "Earlier version of the article, supplied for reference."
+  - title: "A priori L-infinity estimates for degenerate complex Monge–Ampère equations"
+    authors: ["Philippe Eyssidieux", "Vincent Guedj", "Ahmed Zeriahi"]
+    id: "doi:10.1093/imrn/rnn070"
+    relationship: "background"
+    note: "Uniform estimates for complex Monge–Ampère equations."
+  - title: "On L-infinity estimates for complex Monge–Ampère equations"
+    authors: ["Bin Guo", "Duong H. Phong", "Freid Tong"]
+    id: "arXiv:2106.02224"
+    relationship: "background"
+    note: "The proof of the smooth estimate uses an auxiliary equation and sublevel iteration."
+  - title: "On the Ricci curvature of a compact Kähler manifold and the complex Monge–Ampère equation. I"
+    authors: ["Shing Tung Yau"]
+    type: "article"
+    relationship: "background"
+    note: "The continuity method supplies the smooth auxiliary solutions."
+related_formalizations:
+  - id: "https://github.com/CBirkbeck/resolutionOfSingularities/tree/35194a3ea0eb25d45fab281b61c0c5dab68ecfb7"
+    relationship: "adapts"
+    note: "Semistable triangulation. The 68 adapted modules are included under vendor/Desingularization."
+  - id: "https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff"
+    relationship: "adapts"
+    note: "Smooth Monge–Ampère existence, Calabi uniqueness, determinants and Kähler geometry."
+  - id: "https://github.com/resolutionorg/hironaka/tree/044d89c9455859446fc5e986667319f910e15f4b"
+    relationship: "adapts"
+    note: "Analytic embedded desingularization and principalization."
+  - id: "https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e"
+    relationship: "adapts"
+    note: "Projectivity, ampleness, differentials and exterior powers."
+  - id: "https://github.com/MingchenXia/pshd-lean/tree/0f659d78f788b34592f4df1d951174ecdc3d88e4"
+    relationship: "adapts"
+    note: "Subharmonic and plurisubharmonic functions."
+  - id: "https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a"
+    relationship: "adapts"
+    note: "Planar analysis used by the local Skoda estimate."
+status:
+  scope: >-
+    There are 13 independent targets in comparator.json. The 20 Original
+    declarations give intrinsic statements, variants for changes of metric
+    and base, and second proofs of Theorems 2.9, 1.3 and 1.4. Counts refer
+    to the Solution proof closure. Challenge.lean contains the independent
+    statements with one deliberate placeholder per target.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["Classical.choice", "Quot.sound", "propext"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.37.1, Lake, Mathlib, proof dependency checks and Comparator with Lean's default kernel."
+      prompting_notes: >-
+        Follow the published article, retain singular test functions,
+        prove the estimates on the original fibres and formalize the
+        direct argument on logarithmic charts as well.
+  spend_usd: "not tracked"
+  notes: >-
+    Junyu Cao directed the formalization. Codex implemented Lean proofs,
+    adapted library code and ran local checks.
+fidelity:
+  divergences: >-
+    The fixed manifold in Theorem 1.1 is connected. For Lemma 2.6 we
+    formalized Li’s barycentre argument on page 2253. We also developed
+    an independent proof on the original model. It uses short chords in
+    logarithmic coordinates to obtain the same local L¹ estimate without
+    the additional ambient metric hypothesis. Theorem 1.3 uses an
+    analytic model with reduced normal crossings. Theorem 3.1
+    treats smooth solutions with strictly positive Kähler forms and uses
+    an auxiliary equation. General weak solutions and a general algebraic
+    semistable reduction theorem lie outside this project.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    Lean’s default kernel verified both proofs of Lemma 2.6 and all 20
+    Original theorems in a single run. The dependency audit checks that
+    neither proof uses the other. No independent human review is claimed.
+alignment:
+  namespace: "UniformSkoda"
+  statements:
+    - source: "Theorem 2.9"
+      lean: "UniformSkoda.Snc.theorem_2_9_cover"
+      module: "Solution"
+      status: "proved"
+      note: "Use direct propagation on a fixed adapted cover and the measure bound (4) to prove uniform exponential integrability."
+    - source: "Theorem 2.9"
+      lean: "UniformSkoda.Snc.theorem_2_9_strata"
+      module: "Solution"
+      status: "proved"
+      note: "Choose tubular regions and a finite cover before fixing the weights and measures, then apply the direct proof on that cover."
+    - source: "Theorem 1.3"
+      lean: "UniformSkoda.Punctured.theorem_1_3"
+      module: "Solution"
+      status: "proved"
+      note: "Choose a regular parameter for a relatively embedded family and prove the estimate for the normalized measures."
+    - source: "Theorem 1.3"
+      lean: "UniformSkoda.Punctured.theorem_1_3_parameter"
+      module: "Solution"
+      status: "proved"
+      note: "Allow any given regular parameter and all normalized test functions, including those with poles."
+    - source: "Theorem 1.3"
+      lean: "UniformSkoda.Punctured.theorem_1_3_absolute"
+      module: "Solution"
+      status: "proved"
+      note: "Pass from an absolute projective embedding to a relative embedding and compare the coordinates."
+    - source: "Theorem 1.3"
+      lean: "UniformSkoda.Punctured.theorem_1_3_polarized"
+      module: "Solution"
+      status: "proved"
+      note: "Use ampleness to construct embeddings by sufficiently high powers and prove the estimate for each chosen embedding."
+    - source: "Theorem 1.1"
+      lean: "UniformSkoda.MongeAmpere.theorem_1_1"
+      module: "Solution"
+      status: "proved"
+      note: "Prove the fixed-space estimate for normalized plurisubharmonic functions on a compact connected Kähler manifold."
+    - source: "Theorem 3.1"
+      lean: "UniformSkoda.MongeAmpere.theorem_3_1"
+      module: "Solution"
+      status: "proved"
+      note: "Bound a normalized smooth solution using exponential estimates for smooth strictly positive potentials."
+    - source: "Theorem 3.1"
+      lean: "UniformSkoda.MongeAmpere.theorem_3_1_psh"
+      module: "Solution"
+      status: "proved"
+      note: "Assume (1) for all normalized plurisubharmonic potentials and deduce pointwise and essential supremum bounds."
+    - source: "Theorem 1.4"
+      lean: "UniformSkoda.Punctured.theorem_1_4"
+      module: "Solution"
+      status: "proved"
+      note: "Choose a parameter for the relative projective family and bound the normalized potentials."
+    - source: "Theorem 1.4"
+      lean: "UniformSkoda.Punctured.theorem_1_4_parameter"
+      module: "Solution"
+      status: "proved"
+      note: "For a given regular parameter, establish existence, uniqueness and uniform bounds on all sufficiently small nonzero fibres."
+    - source: "Theorem 1.4"
+      lean: "UniformSkoda.Punctured.theorem_1_4_absolute"
+      module: "Solution"
+      status: "proved"
+      note: "Use an absolute embedding to obtain the equation and the uniform estimate on each fibre."
+    - source: "Theorem 1.4"
+      lean: "UniformSkoda.Punctured.theorem_1_4_polarized"
+      module: "Solution"
+      status: "proved"
+      note: "Construct embeddings from the polarization and obtain the bound for each given power and embedding."

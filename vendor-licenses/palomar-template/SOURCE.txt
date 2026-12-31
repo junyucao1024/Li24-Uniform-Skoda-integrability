@@ -1,0 +1,12 @@
+Source: https://github.com/PalomarRegistry/PalomarTemplate
+Commit: 40509cb5b9a2721d6b662ad4f44dcb59e1b7d3b6
+Authors: PalomarRegistry contributors
+Title: PalomarTemplate
+License: Apache-2.0
+Toolchain: leanprover/lean4:v4.37.1
+Use: source checks and formalization.yaml validation.
+Port: scripts/check-lean-sources.py adds the Challenge.lean size limits. scripts/validate-formalization.rb checks authorship fields, source revisions, the ordered Comparator targets and the audit of the proofs and their axioms.
+
+Upstream SHA-256
+6919911f9905fcc9f01cac96e8c98a348a192a5550a10d127b0b3ced2d74bc5a  scripts/check-lean-sources.py
+47eeb73febf48a2e23036e67f3223ea0562604139a7e97723c70cc4d5c269782  scripts/validate-formalization.rb

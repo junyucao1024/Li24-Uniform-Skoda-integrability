@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "UniformSkoda.Snc.theorem_2_9_cover",
+    "UniformSkoda.Snc.theorem_2_9_strata",
+    "UniformSkoda.Punctured.theorem_1_3",
+    "UniformSkoda.Punctured.theorem_1_3_parameter",
+    "UniformSkoda.Punctured.theorem_1_3_absolute",
+    "UniformSkoda.Punctured.theorem_1_3_polarized",
+    "UniformSkoda.MongeAmpere.theorem_1_1",
+    "UniformSkoda.MongeAmpere.theorem_3_1",
+    "UniformSkoda.MongeAmpere.theorem_3_1_psh",
+    "UniformSkoda.Punctured.theorem_1_4",
+    "UniformSkoda.Punctured.theorem_1_4_parameter",
+    "UniformSkoda.Punctured.theorem_1_4_absolute",
+    "UniformSkoda.Punctured.theorem_1_4_polarized"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

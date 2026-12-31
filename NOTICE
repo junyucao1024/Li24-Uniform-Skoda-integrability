@@ -1,0 +1,45 @@
+UniformSkoda
+
+Copyright (c) 2026 Junyu Cao
+
+The Apache License, Version 2.0 (LICENSE) covers the original contributions
+to this repository. Yang Li is the author of the paper formalized here,
+Uniform Skoda integrability and Calabi–Yau degeneration, Analysis & PDE 17
+(2024), 2247–2256. https://doi.org/10.2140/apde.2024.17.2247
+
+Third-party sources retain their copyright and license terms. The source
+records in vendor-licenses identify upstream revisions, changes and file
+inventories. The following six projects use Apache-2.0.
+
+Hironaka, Copyright 2026 Resolution
+https://github.com/resolutionorg/hironaka
+See vendor-licenses/hironaka for the license and source record.
+
+AxiomMath/Stacks
+https://github.com/AxiomMath/Stacks
+See vendor-licenses/stacks for the license and source record.
+
+Calabi–Yau, Copyright 2026 Qiuzhen College, Tsinghua University
+Jiatong Yang and Jinfeng Xu
+https://github.com/wxkj99/calabi-yau
+See vendor-licenses/calabiyau/LICENSE and vendor-licenses/calabiyau/NOTICE.
+The accompanying licenses directory includes the notices for
+differential-geometry and DeGiorgi.
+
+pshd-lean, Mingchen Xia
+https://github.com/MingchenXia/pshd-lean
+See vendor-licenses/pshd-lean for the license and source record.
+
+OpenAI, math
+https://github.com/openai/math
+See vendor-licenses/openai-math for the license and source record.
+
+PalomarTemplate, PalomarRegistry contributors
+https://github.com/PalomarRegistry/PalomarTemplate
+The source scanner and metadata validator are adapted from this template.
+See vendor-licenses/palomar-template for the license and source record.
+
+The triangulation modules from the anonymous resolution project are
+included under vendor/Desingularization. See vendor-licenses/kmw/SOURCE.txt
+for provenance and the scope of the upstream announcement. The Apache
+License for the original contributions does not cover those sources.

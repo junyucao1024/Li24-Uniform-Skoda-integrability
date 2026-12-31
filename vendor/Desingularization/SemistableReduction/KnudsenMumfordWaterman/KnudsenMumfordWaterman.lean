@@ -1,0 +1,22 @@
+-- Adapted to Lean and Mathlib 4.37.1. Module header and imports adjusted.
+-- Provenance and upstream digest in vendor-licenses/kmw.
+module
+
+public import Mathlib.Tactic
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.GroupTheory.Index
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.LinearAlgebra.Basis.Submodule
+public import Desingularization.SemistableReduction.KnudsenMumfordWaterman.TightSimplices
+public import Desingularization.SemistableReduction.KnudsenMumfordWaterman.LatticeSaturation
+public import Desingularization.SemistableReduction.StrictSemistability.KnudsenMumfordWaterman
+
+@[expose] public section
+
+namespace Desingularization.SemistableReduction.RationalConeComplexes
+
+theorem KnudsenMumfordTriangulation.tightSimplexLatticeSaturated : TightSimplexLatticeSaturated := tightSimplexLatticeSaturated_of_tightSimplexBoundedSpread KnudsenMumfordTriangulation.chartCoeffsOfCombination KnudsenMumfordTriangulation.tightSimplexBoundedSpread
+
+theorem knudsenMumfordWaterman : Desingularization.SemistableReduction.KnudsenMumfordWaterman.KnudsenMumfordWaterman := KnudsenMumfordTriangulation.knudsenMumfordWaterman_of_tightSimplexLatticeSaturated KnudsenMumfordTriangulation.tightSimplexLatticeSaturated
+
+end Desingularization.SemistableReduction.RationalConeComplexes

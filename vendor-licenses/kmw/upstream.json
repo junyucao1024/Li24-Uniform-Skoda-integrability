@@ -1,0 +1,274 @@
+{
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/AdmissibleConeComplex.lean": {
+    "changed": true,
+    "sha256": "fee7af47af5437932e27a25006d3b86e95798d06d61a4f5c16de2e687c76d39f"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/BoundedSpread.lean": {
+    "changed": true,
+    "sha256": "aa08c0d8eded7f0c2ad3cc4eec632a83dcc8b3f6e1485870e63122cec726d267"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/BoxPointIndexDecrease.lean": {
+    "changed": true,
+    "sha256": "bee5e5a9f973eef118726bd7b1658219cc9f2a7bbc2962f4eb64e327786f6ca6"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/ChartCoefficients.lean": {
+    "changed": true,
+    "sha256": "c2640de3090d6f192a2874847ffb66a86289c1e286501f4387199136cc119913"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/ChartCombinations.lean": {
+    "changed": true,
+    "sha256": "8edb05d2490d3eccb60e8336430e96f2da696a5b3862b474ba15ece36fd6a6ab"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/ChartCover.lean": {
+    "changed": true,
+    "sha256": "c99bbe15c583e3b70c3e013ab845386e70c9a71651e06e16fcf72e5b5a97e0ea"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/CompatibleDecomposition.lean": {
+    "changed": true,
+    "sha256": "fc3c4ec1bee0fff10c131de22daeb3a9e0b4bc2b42bb7256482e8963fa270ee5"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/CompatibleNumbering.lean": {
+    "changed": true,
+    "sha256": "7872180f37ab14104fd040bdc566b64465cc93dc8018dd569b1cba95d1743eb7"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/ConeComplexes.lean": {
+    "changed": true,
+    "sha256": "cd0615f4ccb23487eba4d1267964fc90cc541963b2174c04a909128e9e28cc80"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/ConeCoordinates.lean": {
+    "changed": true,
+    "sha256": "a35e6f1ab8dadd01cf387f770383bd90b8906b330d174b377cbcb75dab84bfcc"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/ContactSets.lean": {
+    "changed": true,
+    "sha256": "675a23bbb888f5d0e0ece8da887ff30acec7caa076eaf82fd37dd2863bab4652"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/ConvexGeometry.lean": {
+    "changed": true,
+    "sha256": "e435bd07fb55cb905c195bc72d935ea103c84a15a1df2ac6425733a1a24b84d0"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/FaceCompatibleSimplices.lean": {
+    "changed": true,
+    "sha256": "d9711bde65e55faf0db3a3060ef3040dc94ab1ec5da196b63ae4c25c05a35dc2"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/FaceImages.lean": {
+    "changed": true,
+    "sha256": "fb9ca4d5a1ace25f17b49bdc8d15750a3344379a97fe794c99e76f38aedb046e"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/FarkasLemma.lean": {
+    "changed": true,
+    "sha256": "1d2f273369d3caa04ddccac2285769e7c43b905b5fe50c8ef9cb642f47307a0f"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/FiniteCone.lean": {
+    "changed": true,
+    "sha256": "836e3cc3b5a77c3773b565580b09e49cd06929e9cd36988d23f7b09767ffaf2f"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/FiniteConeMembership.lean": {
+    "changed": true,
+    "sha256": "a1b0e5cd04306ea2959e63dd2462878a88c0fdea24f5751c5d9cb511cd3cf6f7"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/FullContactSets.lean": {
+    "changed": true,
+    "sha256": "d4270b1a50054caf0e9ccce8a88ad0607fcedb826119bd493b3ee466e274a543"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/GenericWeights.lean": {
+    "changed": true,
+    "sha256": "5c8650961ddcebf7e7f1ebd761c6dcdf2e999b33dde694ca93074c55b8b624f2"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/HalfOpenBox.lean": {
+    "changed": true,
+    "sha256": "7067b12b97dcd294af51b59e377054e1e2a32542633d5a656505a3433ad0070d"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/HalfOpenBoxCone.lean": {
+    "changed": true,
+    "sha256": "6a1f365eda4821e8e08363211a10d11e9a4d2052687e0959468016a8946c19e0"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/HeightForm.lean": {
+    "changed": true,
+    "sha256": "29564eb50421e9a2711b871078202cf3eb97e71efe7fe587eb7a14480400aaac"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/IndexDecrease.lean": {
+    "changed": true,
+    "sha256": "63abfdfbf23684dad794afb306e74dcb6bf36efa0d67fc5bc87da762697b09a9"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/IndexOneTriangulation.lean": {
+    "changed": true,
+    "sha256": "0e686205d7fb28789be799847d7406d4875507d878c661ba9cb82cc59ef8f8d6"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/IndexReduction.lean": {
+    "changed": true,
+    "sha256": "fac076e6cefd3658af151cbb3b2efdb7507c1633d9ec6235e8d07dfee36fa17a"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/InducedFamilyFaces.lean": {
+    "changed": true,
+    "sha256": "db99211860b7823dd03ea6e8655994cfc8da6054ca8f7b7df80947d1250c87fa"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/InducedMarking.lean": {
+    "changed": true,
+    "sha256": "9851071f1a0734e547cdf6c57aa7792e9de80f76fafb134055de63b4fc116193"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/InducedMarkingIndex.lean": {
+    "changed": true,
+    "sha256": "8c357acbfd96552cecd97c9246a6b5ecb728bacb2ad68fdf13911edb6cde3acd"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/IntPartialSums.lean": {
+    "changed": true,
+    "sha256": "c7d0335cc2fca93b4dc5571a77a72dcbb502dc8f02b06b73c09e23c0e2fa93c5"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/IntegerSpan.lean": {
+    "changed": true,
+    "sha256": "013d9a724d15cde87666acc0f204b19a4e9832670b6aab8a25290830300e404e"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/IntegralCoefficients.lean": {
+    "changed": true,
+    "sha256": "a28a5ee3ceb27c98a5cea9e448814f0d952e3fae7e845cbef4ca8f1cf80cad81"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/IntegralCombinations.lean": {
+    "changed": true,
+    "sha256": "5f503fb7d1e49f196a7988b002dd29276ca2a417b725a648f5406178dc2297b7"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/IntegralTriangulation.lean": {
+    "changed": true,
+    "sha256": "efbcb1f2313c8790032d3c698b2b9a0e4b109ee3959d0e00c5aea5cbf297e1f7"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/KnudsenMumfordWaterman.lean": {
+    "changed": true,
+    "sha256": "28023808763da51ddd72458100cfc90c8a3a9cfe4c6cc071d62779e9af90ca7c"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/LatticeSaturation.lean": {
+    "changed": true,
+    "sha256": "dcd9a20e1b769ecd3c50a56f767cab554edf253020345e10873a2d1098bf812c"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MarkedPointCoordinates.lean": {
+    "changed": true,
+    "sha256": "ebb076734cacb43eb84dc9413530c679a961d0733e7bf84350891f973e11c8bc"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MarkedPointDecomposition.lean": {
+    "changed": true,
+    "sha256": "214c3047f0bffe772cf4e06576d46b4324376ae924f2ef95c3b3d3c1435da670"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MarkedPoints.lean": {
+    "changed": true,
+    "sha256": "43e300eb3a1f4ac6e75b0fb4c42affec8369918cd33979591715ea6790f494ed"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MarkedSubsets.lean": {
+    "changed": true,
+    "sha256": "2f2ea839553df7ac8f5b59bdc245ecf5fad7f70b6d0914636eb40b87c57b1af6"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MarkingConstruction.lean": {
+    "changed": true,
+    "sha256": "43eb3ec76e62a4a6061b091c527eaa04dcb3287013f9e6912eee976d7c6f6ab2"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MarkingOfLargeIndex.lean": {
+    "changed": true,
+    "sha256": "b7954eef919db655ee390c0ba26495d16f5589cef527c762f38908716f3ca923"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MarkingStepData.lean": {
+    "changed": true,
+    "sha256": "f5b919cb324663d3719cf845cd6380ce7e8a35bf42322ed8b998941339f7b0b5"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MarkingSubdivision.lean": {
+    "changed": true,
+    "sha256": "e85dde440315d4df311d991c5c06442b9ef93f4662428321dba733e3f38596dd"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MergeCoefficients.lean": {
+    "changed": true,
+    "sha256": "975ede981a936e5c8ad64812aadb5acbcb174eb218609394741b5f2b532799f6"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MidpointQuadraticDecrease.lean": {
+    "changed": true,
+    "sha256": "a9151deb324c6202eaf6ec2c5ca75f5171935844dd33edfa5496764aafb9b61d"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/MinimalFace.lean": {
+    "changed": true,
+    "sha256": "33641c5f723362bb4e5d387fe1578171b7e1f6b4a3d5dd437ca1451d0a257e8f"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/NatPartialSums.lean": {
+    "changed": true,
+    "sha256": "f114e563b7f1b1c971b514670f6d35f3a1d66adca69bf0d1207c2d2cce2c5f4b"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/PartialSumRealization.lean": {
+    "changed": true,
+    "sha256": "2e772ff7b5188cf7129384f651a517d3feb36ae455666f4045e58f2b59ba3324"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/PartialSumSquares.lean": {
+    "changed": true,
+    "sha256": "298a84b8b3f4f002acbfb1d84897de962157e255b96aa867ce3362474644ff64"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/PartialSumSteps.lean": {
+    "changed": true,
+    "sha256": "55e705fe1d63851d2f370ba2c7e91953fcc7c9f50e4ed5554cb312fd0779352e"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/RationalExtension.lean": {
+    "changed": true,
+    "sha256": "50db7a89ec5c107b328c607e8a38cb4192d13b358bce3242cced7b04e0670a18"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/RefinedContactSets.lean": {
+    "changed": true,
+    "sha256": "e6f066df9b290e6a387f82255fd795581fe5ae5a6d5579803d0c0f4aa3fd8afe"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/RefinedPointCones.lean": {
+    "changed": true,
+    "sha256": "5023b1e1f93de9cd693777fb1d9d67070409bd7e2244f410260b9dac499c4854"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/RefinedPointLevels.lean": {
+    "changed": true,
+    "sha256": "fa774127fc61626e907a6cb23862d6e613e8e6638a4cb28c929e66b3c01eda08"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/RefinedPointSet.lean": {
+    "changed": true,
+    "sha256": "653e46c06d3c833810d9801188334200088be27ebb00df63e855b198f1b11183"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/RefinedState.lean": {
+    "changed": true,
+    "sha256": "87bff53df509042973b3fd789de160186057d19af4c5611ab9adc774ea665e46"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/RefinedWeights.lean": {
+    "changed": true,
+    "sha256": "070e368f15b926f2176bbd51a3c2f032a4e207c9e7301a71abf7ad18ad257f2c"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/RelativeIndex.lean": {
+    "changed": true,
+    "sha256": "e9b8937c83853e988da3e51c3f3211b4aa8d2e85b8e7cede68b4244bd4e53ab1"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/SimplexCoordinates.lean": {
+    "changed": true,
+    "sha256": "4504ac41927298118019e39d7f487404db39dc410c3d70b55236edbe356106c7"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/SimplexIndex.lean": {
+    "changed": true,
+    "sha256": "803c2fc138f4eb97238805cc33ab126cda7ef10a3eda20ade8166451eeeadb92"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/SpanImages.lean": {
+    "changed": true,
+    "sha256": "e8bc232bc25497597d1674c4c78c56a8adff59da2506edee84391e7bed317d6c"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/TightFaces.lean": {
+    "changed": true,
+    "sha256": "7c760ca6b365544ecdc90251ce62311bd12133a7483d4e6dedcaadf7892ff566"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/TightPerturbation.lean": {
+    "changed": true,
+    "sha256": "6676c15f737d1eed7019e3143b137f6eaa088238b4dad13772a183f072ac51ce"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/TightSimplexIndex.lean": {
+    "changed": true,
+    "sha256": "ff66c0dceb0915bf65a840a9454e31bd5dd89799fa7eedb89112fca919af23aa"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/TightSimplices.lean": {
+    "changed": true,
+    "sha256": "e20d7e35355957f5aeb3f0918bca6556d4e59a474e41a20cf86b4c38188916e1"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/TwoChainSystems.lean": {
+    "changed": true,
+    "sha256": "1b9f242a81689d65e7e7867ba2ffc5d0274f506de11f6c526afb3457eeb02195"
+  },
+  "Desingularization/SemistableReduction/KnudsenMumfordWaterman/WeightedPointConfiguration.lean": {
+    "changed": true,
+    "sha256": "9473039b09914aa882cde1fbdcc0fd498f962cf51748b828470232bda4e71993"
+  },
+  "Desingularization/SemistableReduction/StrictSemistability/KnudsenMumfordWaterman.lean": {
+    "changed": true,
+    "sha256": "ca1b60f2676c209036ad978852babe2ed1cc0036a154e5cb9d5c85d5bcccf2cb"
+  }
+}
